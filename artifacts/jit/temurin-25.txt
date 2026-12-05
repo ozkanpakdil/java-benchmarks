@@ -1,5 +1,5 @@
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -16,31 +16,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 92.610 ns/op
-# Warmup Iteration   2: 77.212 ns/op
-Iteration   1: 108.252 ns/op
-Iteration   2: 108.059 ns/op
+# Warmup Iteration   1: 61.395 ns/op
+# Warmup Iteration   2: 53.280 ns/op
+Iteration   1: 149.507 ns/op
+Iteration   2: 152.937 ns/op
 
-# Run progress: 0.70% complete, ETA 00:10:03
+# Run progress: 0.70% complete, ETA 00:10:00
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 91.447 ns/op
-# Warmup Iteration   2: 76.502 ns/op
-Iteration   1: 107.829 ns/op
-Iteration   2: 107.658 ns/op
+# Warmup Iteration   1: 64.235 ns/op
+# Warmup Iteration   2: 49.704 ns/op
+Iteration   1: 101.204 ns/op
+Iteration   2: 88.378 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.ByteCtor":
-  107.949 ±(99.9%) 1.680 ns/op [Average]
-  (min, avg, max) = (107.658, 107.949, 108.252), stdev = 0.260
-  CI (99.9%): [106.269, 109.630] (assumes normal distribution)
+  123.007 ±(99.9%) 213.427 ns/op [Average]
+  (min, avg, max) = (88.378, 123.007, 152.937), stdev = 33.028
+  CI (99.9%): [≈ 0, 336.433] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -51,37 +51,37 @@ Result "io.github.benchjava.bench.BitArrayBenchmark.ByteCtor":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual
 
-# Run progress: 1.41% complete, ETA 00:09:55
+# Run progress: 1.41% complete, ETA 00:09:53
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1528.121 ns/op
-# Warmup Iteration   2: 1513.241 ns/op
-Iteration   1: 1719.137 ns/op
-Iteration   2: 1715.154 ns/op
+# Warmup Iteration   1: 953.723 ns/op
+# Warmup Iteration   2: 884.090 ns/op
+Iteration   1: 945.890 ns/op
+Iteration   2: 905.307 ns/op
 
-# Run progress: 2.11% complete, ETA 00:09:48
+# Run progress: 2.11% complete, ETA 00:09:47
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1587.127 ns/op
-# Warmup Iteration   2: 1555.174 ns/op
-Iteration   1: 1725.447 ns/op
-Iteration   2: 1714.766 ns/op
+# Warmup Iteration   1: 884.622 ns/op
+# Warmup Iteration   2: 861.424 ns/op
+Iteration   1: 968.498 ns/op
+Iteration   2: 890.437 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual":
-  1718.626 ±(99.9%) 32.039 ns/op [Average]
-  (min, avg, max) = (1714.766, 1718.626, 1725.447), stdev = 4.958
-  CI (99.9%): [1686.587, 1750.665] (assumes normal distribution)
+  927.533 ±(99.9%) 232.548 ns/op [Average]
+  (min, avg, max) = (890.437, 927.533, 968.498), stdev = 35.987
+  CI (99.9%): [694.985, 1160.081] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -92,37 +92,37 @@ Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceTensorPrimitives
 
-# Run progress: 2.82% complete, ETA 00:09:43
+# Run progress: 2.82% complete, ETA 00:09:41
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 29.915 ns/op
-# Warmup Iteration   2: 19.854 ns/op
-Iteration   1: 20.303 ns/op
-Iteration   2: 20.108 ns/op
+# Warmup Iteration   1: 21.047 ns/op
+# Warmup Iteration   2: 14.747 ns/op
+Iteration   1: 15.148 ns/op
+Iteration   2: 15.145 ns/op
 
-# Run progress: 3.52% complete, ETA 00:09:38
+# Run progress: 3.52% complete, ETA 00:09:39
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 27.565 ns/op
-# Warmup Iteration   2: 19.605 ns/op
-Iteration   1: 19.432 ns/op
-Iteration   2: 19.256 ns/op
+# Warmup Iteration   1: 19.709 ns/op
+# Warmup Iteration   2: 15.015 ns/op
+Iteration   1: 14.695 ns/op
+Iteration   2: 15.255 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceTensorPrimitives":
-  19.775 ±(99.9%) 3.288 ns/op [Average]
-  (min, avg, max) = (19.256, 19.775, 20.303), stdev = 0.509
-  CI (99.9%): [16.487, 23.063] (assumes normal distribution)
+  15.061 ±(99.9%) 1.611 ns/op [Average]
+  (min, avg, max) = (14.695, 15.061, 15.255), stdev = 0.249
+  CI (99.9%): [13.450, 16.672] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -140,10 +140,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 10023.277 ns/op
-# Warmup Iteration   2: 24478.827 ns/op
-Iteration   1: 31739.146 ns/op
-Iteration   2: 37746.318 ns/op
+# Warmup Iteration   1: 8230.932 ns/op
+# Warmup Iteration   2: 22660.192 ns/op
+Iteration   1: 27776.467 ns/op
+Iteration   2: 34086.990 ns/op
 
 # Run progress: 4.93% complete, ETA 00:09:30
 # Fork: 2 of 2
@@ -151,20 +151,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 10169.038 ns/op
-# Warmup Iteration   2: 24620.848 ns/op
-Iteration   1: 31472.751 ns/op
-Iteration   2: 37378.623 ns/op
+# Warmup Iteration   1: 8135.398 ns/op
+# Warmup Iteration   2: 22510.437 ns/op
+Iteration   1: 30149.135 ns/op
+Iteration   2: 35260.808 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  34584.209 ±(99.9%) 22255.038 ns/op [Average]
-  (min, avg, max) = (31472.751, 34584.209, 37746.318), stdev = 3443.992
-  CI (99.9%): [12329.172, 56839.247] (assumes normal distribution)
+  31818.350 ±(99.9%) 22422.371 ns/op [Average]
+  (min, avg, max) = (27776.467, 31818.350, 35260.808), stdev = 3469.887
+  CI (99.9%): [9395.979, 54240.722] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -182,10 +182,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 18741.201 ns/op
-# Warmup Iteration   2: 44586.801 ns/op
-Iteration   1: 58291.968 ns/op
-Iteration   2: 69102.663 ns/op
+# Warmup Iteration   1: 17118.329 ns/op
+# Warmup Iteration   2: 44512.800 ns/op
+Iteration   1: 58067.025 ns/op
+Iteration   2: 69041.471 ns/op
 
 # Run progress: 6.34% complete, ETA 00:09:20
 # Fork: 2 of 2
@@ -193,20 +193,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 18745.504 ns/op
-# Warmup Iteration   2: 44554.675 ns/op
-Iteration   1: 58155.919 ns/op
-Iteration   2: 68726.774 ns/op
+# Warmup Iteration   1: 17155.640 ns/op
+# Warmup Iteration   2: 45952.558 ns/op
+Iteration   1: 53777.514 ns/op
+Iteration   2: 62147.320 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  63569.331 ±(99.9%) 39899.418 ns/op [Average]
-  (min, avg, max) = (58155.919, 63569.331, 69102.663), stdev = 6174.479
-  CI (99.9%): [23669.913, 103468.749] (assumes normal distribution)
+  60758.333 ±(99.9%) 41963.913 ns/op [Average]
+  (min, avg, max) = (53777.514, 60758.333, 69041.471), stdev = 6493.962
+  CI (99.9%): [18794.419, 102722.246] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -218,37 +218,37 @@ Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
 # Benchmark: io.github.benchjava.bench.CollectionsBenchmark.InsertRange
 # Parameters: (size = 64)
 
-# Run progress: 7.04% complete, ETA 00:09:16
+# Run progress: 7.04% complete, ETA 00:09:15
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 37842.268 ns/op
-# Warmup Iteration   2: 90509.014 ns/op
-Iteration   1: 118827.474 ns/op
-Iteration   2: 144655.725 ns/op
+# Warmup Iteration   1: 33894.054 ns/op
+# Warmup Iteration   2: 79079.170 ns/op
+Iteration   1: 103188.560 ns/op
+Iteration   2: 134226.406 ns/op
 
-# Run progress: 7.75% complete, ETA 00:09:12
+# Run progress: 7.75% complete, ETA 00:09:11
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 37782.768 ns/op
-# Warmup Iteration   2: 90183.072 ns/op
-Iteration   1: 118825.319 ns/op
-Iteration   2: 144647.345 ns/op
+# Warmup Iteration   1: 34349.882 ns/op
+# Warmup Iteration   2: 83823.107 ns/op
+Iteration   1: 106837.054 ns/op
+Iteration   2: 123225.585 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  131738.966 ±(99.9%) 96349.238 ns/op [Average]
-  (min, avg, max) = (118825.319, 131738.966, 144655.725), stdev = 14910.151
-  CI (99.9%): [35389.728, 228088.204] (assumes normal distribution)
+  116869.401 ±(99.9%) 93604.475 ns/op [Average]
+  (min, avg, max) = (103188.560, 116869.401, 134226.406), stdev = 14485.396
+  CI (99.9%): [23264.926, 210473.876] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -259,37 +259,37 @@ Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.CryptoBenchmark.Hash
 
-# Run progress: 8.45% complete, ETA 00:09:07
+# Run progress: 8.45% complete, ETA 00:09:06
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 660.752 ns/op
-# Warmup Iteration   2: 635.635 ns/op
-Iteration   1: 622.699 ns/op
-Iteration   2: 632.262 ns/op
+# Warmup Iteration   1: 574.392 ns/op
+# Warmup Iteration   2: 552.585 ns/op
+Iteration   1: 548.248 ns/op
+Iteration   2: 555.890 ns/op
 
-# Run progress: 9.15% complete, ETA 00:09:03
+# Run progress: 9.15% complete, ETA 00:09:02
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 657.407 ns/op
-# Warmup Iteration   2: 640.472 ns/op
-Iteration   1: 621.824 ns/op
-Iteration   2: 631.966 ns/op
+# Warmup Iteration   1: 567.352 ns/op
+# Warmup Iteration   2: 585.858 ns/op
+Iteration   1: 562.932 ns/op
+Iteration   2: 555.552 ns/op
 
 
 Result "io.github.benchjava.bench.CryptoBenchmark.Hash":
-  627.188 ±(99.9%) 36.838 ns/op [Average]
-  (min, avg, max) = (621.824, 627.188, 632.262), stdev = 5.701
-  CI (99.9%): [590.350, 664.026] (assumes normal distribution)
+  555.655 ±(99.9%) 38.751 ns/op [Average]
+  (min, avg, max) = (548.248, 555.655, 562.932), stdev = 5.997
+  CI (99.9%): [516.905, 594.406] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -300,37 +300,37 @@ Result "io.github.benchjava.bench.CryptoBenchmark.Hash":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName
 
-# Run progress: 9.86% complete, ETA 00:08:59
+# Run progress: 9.86% complete, ETA 00:08:58
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 0.550 ns/op
-# Warmup Iteration   2: 0.548 ns/op
-Iteration   1: 0.548 ns/op
-Iteration   2: 0.554 ns/op
+# Warmup Iteration   1: 0.483 ns/op
+# Warmup Iteration   2: 0.276 ns/op
+Iteration   1: 0.253 ns/op
+Iteration   2: 0.265 ns/op
 
-# Run progress: 10.56% complete, ETA 00:08:54
+# Run progress: 10.56% complete, ETA 00:08:53
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 0.549 ns/op
-# Warmup Iteration   2: 0.547 ns/op
-Iteration   1: 0.548 ns/op
-Iteration   2: 0.546 ns/op
+# Warmup Iteration   1: 0.477 ns/op
+# Warmup Iteration   2: 0.263 ns/op
+Iteration   1: 0.266 ns/op
+Iteration   2: 0.292 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName":
-  0.549 ±(99.9%) 0.024 ns/op [Average]
-  (min, avg, max) = (0.546, 0.549, 0.554), stdev = 0.004
-  CI (99.9%): [0.525, 0.572] (assumes normal distribution)
+  0.269 ±(99.9%) 0.105 ns/op [Average]
+  (min, avg, max) = (0.253, 0.269, 0.292), stdev = 0.016
+  CI (99.9%): [0.163, 0.374] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -341,16 +341,16 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.Interpolate
 
-# Run progress: 11.27% complete, ETA 00:08:50
+# Run progress: 11.27% complete, ETA 00:08:49
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3.150 ns/op
-# Warmup Iteration   2: 2.395 ns/op
-Iteration   1: 2.263 ns/op
-Iteration   2: 2.259 ns/op
+# Warmup Iteration   1: 2.743 ns/op
+# Warmup Iteration   2: 1.844 ns/op
+Iteration   1: 1.700 ns/op
+Iteration   2: 1.688 ns/op
 
 # Run progress: 11.97% complete, ETA 00:08:46
 # Fork: 2 of 2
@@ -358,20 +358,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3.167 ns/op
-# Warmup Iteration   2: 2.401 ns/op
-Iteration   1: 2.261 ns/op
-Iteration   2: 2.263 ns/op
+# Warmup Iteration   1: 2.512 ns/op
+# Warmup Iteration   2: 1.862 ns/op
+Iteration   1: 1.715 ns/op
+Iteration   2: 1.689 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.Interpolate":
-  2.261 ±(99.9%) 0.011 ns/op [Average]
-  (min, avg, max) = (2.259, 2.261, 2.263), stdev = 0.002
-  CI (99.9%): [2.251, 2.272] (assumes normal distribution)
+  1.698 ±(99.9%) 0.082 ns/op [Average]
+  (min, avg, max) = (1.688, 1.698, 1.715), stdev = 0.013
+  CI (99.9%): [1.616, 1.780] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -388,31 +388,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 53.817 ns/op
-# Warmup Iteration   2: 50.073 ns/op
-Iteration   1: 49.525 ns/op
-Iteration   2: 49.511 ns/op
+# Warmup Iteration   1: 58.323 ns/op
+# Warmup Iteration   2: 57.817 ns/op
+Iteration   1: 54.200 ns/op
+Iteration   2: 54.335 ns/op
 
-# Run progress: 13.38% complete, ETA 00:08:38
+# Run progress: 13.38% complete, ETA 00:08:37
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 57.500 ns/op
-# Warmup Iteration   2: 50.567 ns/op
-Iteration   1: 50.127 ns/op
-Iteration   2: 49.815 ns/op
+# Warmup Iteration   1: 59.157 ns/op
+# Warmup Iteration   2: 54.453 ns/op
+Iteration   1: 54.374 ns/op
+Iteration   2: 56.050 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.Oops":
-  49.744 ±(99.9%) 1.879 ns/op [Average]
-  (min, avg, max) = (49.511, 49.744, 50.127), stdev = 0.291
-  CI (99.9%): [47.866, 51.623] (assumes normal distribution)
+  54.740 ±(99.9%) 5.666 ns/op [Average]
+  (min, avg, max) = (54.200, 54.740, 56.050), stdev = 0.877
+  CI (99.9%): [49.074, 60.406] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -429,10 +429,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 48.223 ns/op
-# Warmup Iteration   2: 48.018 ns/op
-Iteration   1: 48.006 ns/op
-Iteration   2: 47.993 ns/op
+# Warmup Iteration   1: 43.077 ns/op
+# Warmup Iteration   2: 44.313 ns/op
+Iteration   1: 43.168 ns/op
+Iteration   2: 43.342 ns/op
 
 # Run progress: 14.79% complete, ETA 00:08:29
 # Fork: 2 of 2
@@ -440,20 +440,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 48.164 ns/op
-# Warmup Iteration   2: 48.061 ns/op
-Iteration   1: 48.021 ns/op
-Iteration   2: 48.041 ns/op
+# Warmup Iteration   1: 42.296 ns/op
+# Warmup Iteration   2: 42.644 ns/op
+Iteration   1: 42.428 ns/op
+Iteration   2: 43.071 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithGetTimestamp":
-  48.015 ±(99.9%) 0.134 ns/op [Average]
-  (min, avg, max) = (47.993, 48.015, 48.041), stdev = 0.021
-  CI (99.9%): [47.881, 48.150] (assumes normal distribution)
+  43.002 ±(99.9%) 2.578 ns/op [Average]
+  (min, avg, max) = (42.428, 43.002, 43.342), stdev = 0.399
+  CI (99.9%): [40.424, 45.580] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -470,10 +470,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 48.226 ns/op
-# Warmup Iteration   2: 48.056 ns/op
-Iteration   1: 48.018 ns/op
-Iteration   2: 48.013 ns/op
+# Warmup Iteration   1: 44.468 ns/op
+# Warmup Iteration   2: 42.372 ns/op
+Iteration   1: 42.708 ns/op
+Iteration   2: 42.703 ns/op
 
 # Run progress: 16.20% complete, ETA 00:08:20
 # Fork: 2 of 2
@@ -481,20 +481,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 48.166 ns/op
-# Warmup Iteration   2: 48.026 ns/op
-Iteration   1: 48.016 ns/op
-Iteration   2: 48.012 ns/op
+# Warmup Iteration   1: 41.633 ns/op
+# Warmup Iteration   2: 41.687 ns/op
+Iteration   1: 42.079 ns/op
+Iteration   2: 42.218 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithStartNew":
-  48.015 ±(99.9%) 0.020 ns/op [Average]
-  (min, avg, max) = (48.012, 48.015, 48.018), stdev = 0.003
-  CI (99.9%): [47.995, 48.034] (assumes normal distribution)
+  42.427 ±(99.9%) 2.110 ns/op [Average]
+  (min, avg, max) = (42.079, 42.427, 42.708), stdev = 0.327
+  CI (99.9%): [40.317, 44.537] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -511,10 +511,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3442947.522 ns/op
-# Warmup Iteration   2: 3204084.661 ns/op
-Iteration   1: 3044183.660 ns/op
-Iteration   2: 1867242.217 ns/op
+# Warmup Iteration   1: 4154922.905 ns/op
+# Warmup Iteration   2: 4066814.170 ns/op
+Iteration   1: 4125604.531 ns/op
+Iteration   2: 4475123.732 ns/op
 
 # Run progress: 17.61% complete, ETA 00:08:12
 # Fork: 2 of 2
@@ -522,20 +522,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3112622.625 ns/op
-# Warmup Iteration   2: 3489350.392 ns/op
-Iteration   1: 2142465.272 ns/op
-Iteration   2: 2604783.101 ns/op
+# Warmup Iteration   1: 4264576.115 ns/op
+# Warmup Iteration   2: 4357836.413 ns/op
+Iteration   1: 4287095.560 ns/op
+Iteration   2: 4071621.557 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.FSW":
-  2414668.563 ±(99.9%) 3349868.981 ns/op [Average]
-  (min, avg, max) = (1867242.217, 2414668.563, 3044183.660), stdev = 518395.933
-  CI (99.9%): [≈ 0, 5764537.544] (assumes normal distribution)
+  4239861.345 ±(99.9%) 1173515.216 ns/op [Average]
+  (min, avg, max) = (4071621.557, 4239861.345, 4475123.732), stdev = 181602.779
+  CI (99.9%): [3066346.129, 5413376.561] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -552,10 +552,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 343115.114 ns/op
-# Warmup Iteration   2: 329073.474 ns/op
-Iteration   1: 325445.088 ns/op
-Iteration   2: 325263.106 ns/op
+# Warmup Iteration   1: 296452.913 ns/op
+# Warmup Iteration   2: 289233.226 ns/op
+Iteration   1: 284380.854 ns/op
+Iteration   2: 286881.576 ns/op
 
 # Run progress: 19.01% complete, ETA 00:08:04
 # Fork: 2 of 2
@@ -563,20 +563,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 343723.813 ns/op
-# Warmup Iteration   2: 329866.738 ns/op
-Iteration   1: 326204.194 ns/op
-Iteration   2: 325118.692 ns/op
+# Warmup Iteration   1: 299138.220 ns/op
+# Warmup Iteration   2: 288309.273 ns/op
+Iteration   1: 286532.709 ns/op
+Iteration   2: 349264.347 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.MMF":
-  325507.770 ±(99.9%) 3121.833 ns/op [Average]
-  (min, avg, max) = (325118.692, 325507.770, 326204.194), stdev = 483.107
-  CI (99.9%): [322385.937, 328629.603] (assumes normal distribution)
+  301764.872 ±(99.9%) 204752.136 ns/op [Average]
+  (min, avg, max) = (284380.854, 301764.872, 349264.347), stdev = 31685.620
+  CI (99.9%): [97012.735, 506517.008] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -593,10 +593,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 23635205.070 ns/op
-# Warmup Iteration   2: 23152050.477 ns/op
-Iteration   1: 23158208.568 ns/op
-Iteration   2: 23375709.558 ns/op
+# Warmup Iteration   1: 19866272.294 ns/op
+# Warmup Iteration   2: 19511384.000 ns/op
+Iteration   1: 19582894.923 ns/op
+Iteration   2: 19541438.346 ns/op
 
 # Run progress: 20.42% complete, ETA 00:07:57
 # Fork: 2 of 2
@@ -604,20 +604,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 23720919.674 ns/op
-# Warmup Iteration   2: 23259719.674 ns/op
-Iteration   1: 23236020.773 ns/op
-Iteration   2: 23145047.182 ns/op
+# Warmup Iteration   1: 20047204.820 ns/op
+# Warmup Iteration   2: 19624458.788 ns/op
+Iteration   1: 20153696.880 ns/op
+Iteration   2: 20299068.540 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.WriteByte":
-  23228746.520 ±(99.9%) 684200.596 ns/op [Average]
-  (min, avg, max) = (23145047.182, 23228746.520, 23375709.558), stdev = 105880.800
-  CI (99.9%): [22544545.924, 23912947.116] (assumes normal distribution)
+  19894274.672 ±(99.9%) 2509961.702 ns/op [Average]
+  (min, avg, max) = (19541438.346, 19894274.672, 20299068.540), stdev = 388419.352
+  CI (99.9%): [17384312.970, 22404236.374] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -635,10 +635,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 973.818 ns/op
-# Warmup Iteration   2: 786.395 ns/op
-Iteration   1: 751.194 ns/op
-Iteration   2: 773.723 ns/op
+# Warmup Iteration   1: 751.868 ns/op
+# Warmup Iteration   2: 595.196 ns/op
+Iteration   1: 590.741 ns/op
+Iteration   2: 578.499 ns/op
 
 # Run progress: 21.83% complete, ETA 00:07:49
 # Fork: 2 of 2
@@ -646,20 +646,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 964.767 ns/op
-# Warmup Iteration   2: 783.019 ns/op
-Iteration   1: 767.533 ns/op
-Iteration   2: 761.594 ns/op
+# Warmup Iteration   1: 689.350 ns/op
+# Warmup Iteration   2: 572.916 ns/op
+Iteration   1: 553.585 ns/op
+Iteration   2: 559.244 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  763.511 ±(99.9%) 61.963 ns/op [Average]
-  (min, avg, max) = (751.194, 763.511, 773.723), stdev = 9.589
-  CI (99.9%): [701.548, 825.474] (assumes normal distribution)
+  570.517 ±(99.9%) 111.084 ns/op [Average]
+  (min, avg, max) = (553.585, 570.517, 590.741), stdev = 17.190
+  CI (99.9%): [459.433, 681.601] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -677,10 +677,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3339.208 ns/op
-# Warmup Iteration   2: 2659.287 ns/op
-Iteration   1: 2593.356 ns/op
-Iteration   2: 2584.361 ns/op
+# Warmup Iteration   1: 2417.055 ns/op
+# Warmup Iteration   2: 1969.316 ns/op
+Iteration   1: 1944.294 ns/op
+Iteration   2: 1946.442 ns/op
 
 # Run progress: 23.24% complete, ETA 00:07:41
 # Fork: 2 of 2
@@ -688,20 +688,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 3266.149 ns/op
-# Warmup Iteration   2: 2650.139 ns/op
-Iteration   1: 2557.715 ns/op
-Iteration   2: 2556.192 ns/op
+# Warmup Iteration   1: 2416.640 ns/op
+# Warmup Iteration   2: 2092.165 ns/op
+Iteration   1: 1930.927 ns/op
+Iteration   2: 1933.079 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  2572.906 ±(99.9%) 121.440 ns/op [Average]
-  (min, avg, max) = (2556.192, 2572.906, 2593.356), stdev = 18.793
-  CI (99.9%): [2451.466, 2694.347] (assumes normal distribution)
+  1938.685 ±(99.9%) 50.503 ns/op [Average]
+  (min, avg, max) = (1930.927, 1938.685, 1946.442), stdev = 7.815
+  CI (99.9%): [1888.182, 1989.189] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -713,16 +713,16 @@ Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.Serialize
 # Parameters: (itemsCount = 100)
 
-# Run progress: 23.94% complete, ETA 00:07:37
+# Run progress: 23.94% complete, ETA 00:07:38
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 15992.073 ns/op
-# Warmup Iteration   2: 12964.479 ns/op
-Iteration   1: 13297.078 ns/op
-Iteration   2: 12885.968 ns/op
+# Warmup Iteration   1: 12365.946 ns/op
+# Warmup Iteration   2: 10217.787 ns/op
+Iteration   1: 9942.690 ns/op
+Iteration   2: 9832.334 ns/op
 
 # Run progress: 24.65% complete, ETA 00:07:34
 # Fork: 2 of 2
@@ -730,20 +730,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 15794.810 ns/op
-# Warmup Iteration   2: 12949.466 ns/op
-Iteration   1: 13233.195 ns/op
-Iteration   2: 12804.555 ns/op
+# Warmup Iteration   1: 11758.249 ns/op
+# Warmup Iteration   2: 9995.889 ns/op
+Iteration   1: 9361.047 ns/op
+Iteration   2: 9581.126 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  13055.199 ±(99.9%) 1590.093 ns/op [Average]
-  (min, avg, max) = (12804.555, 13055.199, 13297.078), stdev = 246.069
-  CI (99.9%): [11465.106, 14645.292] (assumes normal distribution)
+  9679.299 ±(99.9%) 1683.912 ns/op [Average]
+  (min, avg, max) = (9361.047, 9679.299, 9942.690), stdev = 260.587
+  CI (99.9%): [7995.388, 11363.211] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -761,10 +761,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2064.612 ns/op
-# Warmup Iteration   2: 1530.539 ns/op
-Iteration   1: 1470.406 ns/op
-Iteration   2: 1473.277 ns/op
+# Warmup Iteration   1: 1510.742 ns/op
+# Warmup Iteration   2: 1150.009 ns/op
+Iteration   1: 1057.836 ns/op
+Iteration   2: 1041.888 ns/op
 
 # Run progress: 26.06% complete, ETA 00:07:26
 # Fork: 2 of 2
@@ -772,20 +772,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2122.369 ns/op
-# Warmup Iteration   2: 1554.642 ns/op
-Iteration   1: 1507.128 ns/op
-Iteration   2: 1452.695 ns/op
+# Warmup Iteration   1: 1445.649 ns/op
+# Warmup Iteration   2: 1074.576 ns/op
+Iteration   1: 1043.502 ns/op
+Iteration   2: 1158.169 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  1475.876 ±(99.9%) 146.918 ns/op [Average]
-  (min, avg, max) = (1452.695, 1475.876, 1507.128), stdev = 22.736
-  CI (99.9%): [1328.958, 1622.794] (assumes normal distribution)
+  1075.349 ±(99.9%) 359.782 ns/op [Average]
+  (min, avg, max) = (1041.888, 1075.349, 1158.169), stdev = 55.677
+  CI (99.9%): [715.566, 1435.131] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -803,10 +803,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 6756.067 ns/op
-# Warmup Iteration   2: 5002.988 ns/op
-Iteration   1: 4783.003 ns/op
-Iteration   2: 4770.835 ns/op
+# Warmup Iteration   1: 4828.942 ns/op
+# Warmup Iteration   2: 3802.758 ns/op
+Iteration   1: 3517.519 ns/op
+Iteration   2: 3447.122 ns/op
 
 # Run progress: 27.46% complete, ETA 00:07:18
 # Fork: 2 of 2
@@ -814,20 +814,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 6718.776 ns/op
-# Warmup Iteration   2: 4962.417 ns/op
-Iteration   1: 4773.311 ns/op
-Iteration   2: 4764.734 ns/op
+# Warmup Iteration   1: 4780.622 ns/op
+# Warmup Iteration   2: 4032.859 ns/op
+Iteration   1: 3458.940 ns/op
+Iteration   2: 3485.405 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  4772.971 ±(99.9%) 49.096 ns/op [Average]
-  (min, avg, max) = (4764.734, 4772.971, 4783.003), stdev = 7.598
-  CI (99.9%): [4723.875, 4822.067] (assumes normal distribution)
+  3477.246 ±(99.9%) 201.984 ns/op [Average]
+  (min, avg, max) = (3447.122, 3477.246, 3517.519), stdev = 31.257
+  CI (99.9%): [3275.262, 3679.230] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -845,10 +845,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 34794.198 ns/op
-# Warmup Iteration   2: 23587.239 ns/op
-Iteration   1: 22732.215 ns/op
-Iteration   2: 22816.552 ns/op
+# Warmup Iteration   1: 22320.941 ns/op
+# Warmup Iteration   2: 17718.264 ns/op
+Iteration   1: 16470.283 ns/op
+Iteration   2: 16458.806 ns/op
 
 # Run progress: 28.87% complete, ETA 00:07:10
 # Fork: 2 of 2
@@ -856,20 +856,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 31833.177 ns/op
-# Warmup Iteration   2: 23704.846 ns/op
-Iteration   1: 22740.119 ns/op
-Iteration   2: 22694.691 ns/op
+# Warmup Iteration   1: 21418.231 ns/op
+# Warmup Iteration   2: 16791.876 ns/op
+Iteration   1: 15950.234 ns/op
+Iteration   2: 15709.047 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  22745.894 ±(99.9%) 330.230 ns/op [Average]
-  (min, avg, max) = (22694.691, 22745.894, 22816.552), stdev = 51.103
-  CI (99.9%): [22415.664, 23076.124] (assumes normal distribution)
+  16147.093 ±(99.9%) 2452.873 ns/op [Average]
+  (min, avg, max) = (15709.047, 16147.093, 16470.283), stdev = 379.585
+  CI (99.9%): [13694.220, 18599.965] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -887,31 +887,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 353.459 ns/op
-# Warmup Iteration   2: 266.246 ns/op
-Iteration   1: 251.539 ns/op
-Iteration   2: 251.052 ns/op
+# Warmup Iteration   1: 262.970 ns/op
+# Warmup Iteration   2: 181.333 ns/op
+Iteration   1: 183.137 ns/op
+Iteration   2: 183.220 ns/op
 
-# Run progress: 30.28% complete, ETA 00:07:03
+# Run progress: 30.28% complete, ETA 00:07:02
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 358.926 ns/op
-# Warmup Iteration   2: 283.555 ns/op
-Iteration   1: 270.630 ns/op
-Iteration   2: 271.457 ns/op
+# Warmup Iteration   1: 296.367 ns/op
+# Warmup Iteration   2: 231.035 ns/op
+Iteration   1: 228.215 ns/op
+Iteration   2: 229.052 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.Add":
-  261.169 ±(99.9%) 73.721 ns/op [Average]
-  (min, avg, max) = (251.052, 261.169, 271.457), stdev = 11.408
-  CI (99.9%): [187.449, 334.890] (assumes normal distribution)
+  205.906 ±(99.9%) 169.601 ns/op [Average]
+  (min, avg, max) = (183.137, 205.906, 229.052), stdev = 26.246
+  CI (99.9%): [36.305, 375.507] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -929,31 +929,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 287.076 ns/op
-# Warmup Iteration   2: 251.471 ns/op
-Iteration   1: 250.239 ns/op
-Iteration   2: 248.434 ns/op
+# Warmup Iteration   1: 194.990 ns/op
+# Warmup Iteration   2: 164.630 ns/op
+Iteration   1: 170.967 ns/op
+Iteration   2: 170.469 ns/op
 
-# Run progress: 31.69% complete, ETA 00:06:56
+# Run progress: 31.69% complete, ETA 00:06:55
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 305.348 ns/op
-# Warmup Iteration   2: 267.177 ns/op
-Iteration   1: 265.960 ns/op
-Iteration   2: 265.014 ns/op
+# Warmup Iteration   1: 198.564 ns/op
+# Warmup Iteration   2: 179.686 ns/op
+Iteration   1: 172.099 ns/op
+Iteration   2: 189.063 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.Ctor":
-  257.412 ±(99.9%) 60.493 ns/op [Average]
-  (min, avg, max) = (248.434, 257.412, 265.960), stdev = 9.361
-  CI (99.9%): [196.918, 317.905] (assumes normal distribution)
+  175.650 ±(99.9%) 57.954 ns/op [Average]
+  (min, avg, max) = (170.469, 175.650, 189.063), stdev = 8.968
+  CI (99.9%): [117.695, 233.604] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -971,10 +971,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 392.436 ns/op
-# Warmup Iteration   2: 354.919 ns/op
-Iteration   1: 347.021 ns/op
-Iteration   2: 346.207 ns/op
+# Warmup Iteration   1: 259.048 ns/op
+# Warmup Iteration   2: 229.420 ns/op
+Iteration   1: 227.376 ns/op
+Iteration   2: 226.915 ns/op
 
 # Run progress: 33.10% complete, ETA 00:06:48
 # Fork: 2 of 2
@@ -982,20 +982,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 396.177 ns/op
-# Warmup Iteration   2: 355.778 ns/op
-Iteration   1: 347.496 ns/op
-Iteration   2: 346.286 ns/op
+# Warmup Iteration   1: 254.204 ns/op
+# Warmup Iteration   2: 223.129 ns/op
+Iteration   1: 217.409 ns/op
+Iteration   2: 220.343 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.CtorHost":
-  346.752 ±(99.9%) 3.984 ns/op [Average]
-  (min, avg, max) = (346.207, 346.752, 347.496), stdev = 0.617
-  CI (99.9%): [342.768, 350.736] (assumes normal distribution)
+  223.011 ±(99.9%) 31.832 ns/op [Average]
+  (min, avg, max) = (217.409, 223.011, 227.376), stdev = 4.926
+  CI (99.9%): [191.178, 254.843] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1013,10 +1013,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 375.625 ns/op
-# Warmup Iteration   2: 286.381 ns/op
-Iteration   1: 262.501 ns/op
-Iteration   2: 262.630 ns/op
+# Warmup Iteration   1: 284.741 ns/op
+# Warmup Iteration   2: 209.301 ns/op
+Iteration   1: 202.643 ns/op
+Iteration   2: 191.349 ns/op
 
 # Run progress: 34.51% complete, ETA 00:06:41
 # Fork: 2 of 2
@@ -1024,20 +1024,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 384.243 ns/op
-# Warmup Iteration   2: 290.198 ns/op
-Iteration   1: 277.681 ns/op
-Iteration   2: 277.589 ns/op
+# Warmup Iteration   1: 276.681 ns/op
+# Warmup Iteration   2: 190.394 ns/op
+Iteration   1: 182.016 ns/op
+Iteration   2: 204.194 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.GetValues":
-  270.100 ±(99.9%) 56.222 ns/op [Average]
-  (min, avg, max) = (262.501, 270.100, 277.681), stdev = 8.700
-  CI (99.9%): [213.878, 326.322] (assumes normal distribution)
+  195.050 ±(99.9%) 67.244 ns/op [Average]
+  (min, avg, max) = (182.016, 195.050, 204.194), stdev = 10.406
+  CI (99.9%): [127.807, 262.294] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1055,10 +1055,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 61411591.353 ns/op
-# Warmup Iteration   2: 43642273.000 ns/op
-Iteration   1: 42605248.625 ns/op
-Iteration   2: 45152975.826 ns/op
+# Warmup Iteration   1: 85678532.500 ns/op
+# Warmup Iteration   2: 59835696.588 ns/op
+Iteration   1: 59789082.706 ns/op
+Iteration   2: 58585143.611 ns/op
 
 # Run progress: 35.92% complete, ETA 00:06:34
 # Fork: 2 of 2
@@ -1066,20 +1066,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 60131017.118 ns/op
-# Warmup Iteration   2: 44333409.174 ns/op
-Iteration   1: 44655926.957 ns/op
-Iteration   2: 43765959.913 ns/op
+# Warmup Iteration   1: 72864401.786 ns/op
+# Warmup Iteration   2: 55214218.474 ns/op
+Iteration   1: 54530106.895 ns/op
+Iteration   2: 54632786.895 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.HttpGetSmall":
-  44045027.830 ±(99.9%) 7226254.754 ns/op [Average]
-  (min, avg, max) = (42605248.625, 44045027.830, 45152975.826), stdev = 1118270.922
-  CI (99.9%): [36818773.076, 51271282.584] (assumes normal distribution)
+  56884280.027 ±(99.9%) 17476134.415 ns/op [Average]
+  (min, avg, max) = (54530106.895, 56884280.027, 59789082.706), stdev = 2704451.146
+  CI (99.9%): [39408145.612, 74360414.441] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1097,10 +1097,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 61549933.412 ns/op
-# Warmup Iteration   2: 49931844.857 ns/op
-Iteration   1: 44303901.957 ns/op
-Iteration   2: 45781807.727 ns/op
+# Warmup Iteration   1: 77900225.231 ns/op
+# Warmup Iteration   2: 58149562.944 ns/op
+Iteration   1: 58568080.889 ns/op
+Iteration   2: 59578395.235 ns/op
 
 # Run progress: 37.32% complete, ETA 00:06:26
 # Fork: 2 of 2
@@ -1108,20 +1108,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 59730919.294 ns/op
-# Warmup Iteration   2: 47104717.318 ns/op
-Iteration   1: 42886826.917 ns/op
-Iteration   2: 42796836.750 ns/op
+# Warmup Iteration   1: 72723094.143 ns/op
+# Warmup Iteration   2: 54985878.263 ns/op
+Iteration   1: 55789067.263 ns/op
+Iteration   2: 55607488.684 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync":
-  43942343.338 ±(99.9%) 9093325.614 ns/op [Average]
-  (min, avg, max) = (42796836.750, 43942343.338, 45781807.727), stdev = 1407202.204
-  CI (99.9%): [34849017.724, 53035668.952] (assumes normal distribution)
+  57385758.018 ±(99.9%) 12879318.338 ns/op [Average]
+  (min, avg, max) = (55607488.684, 57385758.018, 59578395.235), stdev = 1993088.769
+  CI (99.9%): [44506439.680, 70265076.356] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1133,16 +1133,16 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseContentRead_ReadAs
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 38.03% complete, ETA 00:06:22
+# Run progress: 38.03% complete, ETA 00:06:23
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 67390320.600 ns/op
-# Warmup Iteration   2: 42075966.958 ns/op
-Iteration   1: 47740062.714 ns/op
-Iteration   2: 42819241.500 ns/op
+# Warmup Iteration   1: 72326249.929 ns/op
+# Warmup Iteration   2: 54935078.000 ns/op
+Iteration   1: 54967935.789 ns/op
+Iteration   2: 55795192.167 ns/op
 
 # Run progress: 38.73% complete, ETA 00:06:19
 # Fork: 2 of 2
@@ -1150,20 +1150,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 59447048.176 ns/op
-# Warmup Iteration   2: 43594994.087 ns/op
-Iteration   1: 43773363.696 ns/op
-Iteration   2: 41721444.167 ns/op
+# Warmup Iteration   1: 81801073.385 ns/op
+# Warmup Iteration   2: 57928526.833 ns/op
+Iteration   1: 58738340.389 ns/op
+Iteration   2: 61636757.706 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync":
-  44013528.019 ±(99.9%) 16943359.165 ns/op [Average]
-  (min, avg, max) = (41721444.167, 44013528.019, 47740062.714), stdev = 2622003.586
-  CI (99.9%): [27070168.855, 60956887.184] (assumes normal distribution)
+  57784556.513 ±(99.9%) 19614410.507 ns/op [Average]
+  (min, avg, max) = (54967935.789, 57784556.513, 61636757.706), stdev = 3035351.738
+  CI (99.9%): [38170146.006, 77398967.019] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1180,31 +1180,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 45.771 ns/op
-# Warmup Iteration   2: 45.286 ns/op
-Iteration   1: 44.798 ns/op
-Iteration   2: 44.880 ns/op
+# Warmup Iteration   1: 22.605 ns/op
+# Warmup Iteration   2: 21.711 ns/op
+Iteration   1: 21.220 ns/op
+Iteration   2: 21.152 ns/op
 
-# Run progress: 40.14% complete, ETA 00:06:10
+# Run progress: 40.14% complete, ETA 00:06:11
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 45.668 ns/op
-# Warmup Iteration   2: 44.899 ns/op
-Iteration   1: 44.764 ns/op
-Iteration   2: 44.743 ns/op
+# Warmup Iteration   1: 22.045 ns/op
+# Warmup Iteration   2: 21.687 ns/op
+Iteration   1: 21.589 ns/op
+Iteration   2: 21.472 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.DecrementManual":
-  44.796 ±(99.9%) 0.388 ns/op [Average]
-  (min, avg, max) = (44.743, 44.796, 44.880), stdev = 0.060
-  CI (99.9%): [44.408, 45.184] (assumes normal distribution)
+  21.358 ±(99.9%) 1.333 ns/op [Average]
+  (min, avg, max) = (21.152, 21.358, 21.589), stdev = 0.206
+  CI (99.9%): [20.025, 22.691] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1221,10 +1221,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 45.994 ns/op
-# Warmup Iteration   2: 44.875 ns/op
-Iteration   1: 44.724 ns/op
-Iteration   2: 44.725 ns/op
+# Warmup Iteration   1: 21.974 ns/op
+# Warmup Iteration   2: 23.519 ns/op
+Iteration   1: 21.346 ns/op
+Iteration   2: 21.358 ns/op
 
 # Run progress: 41.55% complete, ETA 00:06:01
 # Fork: 2 of 2
@@ -1232,20 +1232,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 45.911 ns/op
-# Warmup Iteration   2: 45.349 ns/op
-Iteration   1: 44.740 ns/op
-Iteration   2: 44.950 ns/op
+# Warmup Iteration   1: 22.015 ns/op
+# Warmup Iteration   2: 22.207 ns/op
+Iteration   1: 21.497 ns/op
+Iteration   2: 21.741 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.DecrementTP":
-  44.785 ±(99.9%) 0.714 ns/op [Average]
-  (min, avg, max) = (44.724, 44.785, 44.950), stdev = 0.110
-  CI (99.9%): [44.071, 45.499] (assumes normal distribution)
+  21.485 ±(99.9%) 1.185 ns/op [Average]
+  (min, avg, max) = (21.346, 21.485, 21.741), stdev = 0.183
+  CI (99.9%): [20.300, 22.671] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1256,16 +1256,16 @@ Result "io.github.benchjava.bench.NumericsBenchmark.DecrementTP":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.Divide
 
-# Run progress: 42.25% complete, ETA 00:05:56
+# Run progress: 42.25% complete, ETA 00:05:57
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 73.840 ns/op
-# Warmup Iteration   2: 61.517 ns/op
-Iteration   1: 61.312 ns/op
-Iteration   2: 61.460 ns/op
+# Warmup Iteration   1: 65.619 ns/op
+# Warmup Iteration   2: 54.416 ns/op
+Iteration   1: 50.310 ns/op
+Iteration   2: 54.153 ns/op
 
 # Run progress: 42.96% complete, ETA 00:05:52
 # Fork: 2 of 2
@@ -1273,20 +1273,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 75.250 ns/op
-# Warmup Iteration   2: 61.127 ns/op
-Iteration   1: 62.095 ns/op
-Iteration   2: 62.206 ns/op
+# Warmup Iteration   1: 62.642 ns/op
+# Warmup Iteration   2: 54.057 ns/op
+Iteration   1: 53.580 ns/op
+Iteration   2: 52.810 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.Divide":
-  61.768 ±(99.9%) 2.892 ns/op [Average]
-  (min, avg, max) = (61.312, 61.768, 62.206), stdev = 0.448
-  CI (99.9%): [58.876, 64.660] (assumes normal distribution)
+  52.713 ±(99.9%) 10.946 ns/op [Average]
+  (min, avg, max) = (50.310, 52.713, 54.153), stdev = 1.694
+  CI (99.9%): [41.768, 63.659] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1297,16 +1297,16 @@ Result "io.github.benchjava.bench.NumericsBenchmark.Divide":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.GetFutureTime
 
-# Run progress: 43.66% complete, ETA 00:05:47
+# Run progress: 43.66% complete, ETA 00:05:48
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 33.119 ns/op
-# Warmup Iteration   2: 33.132 ns/op
-Iteration   1: 32.969 ns/op
-Iteration   2: 32.923 ns/op
+# Warmup Iteration   1: 30.180 ns/op
+# Warmup Iteration   2: 29.937 ns/op
+Iteration   1: 29.778 ns/op
+Iteration   2: 29.551 ns/op
 
 # Run progress: 44.37% complete, ETA 00:05:43
 # Fork: 2 of 2
@@ -1314,20 +1314,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 33.318 ns/op
-# Warmup Iteration   2: 33.386 ns/op
-Iteration   1: 32.744 ns/op
-Iteration   2: 32.777 ns/op
+# Warmup Iteration   1: 30.900 ns/op
+# Warmup Iteration   2: 31.568 ns/op
+Iteration   1: 30.402 ns/op
+Iteration   2: 29.630 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.GetFutureTime":
-  32.853 ±(99.9%) 0.708 ns/op [Average]
-  (min, avg, max) = (32.744, 32.853, 32.969), stdev = 0.110
-  CI (99.9%): [32.145, 33.562] (assumes normal distribution)
+  29.840 ±(99.9%) 2.498 ns/op [Average]
+  (min, avg, max) = (29.551, 29.840, 30.402), stdev = 0.387
+  CI (99.9%): [27.342, 32.338] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1338,16 +1338,16 @@ Result "io.github.benchjava.bench.NumericsBenchmark.GetFutureTime":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.GuidParse
 
-# Run progress: 45.07% complete, ETA 00:05:38
+# Run progress: 45.07% complete, ETA 00:05:39
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 21.876 ns/op
-# Warmup Iteration   2: 20.301 ns/op
-Iteration   1: 19.999 ns/op
-Iteration   2: 19.894 ns/op
+# Warmup Iteration   1: 16.813 ns/op
+# Warmup Iteration   2: 13.977 ns/op
+Iteration   1: 14.064 ns/op
+Iteration   2: 14.247 ns/op
 
 # Run progress: 45.77% complete, ETA 00:05:34
 # Fork: 2 of 2
@@ -1355,20 +1355,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 21.906 ns/op
-# Warmup Iteration   2: 20.240 ns/op
-Iteration   1: 19.920 ns/op
-Iteration   2: 19.887 ns/op
+# Warmup Iteration   1: 15.636 ns/op
+# Warmup Iteration   2: 14.041 ns/op
+Iteration   1: 14.704 ns/op
+Iteration   2: 14.604 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.GuidParse":
-  19.925 ±(99.9%) 0.331 ns/op [Average]
-  (min, avg, max) = (19.887, 19.925, 19.999), stdev = 0.051
-  CI (99.9%): [19.594, 20.256] (assumes normal distribution)
+  14.404 ±(99.9%) 1.939 ns/op [Average]
+  (min, avg, max) = (14.064, 14.404, 14.704), stdev = 0.300
+  CI (99.9%): [12.465, 16.344] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1379,16 +1379,16 @@ Result "io.github.benchjava.bench.NumericsBenchmark.GuidParse":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min
 
-# Run progress: 46.48% complete, ETA 00:05:29
+# Run progress: 46.48% complete, ETA 00:05:30
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 69.553 ns/op
-# Warmup Iteration   2: 62.021 ns/op
-Iteration   1: 62.165 ns/op
-Iteration   2: 62.312 ns/op
+# Warmup Iteration   1: 53.935 ns/op
+# Warmup Iteration   2: 44.649 ns/op
+Iteration   1: 46.681 ns/op
+Iteration   2: 44.973 ns/op
 
 # Run progress: 47.18% complete, ETA 00:05:25
 # Fork: 2 of 2
@@ -1396,20 +1396,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 69.778 ns/op
-# Warmup Iteration   2: 61.877 ns/op
-Iteration   1: 62.744 ns/op
-Iteration   2: 61.217 ns/op
+# Warmup Iteration   1: 54.979 ns/op
+# Warmup Iteration   2: 44.362 ns/op
+Iteration   1: 47.913 ns/op
+Iteration   2: 45.545 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min":
-  62.110 ±(99.9%) 4.161 ns/op [Average]
-  (min, avg, max) = (61.217, 62.110, 62.744), stdev = 0.644
-  CI (99.9%): [57.949, 66.270] (assumes normal distribution)
+  46.278 ±(99.9%) 8.407 ns/op [Average]
+  (min, avg, max) = (44.973, 46.278, 47.913), stdev = 1.301
+  CI (99.9%): [37.871, 54.685] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1420,16 +1420,16 @@ Result "io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.TranscodeParse
 
-# Run progress: 47.89% complete, ETA 00:05:20
+# Run progress: 47.89% complete, ETA 00:05:21
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 32.585 ns/op
-# Warmup Iteration   2: 27.380 ns/op
-Iteration   1: 27.414 ns/op
-Iteration   2: 28.224 ns/op
+# Warmup Iteration   1: 21.102 ns/op
+# Warmup Iteration   2: 18.178 ns/op
+Iteration   1: 19.789 ns/op
+Iteration   2: 17.876 ns/op
 
 # Run progress: 48.59% complete, ETA 00:05:16
 # Fork: 2 of 2
@@ -1437,20 +1437,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 33.914 ns/op
-# Warmup Iteration   2: 27.499 ns/op
-Iteration   1: 27.635 ns/op
-Iteration   2: 27.503 ns/op
+# Warmup Iteration   1: 21.274 ns/op
+# Warmup Iteration   2: 18.085 ns/op
+Iteration   1: 17.459 ns/op
+Iteration   2: 17.890 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse":
-  27.694 ±(99.9%) 2.356 ns/op [Average]
-  (min, avg, max) = (27.414, 27.694, 28.224), stdev = 0.365
-  CI (99.9%): [25.337, 30.050] (assumes normal distribution)
+  18.253 ±(99.9%) 6.739 ns/op [Average]
+  (min, avg, max) = (17.459, 18.253, 19.789), stdev = 1.043
+  CI (99.9%): [11.514, 24.992] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1467,10 +1467,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 366.853 ns/op
-# Warmup Iteration   2: 250.733 ns/op
-Iteration   1: 240.957 ns/op
-Iteration   2: 241.458 ns/op
+# Warmup Iteration   1: 276.795 ns/op
+# Warmup Iteration   2: 196.119 ns/op
+Iteration   1: 195.363 ns/op
+Iteration   2: 186.574 ns/op
 
 # Run progress: 50.00% complete, ETA 00:05:07
 # Fork: 2 of 2
@@ -1478,20 +1478,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 366.045 ns/op
-# Warmup Iteration   2: 252.765 ns/op
-Iteration   1: 240.197 ns/op
-Iteration   2: 240.341 ns/op
+# Warmup Iteration   1: 252.083 ns/op
+# Warmup Iteration   2: 187.432 ns/op
+Iteration   1: 173.503 ns/op
+Iteration   2: 186.976 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse_Version":
-  240.738 ±(99.9%) 3.761 ns/op [Average]
-  (min, avg, max) = (240.197, 240.738, 241.458), stdev = 0.582
-  CI (99.9%): [236.977, 244.499] (assumes normal distribution)
+  185.604 ±(99.9%) 58.335 ns/op [Average]
+  (min, avg, max) = (173.503, 185.604, 195.363), stdev = 9.027
+  CI (99.9%): [127.269, 243.939] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1508,10 +1508,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 22.545 ns/op
-# Warmup Iteration   2: 21.417 ns/op
-Iteration   1: 18.206 ns/op
-Iteration   2: 18.197 ns/op
+# Warmup Iteration   1: 16.966 ns/op
+# Warmup Iteration   2: 14.884 ns/op
+Iteration   1: 12.944 ns/op
+Iteration   2: 12.987 ns/op
 
 # Run progress: 51.41% complete, ETA 00:04:58
 # Fork: 2 of 2
@@ -1519,20 +1519,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 22.795 ns/op
-# Warmup Iteration   2: 20.738 ns/op
-Iteration   1: 18.202 ns/op
-Iteration   2: 18.211 ns/op
+# Warmup Iteration   1: 16.557 ns/op
+# Warmup Iteration   2: 14.572 ns/op
+Iteration   1: 13.563 ns/op
+Iteration   2: 12.974 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TryWriteBytes":
-  18.204 ±(99.9%) 0.038 ns/op [Average]
-  (min, avg, max) = (18.197, 18.204, 18.211), stdev = 0.006
-  CI (99.9%): [18.166, 18.242] (assumes normal distribution)
+  13.117 ±(99.9%) 1.925 ns/op [Average]
+  (min, avg, max) = (12.944, 13.117, 13.563), stdev = 0.298
+  CI (99.9%): [11.192, 15.042] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1549,10 +1549,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 33.369 ns/op
-# Warmup Iteration   2: 27.511 ns/op
-Iteration   1: 27.387 ns/op
-Iteration   2: 27.431 ns/op
+# Warmup Iteration   1: 21.063 ns/op
+# Warmup Iteration   2: 17.644 ns/op
+Iteration   1: 17.454 ns/op
+Iteration   2: 17.561 ns/op
 
 # Run progress: 52.82% complete, ETA 00:04:49
 # Fork: 2 of 2
@@ -1560,20 +1560,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 32.335 ns/op
-# Warmup Iteration   2: 27.364 ns/op
-Iteration   1: 27.446 ns/op
-Iteration   2: 27.523 ns/op
+# Warmup Iteration   1: 20.825 ns/op
+# Warmup Iteration   2: 17.740 ns/op
+Iteration   1: 17.548 ns/op
+Iteration   2: 17.521 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.Utf8ParserParse":
-  27.447 ±(99.9%) 0.365 ns/op [Average]
-  (min, avg, max) = (27.387, 27.447, 27.523), stdev = 0.057
-  CI (99.9%): [27.081, 27.812] (assumes normal distribution)
+  17.521 ±(99.9%) 0.309 ns/op [Average]
+  (min, avg, max) = (17.454, 17.521, 17.561), stdev = 0.048
+  CI (99.9%): [17.212, 17.830] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1590,10 +1590,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 338.479 ns/op
-# Warmup Iteration   2: 231.267 ns/op
-Iteration   1: 220.749 ns/op
-Iteration   2: 220.113 ns/op
+# Warmup Iteration   1: 246.024 ns/op
+# Warmup Iteration   2: 166.709 ns/op
+Iteration   1: 166.767 ns/op
+Iteration   2: 170.969 ns/op
 
 # Run progress: 54.23% complete, ETA 00:04:41
 # Fork: 2 of 2
@@ -1601,20 +1601,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 350.188 ns/op
-# Warmup Iteration   2: 238.887 ns/op
-Iteration   1: 226.095 ns/op
-Iteration   2: 225.517 ns/op
+# Warmup Iteration   1: 256.157 ns/op
+# Warmup Iteration   2: 189.852 ns/op
+Iteration   1: 185.567 ns/op
+Iteration   2: 184.178 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.VersionParse":
-  223.119 ±(99.9%) 20.181 ns/op [Average]
-  (min, avg, max) = (220.113, 223.119, 226.095), stdev = 3.123
-  CI (99.9%): [202.938, 243.299] (assumes normal distribution)
+  176.870 ±(99.9%) 60.838 ns/op [Average]
+  (min, avg, max) = (166.767, 176.870, 185.567), stdev = 9.415
+  CI (99.9%): [116.032, 237.708] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1632,10 +1632,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 212.420 ns/op
-# Warmup Iteration   2: 184.742 ns/op
-Iteration   1: 199.404 ns/op
-Iteration   2: 199.211 ns/op
+# Warmup Iteration   1: 162.762 ns/op
+# Warmup Iteration   2: 138.134 ns/op
+Iteration   1: 145.063 ns/op
+Iteration   2: 145.068 ns/op
 
 # Run progress: 55.63% complete, ETA 00:04:32
 # Fork: 2 of 2
@@ -1643,20 +1643,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 210.971 ns/op
-# Warmup Iteration   2: 182.861 ns/op
-Iteration   1: 196.136 ns/op
-Iteration   2: 196.038 ns/op
+# Warmup Iteration   1: 160.476 ns/op
+# Warmup Iteration   2: 145.377 ns/op
+Iteration   1: 144.690 ns/op
+Iteration   2: 145.105 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  197.697 ±(99.9%) 12.028 ns/op [Average]
-  (min, avg, max) = (196.038, 197.697, 199.404), stdev = 1.861
-  CI (99.9%): [185.669, 209.726] (assumes normal distribution)
+  144.981 ±(99.9%) 1.262 ns/op [Average]
+  (min, avg, max) = (144.690, 144.981, 145.105), stdev = 0.195
+  CI (99.9%): [143.719, 146.244] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1674,10 +1674,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1880.356 ns/op
-# Warmup Iteration   2: 1599.997 ns/op
-Iteration   1: 1666.912 ns/op
-Iteration   2: 1672.282 ns/op
+# Warmup Iteration   1: 1389.018 ns/op
+# Warmup Iteration   2: 1213.628 ns/op
+Iteration   1: 1275.779 ns/op
+Iteration   2: 1325.230 ns/op
 
 # Run progress: 57.04% complete, ETA 00:04:23
 # Fork: 2 of 2
@@ -1685,20 +1685,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1879.631 ns/op
-# Warmup Iteration   2: 1611.104 ns/op
-Iteration   1: 1672.474 ns/op
-Iteration   2: 1671.602 ns/op
+# Warmup Iteration   1: 1520.166 ns/op
+# Warmup Iteration   2: 1211.385 ns/op
+Iteration   1: 1285.677 ns/op
+Iteration   2: 1291.013 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  1670.817 ±(99.9%) 16.997 ns/op [Average]
-  (min, avg, max) = (1666.912, 1670.817, 1672.474), stdev = 2.630
-  CI (99.9%): [1653.820, 1687.815] (assumes normal distribution)
+  1294.425 ±(99.9%) 138.834 ns/op [Average]
+  (min, avg, max) = (1275.779, 1294.425, 1325.230), stdev = 21.485
+  CI (99.9%): [1155.591, 1433.258] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1716,10 +1716,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 25358.856 ns/op
-# Warmup Iteration   2: 23243.475 ns/op
-Iteration   1: 22787.034 ns/op
-Iteration   2: 23332.490 ns/op
+# Warmup Iteration   1: 18485.264 ns/op
+# Warmup Iteration   2: 17195.327 ns/op
+Iteration   1: 17234.768 ns/op
+Iteration   2: 17597.670 ns/op
 
 # Run progress: 58.45% complete, ETA 00:04:14
 # Fork: 2 of 2
@@ -1727,20 +1727,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 25341.894 ns/op
-# Warmup Iteration   2: 23231.169 ns/op
-Iteration   1: 22913.857 ns/op
-Iteration   2: 23547.861 ns/op
+# Warmup Iteration   1: 18440.849 ns/op
+# Warmup Iteration   2: 17316.375 ns/op
+Iteration   1: 17916.205 ns/op
+Iteration   2: 16933.503 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  23145.311 ±(99.9%) 2296.857 ns/op [Average]
-  (min, avg, max) = (22787.034, 23145.311, 23547.861), stdev = 355.441
-  CI (99.9%): [20848.453, 25442.168] (assumes normal distribution)
+  17420.537 ±(99.9%) 2763.777 ns/op [Average]
+  (min, avg, max) = (16933.503, 17420.537, 17916.205), stdev = 427.697
+  CI (99.9%): [14656.760, 20184.313] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1758,10 +1758,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 21.557 ns/op
-# Warmup Iteration   2: 21.343 ns/op
-Iteration   1: 20.608 ns/op
-Iteration   2: 20.613 ns/op
+# Warmup Iteration   1: 16.605 ns/op
+# Warmup Iteration   2: 16.261 ns/op
+Iteration   1: 16.197 ns/op
+Iteration   2: 16.352 ns/op
 
 # Run progress: 59.86% complete, ETA 00:04:05
 # Fork: 2 of 2
@@ -1769,20 +1769,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 21.549 ns/op
-# Warmup Iteration   2: 21.690 ns/op
-Iteration   1: 20.597 ns/op
-Iteration   2: 20.598 ns/op
+# Warmup Iteration   1: 16.402 ns/op
+# Warmup Iteration   2: 15.783 ns/op
+Iteration   1: 16.003 ns/op
+Iteration   2: 15.910 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  20.604 ±(99.9%) 0.050 ns/op [Average]
-  (min, avg, max) = (20.597, 20.604, 20.613), stdev = 0.008
-  CI (99.9%): [20.554, 20.654] (assumes normal distribution)
+  16.115 ±(99.9%) 1.279 ns/op [Average]
+  (min, avg, max) = (15.910, 16.115, 16.352), stdev = 0.198
+  CI (99.9%): [14.837, 17.394] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1800,31 +1800,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 40.888 ns/op
-# Warmup Iteration   2: 40.548 ns/op
-Iteration   1: 37.971 ns/op
-Iteration   2: 37.975 ns/op
+# Warmup Iteration   1: 29.307 ns/op
+# Warmup Iteration   2: 28.691 ns/op
+Iteration   1: 29.230 ns/op
+Iteration   2: 29.193 ns/op
 
-# Run progress: 61.27% complete, ETA 00:03:57
+# Run progress: 61.27% complete, ETA 00:03:56
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 40.828 ns/op
-# Warmup Iteration   2: 41.494 ns/op
-Iteration   1: 38.042 ns/op
-Iteration   2: 38.088 ns/op
+# Warmup Iteration   1: 29.322 ns/op
+# Warmup Iteration   2: 28.940 ns/op
+Iteration   1: 29.179 ns/op
+Iteration   2: 29.555 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  38.019 ±(99.9%) 0.364 ns/op [Average]
-  (min, avg, max) = (37.971, 38.019, 38.088), stdev = 0.056
-  CI (99.9%): [37.656, 38.383] (assumes normal distribution)
+  29.289 ±(99.9%) 1.152 ns/op [Average]
+  (min, avg, max) = (29.179, 29.289, 29.555), stdev = 0.178
+  CI (99.9%): [28.137, 30.441] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1842,10 +1842,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 74.603 ns/op
-# Warmup Iteration   2: 74.951 ns/op
-Iteration   1: 72.743 ns/op
-Iteration   2: 72.792 ns/op
+# Warmup Iteration   1: 57.524 ns/op
+# Warmup Iteration   2: 57.940 ns/op
+Iteration   1: 56.544 ns/op
+Iteration   2: 55.910 ns/op
 
 # Run progress: 62.68% complete, ETA 00:03:48
 # Fork: 2 of 2
@@ -1853,20 +1853,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 74.537 ns/op
-# Warmup Iteration   2: 74.156 ns/op
-Iteration   1: 72.757 ns/op
-Iteration   2: 72.751 ns/op
+# Warmup Iteration   1: 56.393 ns/op
+# Warmup Iteration   2: 55.685 ns/op
+Iteration   1: 56.635 ns/op
+Iteration   2: 58.100 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  72.761 ±(99.9%) 0.140 ns/op [Average]
-  (min, avg, max) = (72.743, 72.761, 72.792), stdev = 0.022
-  CI (99.9%): [72.621, 72.901] (assumes normal distribution)
+  56.797 ±(99.9%) 5.988 ns/op [Average]
+  (min, avg, max) = (55.910, 56.797, 58.100), stdev = 0.927
+  CI (99.9%): [50.809, 62.786] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1884,10 +1884,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 343.704 ns/op
-# Warmup Iteration   2: 404.991 ns/op
-Iteration   1: 348.109 ns/op
-Iteration   2: 283.644 ns/op
+# Warmup Iteration   1: 329.084 ns/op
+# Warmup Iteration   2: 327.542 ns/op
+Iteration   1: 277.863 ns/op
+Iteration   2: 265.686 ns/op
 
 # Run progress: 64.08% complete, ETA 00:03:39
 # Fork: 2 of 2
@@ -1895,20 +1895,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 346.417 ns/op
-# Warmup Iteration   2: 351.902 ns/op
-Iteration   1: 306.757 ns/op
-Iteration   2: 273.912 ns/op
+# Warmup Iteration   1: 320.514 ns/op
+# Warmup Iteration   2: 302.024 ns/op
+Iteration   1: 309.401 ns/op
+Iteration   2: 275.855 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  303.105 ±(99.9%) 213.332 ns/op [Average]
-  (min, avg, max) = (273.912, 303.105, 348.109), stdev = 33.013
-  CI (99.9%): [89.773, 516.437] (assumes normal distribution)
+  282.201 ±(99.9%) 122.134 ns/op [Average]
+  (min, avg, max) = (265.686, 282.201, 309.401), stdev = 18.900
+  CI (99.9%): [160.067, 404.335] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1926,10 +1926,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 337.633 ns/op
-# Warmup Iteration   2: 362.923 ns/op
-Iteration   1: 318.401 ns/op
-Iteration   2: 272.099 ns/op
+# Warmup Iteration   1: 333.435 ns/op
+# Warmup Iteration   2: 322.527 ns/op
+Iteration   1: 293.535 ns/op
+Iteration   2: 293.880 ns/op
 
 # Run progress: 65.49% complete, ETA 00:03:31
 # Fork: 2 of 2
@@ -1937,20 +1937,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 338.314 ns/op
-# Warmup Iteration   2: 363.600 ns/op
-Iteration   1: 309.393 ns/op
-Iteration   2: 272.274 ns/op
+# Warmup Iteration   1: 324.352 ns/op
+# Warmup Iteration   2: 325.698 ns/op
+Iteration   1: 282.133 ns/op
+Iteration   2: 281.779 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  293.042 ±(99.9%) 157.419 ns/op [Average]
-  (min, avg, max) = (272.099, 293.042, 318.401), stdev = 24.361
-  CI (99.9%): [135.623, 450.461] (assumes normal distribution)
+  287.832 ±(99.9%) 43.862 ns/op [Average]
+  (min, avg, max) = (281.779, 287.832, 293.880), stdev = 6.788
+  CI (99.9%): [243.970, 331.694] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1962,16 +1962,16 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.New
 # Parameters: (bytesLen = 64)
 
-# Run progress: 66.20% complete, ETA 00:03:27
+# Run progress: 66.20% complete, ETA 00:03:26
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 344.301 ns/op
-# Warmup Iteration   2: 382.645 ns/op
-Iteration   1: 331.681 ns/op
-Iteration   2: 275.774 ns/op
+# Warmup Iteration   1: 322.251 ns/op
+# Warmup Iteration   2: 328.983 ns/op
+Iteration   1: 308.587 ns/op
+Iteration   2: 270.320 ns/op
 
 # Run progress: 66.90% complete, ETA 00:03:22
 # Fork: 2 of 2
@@ -1979,20 +1979,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 342.045 ns/op
-# Warmup Iteration   2: 402.015 ns/op
-Iteration   1: 339.495 ns/op
-Iteration   2: 276.706 ns/op
+# Warmup Iteration   1: 321.443 ns/op
+# Warmup Iteration   2: 325.341 ns/op
+Iteration   1: 287.005 ns/op
+Iteration   2: 278.091 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  305.914 ±(99.9%) 222.390 ns/op [Average]
-  (min, avg, max) = (275.774, 305.914, 339.495), stdev = 34.415
-  CI (99.9%): [83.524, 528.304] (assumes normal distribution)
+  286.001 ±(99.9%) 106.807 ns/op [Average]
+  (min, avg, max) = (270.320, 286.001, 308.587), stdev = 16.528
+  CI (99.9%): [179.194, 392.807] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2010,31 +2010,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.225 ns/op
-# Warmup Iteration   2: 2.724 ns/op
-Iteration   1: 2.477 ns/op
-Iteration   2: 2.483 ns/op
+# Warmup Iteration   1: 3.220 ns/op
+# Warmup Iteration   2: 2.132 ns/op
+Iteration   1: 2.154 ns/op
+Iteration   2: 2.353 ns/op
 
-# Run progress: 68.31% complete, ETA 00:03:14
+# Run progress: 68.31% complete, ETA 00:03:13
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.269 ns/op
-# Warmup Iteration   2: 2.724 ns/op
-Iteration   1: 2.511 ns/op
-Iteration   2: 2.535 ns/op
+# Warmup Iteration   1: 3.025 ns/op
+# Warmup Iteration   2: 2.126 ns/op
+Iteration   1: 2.084 ns/op
+Iteration   2: 2.043 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.501 ±(99.9%) 0.172 ns/op [Average]
-  (min, avg, max) = (2.477, 2.501, 2.535), stdev = 0.027
-  CI (99.9%): [2.329, 2.674] (assumes normal distribution)
+  2.158 ±(99.9%) 0.888 ns/op [Average]
+  (min, avg, max) = (2.043, 2.158, 2.353), stdev = 0.137
+  CI (99.9%): [1.270, 3.046] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2052,10 +2052,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.143 ns/op
-# Warmup Iteration   2: 2.710 ns/op
-Iteration   1: 2.512 ns/op
-Iteration   2: 2.512 ns/op
+# Warmup Iteration   1: 3.011 ns/op
+# Warmup Iteration   2: 2.065 ns/op
+Iteration   1: 2.016 ns/op
+Iteration   2: 1.997 ns/op
 
 # Run progress: 69.72% complete, ETA 00:03:05
 # Fork: 2 of 2
@@ -2063,20 +2063,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.151 ns/op
-# Warmup Iteration   2: 2.715 ns/op
-Iteration   1: 2.496 ns/op
-Iteration   2: 2.497 ns/op
+# Warmup Iteration   1: 2.910 ns/op
+# Warmup Iteration   2: 2.086 ns/op
+Iteration   1: 1.999 ns/op
+Iteration   2: 2.001 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.504 ±(99.9%) 0.058 ns/op [Average]
-  (min, avg, max) = (2.496, 2.504, 2.512), stdev = 0.009
-  CI (99.9%): [2.446, 2.562] (assumes normal distribution)
+  2.003 ±(99.9%) 0.055 ns/op [Average]
+  (min, avg, max) = (1.997, 2.003, 2.016), stdev = 0.009
+  CI (99.9%): [1.948, 2.058] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2088,16 +2088,16 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.Old
 # Parameters: (bytesLen = 64)
 
-# Run progress: 70.42% complete, ETA 00:03:01
+# Run progress: 70.42% complete, ETA 00:03:00
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.130 ns/op
-# Warmup Iteration   2: 2.745 ns/op
-Iteration   1: 2.538 ns/op
-Iteration   2: 2.515 ns/op
+# Warmup Iteration   1: 3.087 ns/op
+# Warmup Iteration   2: 2.097 ns/op
+Iteration   1: 2.005 ns/op
+Iteration   2: 2.021 ns/op
 
 # Run progress: 71.13% complete, ETA 00:02:56
 # Fork: 2 of 2
@@ -2105,20 +2105,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 4.113 ns/op
-# Warmup Iteration   2: 2.733 ns/op
-Iteration   1: 2.538 ns/op
-Iteration   2: 2.647 ns/op
+# Warmup Iteration   1: 2.875 ns/op
+# Warmup Iteration   2: 2.078 ns/op
+Iteration   1: 2.029 ns/op
+Iteration   2: 2.023 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.559 ±(99.9%) 0.382 ns/op [Average]
-  (min, avg, max) = (2.515, 2.559, 2.647), stdev = 0.059
-  CI (99.9%): [2.177, 2.942] (assumes normal distribution)
+  2.020 ±(99.9%) 0.067 ns/op [Average]
+  (min, avg, max) = (2.005, 2.020, 2.029), stdev = 0.010
+  CI (99.9%): [1.952, 2.087] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2136,31 +2136,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 17.391 ns/op
-# Warmup Iteration   2: 16.672 ns/op
-Iteration   1: 16.586 ns/op
-Iteration   2: 16.487 ns/op
+# Warmup Iteration   1: 12.387 ns/op
+# Warmup Iteration   2: 12.233 ns/op
+Iteration   1: 11.751 ns/op
+Iteration   2: 11.725 ns/op
 
-# Run progress: 72.54% complete, ETA 00:02:48
+# Run progress: 72.54% complete, ETA 00:02:47
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 17.441 ns/op
-# Warmup Iteration   2: 16.504 ns/op
-Iteration   1: 16.510 ns/op
-Iteration   2: 16.480 ns/op
+# Warmup Iteration   1: 12.330 ns/op
+# Warmup Iteration   2: 12.662 ns/op
+Iteration   1: 11.763 ns/op
+Iteration   2: 11.767 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  16.515 ±(99.9%) 0.313 ns/op [Average]
-  (min, avg, max) = (16.480, 16.515, 16.586), stdev = 0.048
-  CI (99.9%): [16.203, 16.828] (assumes normal distribution)
+  11.752 ±(99.9%) 0.122 ns/op [Average]
+  (min, avg, max) = (11.725, 11.752, 11.767), stdev = 0.019
+  CI (99.9%): [11.630, 11.873] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2178,10 +2178,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 29.846 ns/op
-# Warmup Iteration   2: 29.610 ns/op
-Iteration   1: 29.064 ns/op
-Iteration   2: 29.081 ns/op
+# Warmup Iteration   1: 21.095 ns/op
+# Warmup Iteration   2: 20.659 ns/op
+Iteration   1: 20.234 ns/op
+Iteration   2: 20.266 ns/op
 
 # Run progress: 73.94% complete, ETA 00:02:39
 # Fork: 2 of 2
@@ -2189,20 +2189,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 29.866 ns/op
-# Warmup Iteration   2: 29.132 ns/op
-Iteration   1: 28.996 ns/op
-Iteration   2: 28.963 ns/op
+# Warmup Iteration   1: 21.084 ns/op
+# Warmup Iteration   2: 22.408 ns/op
+Iteration   1: 20.687 ns/op
+Iteration   2: 20.278 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  29.026 ±(99.9%) 0.360 ns/op [Average]
-  (min, avg, max) = (28.963, 29.026, 29.081), stdev = 0.056
-  CI (99.9%): [28.666, 29.386] (assumes normal distribution)
+  20.366 ±(99.9%) 1.387 ns/op [Average]
+  (min, avg, max) = (20.234, 20.366, 20.687), stdev = 0.215
+  CI (99.9%): [18.980, 21.753] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2214,16 +2214,16 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8
 # Parameters: (bytesLen = 64)
 
-# Run progress: 74.65% complete, ETA 00:02:35
+# Run progress: 74.65% complete, ETA 00:02:34
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 55.347 ns/op
-# Warmup Iteration   2: 54.525 ns/op
-Iteration   1: 54.142 ns/op
-Iteration   2: 54.132 ns/op
+# Warmup Iteration   1: 39.194 ns/op
+# Warmup Iteration   2: 38.780 ns/op
+Iteration   1: 37.908 ns/op
+Iteration   2: 37.955 ns/op
 
 # Run progress: 75.35% complete, ETA 00:02:30
 # Fork: 2 of 2
@@ -2231,20 +2231,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 55.374 ns/op
-# Warmup Iteration   2: 54.189 ns/op
-Iteration   1: 54.164 ns/op
-Iteration   2: 54.085 ns/op
+# Warmup Iteration   1: 38.702 ns/op
+# Warmup Iteration   2: 39.407 ns/op
+Iteration   1: 37.711 ns/op
+Iteration   2: 38.068 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  54.131 ±(99.9%) 0.217 ns/op [Average]
-  (min, avg, max) = (54.085, 54.131, 54.164), stdev = 0.034
-  CI (99.9%): [53.914, 54.348] (assumes normal distribution)
+  37.910 ±(99.9%) 0.962 ns/op [Average]
+  (min, avg, max) = (37.711, 37.910, 38.068), stdev = 0.149
+  CI (99.9%): [36.948, 38.873] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2261,10 +2261,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 10.375 ns/op
-# Warmup Iteration   2: 11.344 ns/op
-Iteration   1: 9.277 ns/op
-Iteration   2: 9.286 ns/op
+# Warmup Iteration   1: 7.054 ns/op
+# Warmup Iteration   2: 6.166 ns/op
+Iteration   1: 6.156 ns/op
+Iteration   2: 6.102 ns/op
 
 # Run progress: 76.76% complete, ETA 00:02:21
 # Fork: 2 of 2
@@ -2272,20 +2272,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 10.232 ns/op
-# Warmup Iteration   2: 11.343 ns/op
-Iteration   1: 8.682 ns/op
-Iteration   2: 8.676 ns/op
+# Warmup Iteration   1: 7.519 ns/op
+# Warmup Iteration   2: 6.076 ns/op
+Iteration   1: 6.333 ns/op
+Iteration   2: 6.124 ns/op
 
 
 Result "io.github.benchjava.bench.ReflectionBenchmark.ParseAndGetName":
-  8.980 ±(99.9%) 2.247 ns/op [Average]
-  (min, avg, max) = (8.676, 8.980, 9.286), stdev = 0.348
-  CI (99.9%): [6.734, 11.227] (assumes normal distribution)
+  6.179 ±(99.9%) 0.681 ns/op [Average]
+  (min, avg, max) = (6.102, 6.179, 6.333), stdev = 0.105
+  CI (99.9%): [5.498, 6.860] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2303,10 +2303,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 361.650 ns/op
-# Warmup Iteration   2: 326.157 ns/op
-Iteration   1: 311.295 ns/op
-Iteration   2: 310.884 ns/op
+# Warmup Iteration   1: 245.375 ns/op
+# Warmup Iteration   2: 236.732 ns/op
+Iteration   1: 221.798 ns/op
+Iteration   2: 225.572 ns/op
 
 # Run progress: 78.17% complete, ETA 00:02:13
 # Fork: 2 of 2
@@ -2314,20 +2314,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 357.156 ns/op
-# Warmup Iteration   2: 326.800 ns/op
-Iteration   1: 311.798 ns/op
-Iteration   2: 311.154 ns/op
+# Warmup Iteration   1: 238.697 ns/op
+# Warmup Iteration   2: 215.115 ns/op
+Iteration   1: 208.553 ns/op
+Iteration   2: 203.231 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  311.283 ±(99.9%) 2.479 ns/op [Average]
-  (min, avg, max) = (310.884, 311.283, 311.798), stdev = 0.384
-  CI (99.9%): [308.804, 313.762] (assumes normal distribution)
+  214.788 ±(99.9%) 68.577 ns/op [Average]
+  (min, avg, max) = (203.231, 214.788, 225.572), stdev = 10.612
+  CI (99.9%): [146.211, 283.365] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2339,16 +2339,16 @@ Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
 # Benchmark: io.github.benchjava.bench.RegexAndStringBenchmark.Count
 # Parameters: (len = 1024)
 
-# Run progress: 78.87% complete, ETA 00:02:09
+# Run progress: 78.87% complete, ETA 00:02:08
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1916.806 ns/op
-# Warmup Iteration   2: 1740.328 ns/op
-Iteration   1: 1668.881 ns/op
-Iteration   2: 1697.898 ns/op
+# Warmup Iteration   1: 1348.707 ns/op
+# Warmup Iteration   2: 1097.828 ns/op
+Iteration   1: 1075.616 ns/op
+Iteration   2: 1065.701 ns/op
 
 # Run progress: 79.58% complete, ETA 00:02:04
 # Fork: 2 of 2
@@ -2356,20 +2356,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1924.242 ns/op
-# Warmup Iteration   2: 1741.097 ns/op
-Iteration   1: 1667.134 ns/op
-Iteration   2: 1695.682 ns/op
+# Warmup Iteration   1: 1215.156 ns/op
+# Warmup Iteration   2: 1116.237 ns/op
+Iteration   1: 1089.053 ns/op
+Iteration   2: 1063.090 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  1682.399 ±(99.9%) 107.639 ns/op [Average]
-  (min, avg, max) = (1667.134, 1682.399, 1697.898), stdev = 16.657
-  CI (99.9%): [1574.760, 1790.038] (assumes normal distribution)
+  1073.365 ±(99.9%) 76.047 ns/op [Average]
+  (min, avg, max) = (1063.090, 1073.365, 1089.053), stdev = 11.768
+  CI (99.9%): [997.318, 1149.412] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2387,31 +2387,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 13365.449 ns/op
-# Warmup Iteration   2: 12605.298 ns/op
-Iteration   1: 13553.374 ns/op
-Iteration   2: 13541.857 ns/op
+# Warmup Iteration   1: 21866.145 ns/op
+# Warmup Iteration   2: 21431.078 ns/op
+Iteration   1: 20255.309 ns/op
+Iteration   2: 20599.519 ns/op
 
-# Run progress: 80.99% complete, ETA 00:01:56
+# Run progress: 80.99% complete, ETA 00:01:55
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 34001.497 ns/op
-# Warmup Iteration   2: 33303.303 ns/op
-Iteration   1: 33620.321 ns/op
-Iteration   2: 32212.306 ns/op
+# Warmup Iteration   1: 22159.317 ns/op
+# Warmup Iteration   2: 21632.166 ns/op
+Iteration   1: 20777.033 ns/op
+Iteration   2: 20549.240 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  23231.964 ±(99.9%) 72356.756 ns/op [Average]
-  (min, avg, max) = (13541.857, 23231.964, 33620.321), stdev = 11197.288
-  CI (99.9%): [≈ 0, 95588.720] (assumes normal distribution)
+  20545.275 ±(99.9%) 1399.686 ns/op [Average]
+  (min, avg, max) = (20255.309, 20545.275, 20777.033), stdev = 216.603
+  CI (99.9%): [19145.589, 21944.961] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2428,10 +2428,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2.758 ns/op
-# Warmup Iteration   2: 2.484 ns/op
-Iteration   1: 2.449 ns/op
-Iteration   2: 2.453 ns/op
+# Warmup Iteration   1: 1.677 ns/op
+# Warmup Iteration   2: 1.565 ns/op
+Iteration   1: 1.701 ns/op
+Iteration   2: 1.713 ns/op
 
 # Run progress: 82.39% complete, ETA 00:01:47
 # Fork: 2 of 2
@@ -2439,20 +2439,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2.763 ns/op
-# Warmup Iteration   2: 2.457 ns/op
-Iteration   1: 2.453 ns/op
-Iteration   2: 2.454 ns/op
+# Warmup Iteration   1: 1.677 ns/op
+# Warmup Iteration   2: 1.570 ns/op
+Iteration   1: 1.736 ns/op
+Iteration   2: 1.776 ns/op
 
 
 Result "io.github.benchjava.bench.SearchValuesBenchmark.ContainsAny":
-  2.452 ±(99.9%) 0.012 ns/op [Average]
-  (min, avg, max) = (2.449, 2.452, 2.454), stdev = 0.002
-  CI (99.9%): [2.440, 2.465] (assumes normal distribution)
+  1.731 ±(99.9%) 0.214 ns/op [Average]
+  (min, avg, max) = (1.701, 1.731, 1.776), stdev = 0.033
+  CI (99.9%): [1.518, 1.945] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2463,16 +2463,16 @@ Result "io.github.benchjava.bench.SearchValuesBenchmark.ContainsAny":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.SearchValuesBenchmark.IndexOfAny
 
-# Run progress: 83.10% complete, ETA 00:01:43
+# Run progress: 83.10% complete, ETA 00:01:42
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2.758 ns/op
-# Warmup Iteration   2: 2.763 ns/op
-Iteration   1: 2.822 ns/op
-Iteration   2: 2.829 ns/op
+# Warmup Iteration   1: 1.773 ns/op
+# Warmup Iteration   2: 1.933 ns/op
+Iteration   1: 1.882 ns/op
+Iteration   2: 1.934 ns/op
 
 # Run progress: 83.80% complete, ETA 00:01:38
 # Fork: 2 of 2
@@ -2480,20 +2480,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 2.765 ns/op
-# Warmup Iteration   2: 2.758 ns/op
-Iteration   1: 2.834 ns/op
-Iteration   2: 2.820 ns/op
+# Warmup Iteration   1: 1.706 ns/op
+# Warmup Iteration   2: 1.904 ns/op
+Iteration   1: 1.873 ns/op
+Iteration   2: 1.889 ns/op
 
 
 Result "io.github.benchjava.bench.SearchValuesBenchmark.IndexOfAny":
-  2.827 ±(99.9%) 0.042 ns/op [Average]
-  (min, avg, max) = (2.820, 2.827, 2.834), stdev = 0.006
-  CI (99.9%): [2.785, 2.868] (assumes normal distribution)
+  1.894 ±(99.9%) 0.177 ns/op [Average]
+  (min, avg, max) = (1.873, 1.894, 1.934), stdev = 0.027
+  CI (99.9%): [1.717, 2.072] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2511,31 +2511,31 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1211.314 ns/op
-# Warmup Iteration   2: 1057.184 ns/op
-Iteration   1: 1030.023 ns/op
-Iteration   2: 1028.753 ns/op
+# Warmup Iteration   1: 975.637 ns/op
+# Warmup Iteration   2: 842.257 ns/op
+Iteration   1: 792.267 ns/op
+Iteration   2: 787.452 ns/op
 
-# Run progress: 85.21% complete, ETA 00:01:30
+# Run progress: 85.21% complete, ETA 00:01:29
 # Fork: 2 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 1229.307 ns/op
-# Warmup Iteration   2: 1109.589 ns/op
-Iteration   1: 1058.022 ns/op
-Iteration   2: 1056.325 ns/op
+# Warmup Iteration   1: 874.278 ns/op
+# Warmup Iteration   2: 805.629 ns/op
+Iteration   1: 779.091 ns/op
+Iteration   2: 779.815 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  1043.281 ±(99.9%) 103.813 ns/op [Average]
-  (min, avg, max) = (1028.753, 1043.281, 1058.022), stdev = 16.065
-  CI (99.9%): [939.468, 1147.094] (assumes normal distribution)
+  784.656 ±(99.9%) 40.894 ns/op [Average]
+  (min, avg, max) = (779.091, 784.656, 792.267), stdev = 6.328
+  CI (99.9%): [743.762, 825.550] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2553,10 +2553,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 11755.091 ns/op
-# Warmup Iteration   2: 11104.001 ns/op
-Iteration   1: 11493.050 ns/op
-Iteration   2: 11525.154 ns/op
+# Warmup Iteration   1: 8980.218 ns/op
+# Warmup Iteration   2: 7727.846 ns/op
+Iteration   1: 8181.960 ns/op
+Iteration   2: 8281.395 ns/op
 
 # Run progress: 86.62% complete, ETA 00:01:21
 # Fork: 2 of 2
@@ -2564,20 +2564,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 11608.299 ns/op
-# Warmup Iteration   2: 10705.827 ns/op
-Iteration   1: 11344.075 ns/op
-Iteration   2: 10897.365 ns/op
+# Warmup Iteration   1: 8693.682 ns/op
+# Warmup Iteration   2: 7853.969 ns/op
+Iteration   1: 8161.672 ns/op
+Iteration   2: 8580.246 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  11314.911 ±(99.9%) 1869.630 ns/op [Average]
-  (min, avg, max) = (10897.365, 11314.911, 11525.154), stdev = 289.327
-  CI (99.9%): [9445.281, 13184.541] (assumes normal distribution)
+  8301.318 ±(99.9%) 1248.270 ns/op [Average]
+  (min, avg, max) = (8161.672, 8301.318, 8580.246), stdev = 193.171
+  CI (99.9%): [7053.049, 9549.588] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2595,10 +2595,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 119350.767 ns/op
-# Warmup Iteration   2: 97361.014 ns/op
-Iteration   1: 100933.247 ns/op
-Iteration   2: 97261.205 ns/op
+# Warmup Iteration   1: 90228.803 ns/op
+# Warmup Iteration   2: 70524.508 ns/op
+Iteration   1: 71300.984 ns/op
+Iteration   2: 71978.225 ns/op
 
 # Run progress: 88.03% complete, ETA 00:01:12
 # Fork: 2 of 2
@@ -2606,20 +2606,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 114473.888 ns/op
-# Warmup Iteration   2: 92993.620 ns/op
-Iteration   1: 93814.142 ns/op
-Iteration   2: 92926.671 ns/op
+# Warmup Iteration   1: 80590.184 ns/op
+# Warmup Iteration   2: 75947.289 ns/op
+Iteration   1: 72525.277 ns/op
+Iteration   2: 70882.200 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  96233.816 ±(99.9%) 23575.846 ns/op [Average]
-  (min, avg, max) = (92926.671, 96233.816, 100933.247), stdev = 3648.388
-  CI (99.9%): [72657.970, 119809.663] (assumes normal distribution)
+  71671.672 ±(99.9%) 4694.464 ns/op [Average]
+  (min, avg, max) = (70882.200, 71671.672, 72525.277), stdev = 726.474
+  CI (99.9%): [66977.208, 76366.136] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2637,10 +2637,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 699.287 ns/op
-# Warmup Iteration   2: 639.237 ns/op
-Iteration   1: 658.223 ns/op
-Iteration   2: 654.520 ns/op
+# Warmup Iteration   1: 697.868 ns/op
+# Warmup Iteration   2: 649.907 ns/op
+Iteration   1: 658.531 ns/op
+Iteration   2: 693.408 ns/op
 
 # Run progress: 89.44% complete, ETA 00:01:04
 # Fork: 2 of 2
@@ -2648,20 +2648,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 695.445 ns/op
-# Warmup Iteration   2: 630.680 ns/op
-Iteration   1: 648.922 ns/op
-Iteration   2: 650.218 ns/op
+# Warmup Iteration   1: 698.962 ns/op
+# Warmup Iteration   2: 658.795 ns/op
+Iteration   1: 679.192 ns/op
+Iteration   2: 661.194 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  652.971 ±(99.9%) 27.404 ns/op [Average]
-  (min, avg, max) = (648.922, 652.971, 658.223), stdev = 4.241
-  CI (99.9%): [625.567, 680.375] (assumes normal distribution)
+  673.081 ±(99.9%) 105.757 ns/op [Average]
+  (min, avg, max) = (658.531, 673.081, 693.408), stdev = 16.366
+  CI (99.9%): [567.324, 778.838] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2673,16 +2673,16 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq
 # Parameters: (size = 1000)
 
-# Run progress: 90.14% complete, ETA 00:01:00
+# Run progress: 90.14% complete, ETA 00:00:59
 # Fork: 1 of 2
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 7060.101 ns/op
-# Warmup Iteration   2: 6543.300 ns/op
-Iteration   1: 6575.974 ns/op
-Iteration   2: 6587.625 ns/op
+# Warmup Iteration   1: 6944.692 ns/op
+# Warmup Iteration   2: 6582.672 ns/op
+Iteration   1: 6682.645 ns/op
+Iteration   2: 6321.322 ns/op
 
 # Run progress: 90.85% complete, ETA 00:00:55
 # Fork: 2 of 2
@@ -2690,20 +2690,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 7074.517 ns/op
-# Warmup Iteration   2: 6567.498 ns/op
-Iteration   1: 6560.826 ns/op
-Iteration   2: 6554.327 ns/op
+# Warmup Iteration   1: 6896.911 ns/op
+# Warmup Iteration   2: 6596.657 ns/op
+Iteration   1: 6349.201 ns/op
+Iteration   2: 6347.225 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  6569.688 ±(99.9%) 96.982 ns/op [Average]
-  (min, avg, max) = (6554.327, 6569.688, 6587.625), stdev = 15.008
-  CI (99.9%): [6472.706, 6666.670] (assumes normal distribution)
+  6425.098 ±(99.9%) 1112.541 ns/op [Average]
+  (min, avg, max) = (6321.322, 6425.098, 6682.645), stdev = 172.167
+  CI (99.9%): [5312.558, 7537.639] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2721,10 +2721,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 70111.268 ns/op
-# Warmup Iteration   2: 63523.676 ns/op
-Iteration   1: 63880.194 ns/op
-Iteration   2: 64010.995 ns/op
+# Warmup Iteration   1: 67736.537 ns/op
+# Warmup Iteration   2: 61168.208 ns/op
+Iteration   1: 60844.795 ns/op
+Iteration   2: 63024.367 ns/op
 
 # Run progress: 92.25% complete, ETA 00:00:47
 # Fork: 2 of 2
@@ -2732,20 +2732,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 70389.570 ns/op
-# Warmup Iteration   2: 63587.837 ns/op
-Iteration   1: 63496.017 ns/op
-Iteration   2: 63447.952 ns/op
+# Warmup Iteration   1: 66860.175 ns/op
+# Warmup Iteration   2: 60961.251 ns/op
+Iteration   1: 60586.879 ns/op
+Iteration   2: 61631.839 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  63708.790 ±(99.9%) 1804.798 ns/op [Average]
-  (min, avg, max) = (63447.952, 63708.790, 64010.995), stdev = 279.295
-  CI (99.9%): [61903.991, 65513.588] (assumes normal distribution)
+  61521.970 ±(99.9%) 7080.944 ns/op [Average]
+  (min, avg, max) = (60586.879, 61521.970, 63024.367), stdev = 1095.784
+  CI (99.9%): [54441.025, 68602.914] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2763,10 +2763,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 713.020 ns/op
-# Warmup Iteration   2: 643.780 ns/op
-Iteration   1: 630.206 ns/op
-Iteration   2: 627.226 ns/op
+# Warmup Iteration   1: 730.602 ns/op
+# Warmup Iteration   2: 677.520 ns/op
+Iteration   1: 782.110 ns/op
+Iteration   2: 750.809 ns/op
 
 # Run progress: 93.66% complete, ETA 00:00:38
 # Fork: 2 of 2
@@ -2774,20 +2774,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 702.244 ns/op
-# Warmup Iteration   2: 638.310 ns/op
-Iteration   1: 632.236 ns/op
-Iteration   2: 633.561 ns/op
+# Warmup Iteration   1: 694.987 ns/op
+# Warmup Iteration   2: 665.638 ns/op
+Iteration   1: 747.824 ns/op
+Iteration   2: 774.995 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  630.807 ±(99.9%) 17.818 ns/op [Average]
-  (min, avg, max) = (627.226, 630.807, 633.561), stdev = 2.757
-  CI (99.9%): [612.989, 648.625] (assumes normal distribution)
+  763.935 ±(99.9%) 110.958 ns/op [Average]
+  (min, avg, max) = (747.824, 763.935, 782.110), stdev = 17.171
+  CI (99.9%): [652.977, 874.893] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2805,10 +2805,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 7144.763 ns/op
-# Warmup Iteration   2: 6516.503 ns/op
-Iteration   1: 6594.573 ns/op
-Iteration   2: 6476.573 ns/op
+# Warmup Iteration   1: 6871.675 ns/op
+# Warmup Iteration   2: 6505.957 ns/op
+Iteration   1: 7567.768 ns/op
+Iteration   2: 7548.751 ns/op
 
 # Run progress: 95.07% complete, ETA 00:00:29
 # Fork: 2 of 2
@@ -2816,20 +2816,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 7111.838 ns/op
-# Warmup Iteration   2: 6524.735 ns/op
-Iteration   1: 6382.264 ns/op
-Iteration   2: 6381.682 ns/op
+# Warmup Iteration   1: 6906.619 ns/op
+# Warmup Iteration   2: 6566.925 ns/op
+Iteration   1: 7449.309 ns/op
+Iteration   2: 7487.921 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  6458.773 ±(99.9%) 652.152 ns/op [Average]
-  (min, avg, max) = (6381.682, 6458.773, 6594.573), stdev = 100.921
-  CI (99.9%): [5806.621, 7110.925] (assumes normal distribution)
+  7513.437 ±(99.9%) 353.199 ns/op [Average]
+  (min, avg, max) = (7449.309, 7513.437, 7567.768), stdev = 54.658
+  CI (99.9%): [7160.238, 7866.636] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2847,10 +2847,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 71726.579 ns/op
-# Warmup Iteration   2: 66829.239 ns/op
-Iteration   1: 66613.298 ns/op
-Iteration   2: 67776.948 ns/op
+# Warmup Iteration   1: 67409.834 ns/op
+# Warmup Iteration   2: 62807.385 ns/op
+Iteration   1: 63244.792 ns/op
+Iteration   2: 63495.113 ns/op
 
 # Run progress: 96.48% complete, ETA 00:00:21
 # Fork: 2 of 2
@@ -2858,20 +2858,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 71256.786 ns/op
-# Warmup Iteration   2: 66610.570 ns/op
-Iteration   1: 66730.567 ns/op
-Iteration   2: 66534.718 ns/op
+# Warmup Iteration   1: 68848.016 ns/op
+# Warmup Iteration   2: 62635.436 ns/op
+Iteration   1: 62381.073 ns/op
+Iteration   2: 62940.648 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  66913.882 ±(99.9%) 3754.268 ns/op [Average]
-  (min, avg, max) = (66534.718, 66913.882, 67776.948), stdev = 580.977
-  CI (99.9%): [63159.615, 70668.150] (assumes normal distribution)
+  63015.406 ±(99.9%) 3100.641 ns/op [Average]
+  (min, avg, max) = (62381.073, 63015.406, 63495.113), stdev = 479.828
+  CI (99.9%): [59914.765, 66116.048] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2888,10 +2888,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 26.789 ns/op
-# Warmup Iteration   2: 22.563 ns/op
-Iteration   1: 22.317 ns/op
-Iteration   2: 22.315 ns/op
+# Warmup Iteration   1: 45.358 ns/op
+# Warmup Iteration   2: 40.796 ns/op
+Iteration   1: 42.130 ns/op
+Iteration   2: 40.596 ns/op
 
 # Run progress: 97.89% complete, ETA 00:00:12
 # Fork: 2 of 2
@@ -2899,20 +2899,20 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 26.731 ns/op
-# Warmup Iteration   2: 22.624 ns/op
-Iteration   1: 22.381 ns/op
-Iteration   2: 22.328 ns/op
+# Warmup Iteration   1: 44.559 ns/op
+# Warmup Iteration   2: 41.608 ns/op
+Iteration   1: 40.498 ns/op
+Iteration   2: 40.548 ns/op
 
 
 Result "io.github.benchjava.bench.ThreadingBenchmark.WhenAllAlloc_One":
-  22.335 ±(99.9%) 0.200 ns/op [Average]
-  (min, avg, max) = (22.315, 22.335, 22.381), stdev = 0.031
-  CI (99.9%): [22.135, 22.535] (assumes normal distribution)
+  40.943 ±(99.9%) 5.120 ns/op [Average]
+  (min, avg, max) = (40.498, 40.943, 42.130), stdev = 0.792
+  CI (99.9%): [35.823, 46.063] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 25.0.5, OpenJDK 64-Bit Server VM, 25.0.5+8-LTS
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
 # VM invoker: /usr/lib/jvm/temurin-25-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2929,10 +2929,10 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 30.578 ns/op
-# Warmup Iteration   2: 28.301 ns/op
-Iteration   1: 24.515 ns/op
-Iteration   2: 24.418 ns/op
+# Warmup Iteration   1: 47.286 ns/op
+# Warmup Iteration   2: 42.360 ns/op
+Iteration   1: 44.142 ns/op
+Iteration   2: 42.544 ns/op
 
 # Run progress: 99.30% complete, ETA 00:00:04
 # Fork: 2 of 2
@@ -2940,19 +2940,19 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/runner/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-# Warmup Iteration   1: 30.762 ns/op
-# Warmup Iteration   2: 28.635 ns/op
-Iteration   1: 24.772 ns/op
-Iteration   2: 24.774 ns/op
+# Warmup Iteration   1: 49.952 ns/op
+# Warmup Iteration   2: 43.029 ns/op
+Iteration   1: 43.063 ns/op
+Iteration   2: 43.804 ns/op
 
 
 Result "io.github.benchjava.bench.ThreadingBenchmark.WhenAllAlloc_Two":
-  24.620 ±(99.9%) 1.173 ns/op [Average]
-  (min, avg, max) = (24.418, 24.620, 24.774), stdev = 0.182
-  CI (99.9%): [23.447, 25.793] (assumes normal distribution)
+  43.388 ±(99.9%) 4.660 ns/op [Average]
+  (min, avg, max) = (42.544, 43.388, 44.142), stdev = 0.721
+  CI (99.9%): [38.729, 48.048] (assumes normal distribution)
 
 
-# Run complete. Total time: 00:10:07
+# Run complete. Total time: 00:10:06
 
 REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
 why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
@@ -2967,76 +2967,76 @@ different JVMs are already problematic, the performance difference caused by dif
 modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
 
 Benchmark                                                     (bytesLen)  (count)  (itemsCount)  (len)  (size)                    (url)  Mode  Cnt         Score          Error  Units
-BitArrayBenchmark.ByteCtor                                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       107.949 ±        1.680  ns/op
-BitArrayBenchmark.HammingDistanceManual                              N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4      1718.626 ±       32.039  ns/op
-BitArrayBenchmark.HammingDistanceTensorPrimitives                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        19.775 ±        3.288  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A       4                      N/A  avgt    4     34584.209 ±    22255.038  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      16                      N/A  avgt    4     63569.331 ±    39899.418  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      64                      N/A  avgt    4    131738.966 ±    96349.238  ns/op
-CryptoBenchmark.Hash                                                 N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       627.188 ±       36.838  ns/op
-DiagnosticsBenchmark.AssemblyQualifiedName                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         0.549 ±        0.024  ns/op
-DiagnosticsBenchmark.Interpolate                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.261 ±        0.011  ns/op
-DiagnosticsBenchmark.Oops                                            N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        49.744 ±        1.879  ns/op
-DiagnosticsBenchmark.WithGetTimestamp                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        48.015 ±        0.134  ns/op
-DiagnosticsBenchmark.WithStartNew                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        48.015 ±        0.020  ns/op
-IOBenchmark.FSW                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4   2414668.563 ±  3349868.981  ns/op
-IOBenchmark.MMF                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4    325507.770 ±     3121.833  ns/op
-IOBenchmark.WriteByte                                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4  23228746.520 ±   684200.596  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A             5    N/A     N/A                      N/A  avgt    4       763.511 ±       61.963  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A            20    N/A     N/A                      N/A  avgt    4      2572.906 ±      121.440  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A           100    N/A     N/A                      N/A  avgt    4     13055.199 ±     1590.093  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A             5    N/A     N/A                      N/A  avgt    4      1475.876 ±      146.918  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A            20    N/A     N/A                      N/A  avgt    4      4772.971 ±       49.096  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A           100    N/A     N/A                      N/A  avgt    4     22745.894 ±      330.230  ns/op
-NetworkingBenchmark.Add                                              N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       261.169 ±       73.721  ns/op
-NetworkingBenchmark.Ctor                                             N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       257.412 ±       60.493  ns/op
-NetworkingBenchmark.CtorHost                                         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       346.752 ±        3.984  ns/op
-NetworkingBenchmark.GetValues                                        N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       270.100 ±       56.222  ns/op
-NetworkingBenchmark.HttpGetSmall                                     N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  44045027.830 ±  7226254.754  ns/op
-NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  43942343.338 ±  9093325.614  ns/op
-NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync            N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  44013528.019 ± 16943359.165  ns/op
-NumericsBenchmark.DecrementManual                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        44.796 ±        0.388  ns/op
-NumericsBenchmark.DecrementTP                                        N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        44.785 ±        0.714  ns/op
-NumericsBenchmark.Divide                                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        61.768 ±        2.892  ns/op
-NumericsBenchmark.GetFutureTime                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        32.853 ±        0.708  ns/op
-NumericsBenchmark.GuidParse                                          N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        19.925 ±        0.331  ns/op
-NumericsBenchmark.ParseInt32Min                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        62.110 ±        4.161  ns/op
-NumericsBenchmark.TranscodeParse                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        27.694 ±        2.356  ns/op
-NumericsBenchmark.TranscodeParse_Version                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       240.738 ±        3.761  ns/op
-NumericsBenchmark.TryWriteBytes                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        18.204 ±        0.038  ns/op
-NumericsBenchmark.Utf8ParserParse                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        27.447 ±        0.365  ns/op
-NumericsBenchmark.VersionParse                                       N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       223.119 ±       20.181  ns/op
-OtherCollectionsBenchmark.Get                                        N/A       16           N/A    N/A     N/A                      N/A  avgt    4       197.697 ±       12.028  ns/op
-OtherCollectionsBenchmark.Get                                        N/A      128           N/A    N/A     N/A                      N/A  avgt    4      1670.817 ±       16.997  ns/op
-OtherCollectionsBenchmark.Get                                        N/A     1024           N/A    N/A     N/A                      N/A  avgt    4     23145.311 ±     2296.857  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               16      N/A           N/A    N/A     N/A                      N/A  avgt    4        20.604 ±        0.050  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               32      N/A           N/A    N/A     N/A                      N/A  avgt    4        38.019 ±        0.364  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               64      N/A           N/A    N/A     N/A                      N/A  avgt    4        72.761 ±        0.140  ns/op
-PeanutButterBenchmark.New                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4       303.105 ±      213.332  ns/op
-PeanutButterBenchmark.New                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4       293.042 ±      157.419  ns/op
-PeanutButterBenchmark.New                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4       305.914 ±      222.390  ns/op
-PeanutButterBenchmark.Old                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.501 ±        0.172  ns/op
-PeanutButterBenchmark.Old                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.504 ±        0.058  ns/op
-PeanutButterBenchmark.Old                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.559 ±        0.382  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            16      N/A           N/A    N/A     N/A                      N/A  avgt    4        16.515 ±        0.313  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            32      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.026 ±        0.360  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            64      N/A           N/A    N/A     N/A                      N/A  avgt    4        54.131 ±        0.217  ns/op
-ReflectionBenchmark.ParseAndGetName                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         8.980 ±        2.247  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A    128     N/A                      N/A  avgt    4       311.283 ±        2.479  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   1024     N/A                      N/A  avgt    4      1682.399 ±      107.639  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   8192     N/A                      N/A  avgt    4     23231.964 ±    72356.756  ns/op
-SearchValuesBenchmark.ContainsAny                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.452 ±        0.012  ns/op
-SearchValuesBenchmark.IndexOfAny                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.827 ±        0.042  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A     100                      N/A  avgt    4      1043.281 ±      103.813  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A    1000                      N/A  avgt    4     11314.911 ±     1869.630  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     96233.816 ±    23575.846  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A     100                      N/A  avgt    4       652.971 ±       27.404  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      6569.688 ±       96.982  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     63708.790 ±     1804.798  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A     100                      N/A  avgt    4       630.807 ±       17.818  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      6458.773 ±      652.152  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     66913.882 ±     3754.268  ns/op
-ThreadingBenchmark.WhenAllAlloc_One                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        22.335 ±        0.200  ns/op
-ThreadingBenchmark.WhenAllAlloc_Two                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        24.620 ±        1.173  ns/op
+BitArrayBenchmark.ByteCtor                                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       123.007 ±      213.427  ns/op
+BitArrayBenchmark.HammingDistanceManual                              N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       927.533 ±      232.548  ns/op
+BitArrayBenchmark.HammingDistanceTensorPrimitives                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        15.061 ±        1.611  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A       4                      N/A  avgt    4     31818.350 ±    22422.371  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      16                      N/A  avgt    4     60758.333 ±    41963.913  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      64                      N/A  avgt    4    116869.401 ±    93604.475  ns/op
+CryptoBenchmark.Hash                                                 N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       555.655 ±       38.751  ns/op
+DiagnosticsBenchmark.AssemblyQualifiedName                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         0.269 ±        0.105  ns/op
+DiagnosticsBenchmark.Interpolate                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         1.698 ±        0.082  ns/op
+DiagnosticsBenchmark.Oops                                            N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        54.740 ±        5.666  ns/op
+DiagnosticsBenchmark.WithGetTimestamp                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        43.002 ±        2.578  ns/op
+DiagnosticsBenchmark.WithStartNew                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        42.427 ±        2.110  ns/op
+IOBenchmark.FSW                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4   4239861.345 ±  1173515.216  ns/op
+IOBenchmark.MMF                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4    301764.872 ±   204752.136  ns/op
+IOBenchmark.WriteByte                                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4  19894274.672 ±  2509961.702  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A             5    N/A     N/A                      N/A  avgt    4       570.517 ±      111.084  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A            20    N/A     N/A                      N/A  avgt    4      1938.685 ±       50.503  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A           100    N/A     N/A                      N/A  avgt    4      9679.299 ±     1683.912  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A             5    N/A     N/A                      N/A  avgt    4      1075.349 ±      359.782  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A            20    N/A     N/A                      N/A  avgt    4      3477.246 ±      201.984  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A           100    N/A     N/A                      N/A  avgt    4     16147.093 ±     2452.873  ns/op
+NetworkingBenchmark.Add                                              N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       205.906 ±      169.601  ns/op
+NetworkingBenchmark.Ctor                                             N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       175.650 ±       57.954  ns/op
+NetworkingBenchmark.CtorHost                                         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       223.011 ±       31.832  ns/op
+NetworkingBenchmark.GetValues                                        N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       195.050 ±       67.244  ns/op
+NetworkingBenchmark.HttpGetSmall                                     N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  56884280.027 ± 17476134.415  ns/op
+NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  57385758.018 ± 12879318.338  ns/op
+NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync            N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  57784556.513 ± 19614410.507  ns/op
+NumericsBenchmark.DecrementManual                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        21.358 ±        1.333  ns/op
+NumericsBenchmark.DecrementTP                                        N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        21.485 ±        1.185  ns/op
+NumericsBenchmark.Divide                                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        52.713 ±       10.946  ns/op
+NumericsBenchmark.GetFutureTime                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.840 ±        2.498  ns/op
+NumericsBenchmark.GuidParse                                          N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        14.404 ±        1.939  ns/op
+NumericsBenchmark.ParseInt32Min                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        46.278 ±        8.407  ns/op
+NumericsBenchmark.TranscodeParse                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        18.253 ±        6.739  ns/op
+NumericsBenchmark.TranscodeParse_Version                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       185.604 ±       58.335  ns/op
+NumericsBenchmark.TryWriteBytes                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        13.117 ±        1.925  ns/op
+NumericsBenchmark.Utf8ParserParse                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        17.521 ±        0.309  ns/op
+NumericsBenchmark.VersionParse                                       N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       176.870 ±       60.838  ns/op
+OtherCollectionsBenchmark.Get                                        N/A       16           N/A    N/A     N/A                      N/A  avgt    4       144.981 ±        1.262  ns/op
+OtherCollectionsBenchmark.Get                                        N/A      128           N/A    N/A     N/A                      N/A  avgt    4      1294.425 ±      138.834  ns/op
+OtherCollectionsBenchmark.Get                                        N/A     1024           N/A    N/A     N/A                      N/A  avgt    4     17420.537 ±     2763.777  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               16      N/A           N/A    N/A     N/A                      N/A  avgt    4        16.115 ±        1.279  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               32      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.289 ±        1.152  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               64      N/A           N/A    N/A     N/A                      N/A  avgt    4        56.797 ±        5.988  ns/op
+PeanutButterBenchmark.New                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4       282.201 ±      122.134  ns/op
+PeanutButterBenchmark.New                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4       287.832 ±       43.862  ns/op
+PeanutButterBenchmark.New                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4       286.001 ±      106.807  ns/op
+PeanutButterBenchmark.Old                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.158 ±        0.888  ns/op
+PeanutButterBenchmark.Old                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.003 ±        0.055  ns/op
+PeanutButterBenchmark.Old                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.020 ±        0.067  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            16      N/A           N/A    N/A     N/A                      N/A  avgt    4        11.752 ±        0.122  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            32      N/A           N/A    N/A     N/A                      N/A  avgt    4        20.366 ±        1.387  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            64      N/A           N/A    N/A     N/A                      N/A  avgt    4        37.910 ±        0.962  ns/op
+ReflectionBenchmark.ParseAndGetName                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         6.179 ±        0.681  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A    128     N/A                      N/A  avgt    4       214.788 ±       68.577  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   1024     N/A                      N/A  avgt    4      1073.365 ±       76.047  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   8192     N/A                      N/A  avgt    4     20545.275 ±     1399.686  ns/op
+SearchValuesBenchmark.ContainsAny                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         1.731 ±        0.214  ns/op
+SearchValuesBenchmark.IndexOfAny                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         1.894 ±        0.177  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A     100                      N/A  avgt    4       784.656 ±       40.894  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      8301.318 ±     1248.270  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     71671.672 ±     4694.464  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A     100                      N/A  avgt    4       673.081 ±      105.757  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      6425.098 ±     1112.541  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     61521.970 ±     7080.944  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A     100                      N/A  avgt    4       763.935 ±      110.958  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      7513.437 ±      353.199  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     63015.406 ±     3100.641  ns/op
+ThreadingBenchmark.WhenAllAlloc_One                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        40.943 ±        5.120  ns/op
+ThreadingBenchmark.WhenAllAlloc_Two                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        43.388 ±        4.660  ns/op
 
 Benchmark result is saved to /home/runner/work/java-benchmarks/java-benchmarks/java-in-time/results/temurin-25.json

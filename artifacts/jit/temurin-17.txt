@@ -1,5 +1,5 @@
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -12,27 +12,27 @@
 
 # Run progress: 0.00% complete, ETA 00:09:28
 # Fork: 1 of 2
-# Warmup Iteration   1: 91.605 ns/op
-# Warmup Iteration   2: 79.799 ns/op
-Iteration   1: 105.871 ns/op
-Iteration   2: 106.138 ns/op
+# Warmup Iteration   1: 119.463 ns/op
+# Warmup Iteration   2: 109.221 ns/op
+Iteration   1: 140.435 ns/op
+Iteration   2: 140.625 ns/op
 
-# Run progress: 0.70% complete, ETA 00:10:00
+# Run progress: 0.70% complete, ETA 00:10:08
 # Fork: 2 of 2
-# Warmup Iteration   1: 92.737 ns/op
-# Warmup Iteration   2: 79.571 ns/op
-Iteration   1: 105.748 ns/op
-Iteration   2: 105.663 ns/op
+# Warmup Iteration   1: 122.575 ns/op
+# Warmup Iteration   2: 108.654 ns/op
+Iteration   1: 139.709 ns/op
+Iteration   2: 139.760 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.ByteCtor":
-  105.855 ±(99.9%) 1.339 ns/op [Average]
-  (min, avg, max) = (105.663, 105.855, 106.138), stdev = 0.207
-  CI (99.9%): [104.516, 107.195] (assumes normal distribution)
+  140.132 ±(99.9%) 3.013 ns/op [Average]
+  (min, avg, max) = (139.709, 140.132, 140.625), stdev = 0.466
+  CI (99.9%): [137.119, 143.145] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -43,29 +43,29 @@ Result "io.github.benchjava.bench.BitArrayBenchmark.ByteCtor":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual
 
-# Run progress: 1.41% complete, ETA 00:09:52
+# Run progress: 1.41% complete, ETA 00:10:00
 # Fork: 1 of 2
-# Warmup Iteration   1: 1352.042 ns/op
-# Warmup Iteration   2: 1322.909 ns/op
-Iteration   1: 1678.591 ns/op
-Iteration   2: 1677.898 ns/op
+# Warmup Iteration   1: 1863.392 ns/op
+# Warmup Iteration   2: 1800.324 ns/op
+Iteration   1: 1943.037 ns/op
+Iteration   2: 1942.113 ns/op
 
-# Run progress: 2.11% complete, ETA 00:09:48
+# Run progress: 2.11% complete, ETA 00:09:54
 # Fork: 2 of 2
-# Warmup Iteration   1: 1351.608 ns/op
-# Warmup Iteration   2: 1318.839 ns/op
-Iteration   1: 1700.518 ns/op
-Iteration   2: 1701.047 ns/op
+# Warmup Iteration   1: 2057.591 ns/op
+# Warmup Iteration   2: 2024.749 ns/op
+Iteration   1: 1915.365 ns/op
+Iteration   2: 1925.734 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual":
-  1689.514 ±(99.9%) 84.118 ns/op [Average]
-  (min, avg, max) = (1677.898, 1689.514, 1701.047), stdev = 13.017
-  CI (99.9%): [1605.396, 1773.632] (assumes normal distribution)
+  1931.562 ±(99.9%) 86.641 ns/op [Average]
+  (min, avg, max) = (1915.365, 1931.562, 1943.037), stdev = 13.408
+  CI (99.9%): [1844.922, 2018.203] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -76,29 +76,29 @@ Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceManual":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceTensorPrimitives
 
-# Run progress: 2.82% complete, ETA 00:09:44
+# Run progress: 2.82% complete, ETA 00:09:49
 # Fork: 1 of 2
-# Warmup Iteration   1: 34.018 ns/op
-# Warmup Iteration   2: 21.401 ns/op
-Iteration   1: 21.365 ns/op
-Iteration   2: 21.361 ns/op
+# Warmup Iteration   1: 34.908 ns/op
+# Warmup Iteration   2: 31.152 ns/op
+Iteration   1: 28.313 ns/op
+Iteration   2: 28.424 ns/op
 
-# Run progress: 3.52% complete, ETA 00:09:40
+# Run progress: 3.52% complete, ETA 00:09:44
 # Fork: 2 of 2
-# Warmup Iteration   1: 27.197 ns/op
-# Warmup Iteration   2: 21.318 ns/op
-Iteration   1: 21.429 ns/op
-Iteration   2: 21.458 ns/op
+# Warmup Iteration   1: 35.475 ns/op
+# Warmup Iteration   2: 31.366 ns/op
+Iteration   1: 27.959 ns/op
+Iteration   2: 28.077 ns/op
 
 
 Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceTensorPrimitives":
-  21.403 ±(99.9%) 0.309 ns/op [Average]
-  (min, avg, max) = (21.361, 21.403, 21.458), stdev = 0.048
-  CI (99.9%): [21.094, 21.712] (assumes normal distribution)
+  28.193 ±(99.9%) 1.376 ns/op [Average]
+  (min, avg, max) = (27.959, 28.193, 28.424), stdev = 0.213
+  CI (99.9%): [26.817, 29.569] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -110,29 +110,29 @@ Result "io.github.benchjava.bench.BitArrayBenchmark.HammingDistanceTensorPrimiti
 # Benchmark: io.github.benchjava.bench.CollectionsBenchmark.InsertRange
 # Parameters: (size = 4)
 
-# Run progress: 4.23% complete, ETA 00:09:35
+# Run progress: 4.23% complete, ETA 00:09:40
 # Fork: 1 of 2
-# Warmup Iteration   1: 10953.859 ns/op
-# Warmup Iteration   2: 39243.491 ns/op
-Iteration   1: 58954.753 ns/op
-Iteration   2: 71905.024 ns/op
+# Warmup Iteration   1: 13083.656 ns/op
+# Warmup Iteration   2: 35797.628 ns/op
+Iteration   1: 54099.056 ns/op
+Iteration   2: 64156.044 ns/op
 
-# Run progress: 4.93% complete, ETA 00:09:30
+# Run progress: 4.93% complete, ETA 00:09:35
 # Fork: 2 of 2
-# Warmup Iteration   1: 10840.985 ns/op
-# Warmup Iteration   2: 38511.121 ns/op
-Iteration   1: 60764.866 ns/op
-Iteration   2: 72510.362 ns/op
+# Warmup Iteration   1: 13117.160 ns/op
+# Warmup Iteration   2: 38243.419 ns/op
+Iteration   1: 52479.030 ns/op
+Iteration   2: 63193.633 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  66033.751 ±(99.9%) 46342.225 ns/op [Average]
-  (min, avg, max) = (58954.753, 66033.751, 72510.362), stdev = 7171.511
-  CI (99.9%): [19691.527, 112375.976] (assumes normal distribution)
+  58481.941 ±(99.9%) 39065.224 ns/op [Average]
+  (min, avg, max) = (52479.030, 58481.941, 64156.044), stdev = 6045.387
+  CI (99.9%): [19416.717, 97547.165] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -144,29 +144,29 @@ Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
 # Benchmark: io.github.benchjava.bench.CollectionsBenchmark.InsertRange
 # Parameters: (size = 16)
 
-# Run progress: 5.63% complete, ETA 00:09:25
+# Run progress: 5.63% complete, ETA 00:09:31
 # Fork: 1 of 2
-# Warmup Iteration   1: 25324.169 ns/op
-# Warmup Iteration   2: 82503.312 ns/op
-Iteration   1: 357911.154 ns/op
-Iteration   2: 624861.928 ns/op
+# Warmup Iteration   1: 25783.284 ns/op
+# Warmup Iteration   2: 72301.808 ns/op
+Iteration   1: 346951.456 ns/op
+Iteration   2: 824172.936 ns/op
 
-# Run progress: 6.34% complete, ETA 00:09:21
+# Run progress: 6.34% complete, ETA 00:09:26
 # Fork: 2 of 2
-# Warmup Iteration   1: 24764.078 ns/op
-# Warmup Iteration   2: 87099.090 ns/op
-Iteration   1: 372336.643 ns/op
-Iteration   2: 585649.458 ns/op
+# Warmup Iteration   1: 25955.192 ns/op
+# Warmup Iteration   2: 74067.259 ns/op
+Iteration   1: 237799.388 ns/op
+Iteration   2: 892749.267 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  485189.796 ±(99.9%) 902646.349 ns/op [Average]
-  (min, avg, max) = (357911.154, 485189.796, 624861.928), stdev = 139685.522
-  CI (99.9%): [≈ 0, 1387836.145] (assumes normal distribution)
+  575418.262 ±(99.9%) 2139173.676 ns/op [Average]
+  (min, avg, max) = (237799.388, 575418.262, 892749.267), stdev = 331039.494
+  CI (99.9%): [≈ 0, 2714591.938] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -178,29 +178,29 @@ Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
 # Benchmark: io.github.benchjava.bench.CollectionsBenchmark.InsertRange
 # Parameters: (size = 64)
 
-# Run progress: 7.04% complete, ETA 00:09:16
+# Run progress: 7.04% complete, ETA 00:09:22
 # Fork: 1 of 2
-# Warmup Iteration   1: 69729.202 ns/op
-# Warmup Iteration   2: 709688.155 ns/op
-Iteration   1: 836651.335 ns/op
-Iteration   2: 879377.468 ns/op
+# Warmup Iteration   1: 70548.916 ns/op
+# Warmup Iteration   2: 866662.722 ns/op
+Iteration   1: 1015053.265 ns/op
+Iteration   2: 1073882.659 ns/op
 
-# Run progress: 7.75% complete, ETA 00:09:12
+# Run progress: 7.75% complete, ETA 00:09:18
 # Fork: 2 of 2
-# Warmup Iteration   1: 67345.610 ns/op
-# Warmup Iteration   2: 777906.352 ns/op
-Iteration   1: 846770.834 ns/op
-Iteration   2: 897038.030 ns/op
+# Warmup Iteration   1: 71053.606 ns/op
+# Warmup Iteration   2: 627571.728 ns/op
+Iteration   1: 1026434.513 ns/op
+Iteration   2: 1090054.275 ns/op
 
 
 Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
-  864959.417 ±(99.9%) 181591.853 ns/op [Average]
-  (min, avg, max) = (836651.335, 864959.417, 897038.030), stdev = 28101.540
-  CI (99.9%): [683367.564, 1046551.270] (assumes normal distribution)
+  1051356.178 ±(99.9%) 234300.241 ns/op [Average]
+  (min, avg, max) = (1015053.265, 1051356.178, 1090054.275), stdev = 36258.222
+  CI (99.9%): [817055.937, 1285656.418] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -211,29 +211,29 @@ Result "io.github.benchjava.bench.CollectionsBenchmark.InsertRange":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.CryptoBenchmark.Hash
 
-# Run progress: 8.45% complete, ETA 00:09:07
+# Run progress: 8.45% complete, ETA 00:09:13
 # Fork: 1 of 2
-# Warmup Iteration   1: 654.897 ns/op
-# Warmup Iteration   2: 637.980 ns/op
-Iteration   1: 626.296 ns/op
-Iteration   2: 620.242 ns/op
+# Warmup Iteration   1: 767.154 ns/op
+# Warmup Iteration   2: 739.402 ns/op
+Iteration   1: 738.656 ns/op
+Iteration   2: 716.890 ns/op
 
-# Run progress: 9.15% complete, ETA 00:09:03
+# Run progress: 9.15% complete, ETA 00:09:09
 # Fork: 2 of 2
-# Warmup Iteration   1: 657.877 ns/op
-# Warmup Iteration   2: 636.473 ns/op
-Iteration   1: 625.799 ns/op
-Iteration   2: 619.873 ns/op
+# Warmup Iteration   1: 768.694 ns/op
+# Warmup Iteration   2: 735.104 ns/op
+Iteration   1: 735.965 ns/op
+Iteration   2: 720.985 ns/op
 
 
 Result "io.github.benchjava.bench.CryptoBenchmark.Hash":
-  623.053 ±(99.9%) 22.406 ns/op [Average]
-  (min, avg, max) = (619.873, 623.053, 626.296), stdev = 3.467
-  CI (99.9%): [600.646, 645.459] (assumes normal distribution)
+  728.124 ±(99.9%) 69.754 ns/op [Average]
+  (min, avg, max) = (716.890, 728.124, 738.656), stdev = 10.794
+  CI (99.9%): [658.370, 797.878] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -244,29 +244,29 @@ Result "io.github.benchjava.bench.CryptoBenchmark.Hash":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName
 
-# Run progress: 9.86% complete, ETA 00:08:59
+# Run progress: 9.86% complete, ETA 00:09:05
 # Fork: 1 of 2
-# Warmup Iteration   1: 1.918 ns/op
-# Warmup Iteration   2: 1.916 ns/op
-Iteration   1: 1.366 ns/op
-Iteration   2: 1.367 ns/op
+# Warmup Iteration   1: 2.201 ns/op
+# Warmup Iteration   2: 2.192 ns/op
+Iteration   1: 1.871 ns/op
+Iteration   2: 1.872 ns/op
 
-# Run progress: 10.56% complete, ETA 00:08:54
+# Run progress: 10.56% complete, ETA 00:09:00
 # Fork: 2 of 2
-# Warmup Iteration   1: 1.923 ns/op
-# Warmup Iteration   2: 1.917 ns/op
-Iteration   1: 1.367 ns/op
-Iteration   2: 1.367 ns/op
+# Warmup Iteration   1: 2.196 ns/op
+# Warmup Iteration   2: 2.198 ns/op
+Iteration   1: 1.868 ns/op
+Iteration   2: 1.867 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName":
-  1.367 ±(99.9%) 0.004 ns/op [Average]
-  (min, avg, max) = (1.366, 1.367, 1.367), stdev = 0.001
-  CI (99.9%): [1.363, 1.370] (assumes normal distribution)
+  1.869 ±(99.9%) 0.018 ns/op [Average]
+  (min, avg, max) = (1.867, 1.869, 1.872), stdev = 0.003
+  CI (99.9%): [1.852, 1.887] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -277,29 +277,29 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.AssemblyQualifiedName":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.Interpolate
 
-# Run progress: 11.27% complete, ETA 00:08:50
+# Run progress: 11.27% complete, ETA 00:08:56
 # Fork: 1 of 2
-# Warmup Iteration   1: 3.980 ns/op
-# Warmup Iteration   2: 3.474 ns/op
-Iteration   1: 3.527 ns/op
-Iteration   2: 3.551 ns/op
+# Warmup Iteration   1: 4.720 ns/op
+# Warmup Iteration   2: 5.222 ns/op
+Iteration   1: 4.003 ns/op
+Iteration   2: 3.863 ns/op
 
-# Run progress: 11.97% complete, ETA 00:08:46
+# Run progress: 11.97% complete, ETA 00:08:51
 # Fork: 2 of 2
-# Warmup Iteration   1: 3.952 ns/op
-# Warmup Iteration   2: 3.478 ns/op
-Iteration   1: 3.247 ns/op
-Iteration   2: 3.209 ns/op
+# Warmup Iteration   1: 4.871 ns/op
+# Warmup Iteration   2: 4.199 ns/op
+Iteration   1: 3.856 ns/op
+Iteration   2: 3.861 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.Interpolate":
-  3.384 ±(99.9%) 1.167 ns/op [Average]
-  (min, avg, max) = (3.209, 3.384, 3.551), stdev = 0.181
-  CI (99.9%): [2.217, 4.550] (assumes normal distribution)
+  3.896 ±(99.9%) 0.462 ns/op [Average]
+  (min, avg, max) = (3.856, 3.896, 4.003), stdev = 0.071
+  CI (99.9%): [3.434, 4.358] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -310,29 +310,29 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.Interpolate":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.Oops
 
-# Run progress: 12.68% complete, ETA 00:08:42
+# Run progress: 12.68% complete, ETA 00:08:47
 # Fork: 1 of 2
-# Warmup Iteration   1: 54.952 ns/op
-# Warmup Iteration   2: 49.147 ns/op
-Iteration   1: 49.519 ns/op
-Iteration   2: 49.870 ns/op
+# Warmup Iteration   1: 66.743 ns/op
+# Warmup Iteration   2: 59.975 ns/op
+Iteration   1: 60.023 ns/op
+Iteration   2: 59.827 ns/op
 
-# Run progress: 13.38% complete, ETA 00:08:38
+# Run progress: 13.38% complete, ETA 00:08:43
 # Fork: 2 of 2
-# Warmup Iteration   1: 56.197 ns/op
-# Warmup Iteration   2: 52.220 ns/op
-Iteration   1: 51.744 ns/op
-Iteration   2: 51.717 ns/op
+# Warmup Iteration   1: 66.811 ns/op
+# Warmup Iteration   2: 60.087 ns/op
+Iteration   1: 59.955 ns/op
+Iteration   2: 60.066 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.Oops":
-  50.713 ±(99.9%) 7.654 ns/op [Average]
-  (min, avg, max) = (49.519, 50.713, 51.744), stdev = 1.184
-  CI (99.9%): [43.059, 58.366] (assumes normal distribution)
+  59.968 ±(99.9%) 0.672 ns/op [Average]
+  (min, avg, max) = (59.827, 59.968, 60.066), stdev = 0.104
+  CI (99.9%): [59.295, 60.640] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -343,29 +343,29 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.Oops":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.WithGetTimestamp
 
-# Run progress: 14.08% complete, ETA 00:08:33
+# Run progress: 14.08% complete, ETA 00:08:39
 # Fork: 1 of 2
-# Warmup Iteration   1: 48.199 ns/op
-# Warmup Iteration   2: 48.052 ns/op
-Iteration   1: 48.043 ns/op
-Iteration   2: 48.057 ns/op
+# Warmup Iteration   1: 58.034 ns/op
+# Warmup Iteration   2: 57.881 ns/op
+Iteration   1: 57.815 ns/op
+Iteration   2: 57.812 ns/op
 
-# Run progress: 14.79% complete, ETA 00:08:29
+# Run progress: 14.79% complete, ETA 00:08:35
 # Fork: 2 of 2
-# Warmup Iteration   1: 48.257 ns/op
-# Warmup Iteration   2: 48.060 ns/op
-Iteration   1: 48.020 ns/op
-Iteration   2: 48.028 ns/op
+# Warmup Iteration   1: 58.042 ns/op
+# Warmup Iteration   2: 57.898 ns/op
+Iteration   1: 57.877 ns/op
+Iteration   2: 57.878 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithGetTimestamp":
-  48.037 ±(99.9%) 0.108 ns/op [Average]
-  (min, avg, max) = (48.020, 48.037, 48.057), stdev = 0.017
-  CI (99.9%): [47.929, 48.145] (assumes normal distribution)
+  57.845 ±(99.9%) 0.240 ns/op [Average]
+  (min, avg, max) = (57.812, 57.845, 57.878), stdev = 0.037
+  CI (99.9%): [57.605, 58.085] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -376,29 +376,29 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithGetTimestamp":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.DiagnosticsBenchmark.WithStartNew
 
-# Run progress: 15.49% complete, ETA 00:08:24
+# Run progress: 15.49% complete, ETA 00:08:30
 # Fork: 1 of 2
-# Warmup Iteration   1: 48.203 ns/op
-# Warmup Iteration   2: 48.069 ns/op
-Iteration   1: 48.007 ns/op
-Iteration   2: 48.013 ns/op
+# Warmup Iteration   1: 58.058 ns/op
+# Warmup Iteration   2: 57.938 ns/op
+Iteration   1: 57.876 ns/op
+Iteration   2: 57.837 ns/op
 
-# Run progress: 16.20% complete, ETA 00:08:20
+# Run progress: 16.20% complete, ETA 00:08:26
 # Fork: 2 of 2
-# Warmup Iteration   1: 48.244 ns/op
-# Warmup Iteration   2: 48.053 ns/op
-Iteration   1: 48.023 ns/op
-Iteration   2: 48.024 ns/op
+# Warmup Iteration   1: 58.119 ns/op
+# Warmup Iteration   2: 57.856 ns/op
+Iteration   1: 57.830 ns/op
+Iteration   2: 57.835 ns/op
 
 
 Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithStartNew":
-  48.017 ±(99.9%) 0.054 ns/op [Average]
-  (min, avg, max) = (48.007, 48.017, 48.024), stdev = 0.008
-  CI (99.9%): [47.963, 48.070] (assumes normal distribution)
+  57.844 ±(99.9%) 0.136 ns/op [Average]
+  (min, avg, max) = (57.830, 57.844, 57.876), stdev = 0.021
+  CI (99.9%): [57.709, 57.980] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -409,29 +409,29 @@ Result "io.github.benchjava.bench.DiagnosticsBenchmark.WithStartNew":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.IOBenchmark.FSW
 
-# Run progress: 16.90% complete, ETA 00:08:16
+# Run progress: 16.90% complete, ETA 00:08:22
 # Fork: 1 of 2
-# Warmup Iteration   1: 2604992.995 ns/op
-# Warmup Iteration   2: 2064122.171 ns/op
-Iteration   1: 2268114.434 ns/op
-Iteration   2: 2137430.264 ns/op
+# Warmup Iteration   1: 3219095.083 ns/op
+# Warmup Iteration   2: 3070246.028 ns/op
+Iteration   1: 2403025.258 ns/op
+Iteration   2: 2938997.578 ns/op
 
-# Run progress: 17.61% complete, ETA 00:08:12
+# Run progress: 17.61% complete, ETA 00:08:17
 # Fork: 2 of 2
-# Warmup Iteration   1: 2783817.525 ns/op
-# Warmup Iteration   2: 3707136.967 ns/op
-Iteration   1: 1921867.877 ns/op
-Iteration   2: 1931436.635 ns/op
+# Warmup Iteration   1: 3384011.845 ns/op
+# Warmup Iteration   2: 2838138.986 ns/op
+Iteration   1: 2661688.268 ns/op
+Iteration   2: 3771665.831 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.FSW":
-  2064712.303 ±(99.9%) 1086609.092 ns/op [Average]
-  (min, avg, max) = (1921867.877, 2064712.303, 2268114.434), stdev = 168153.960
-  CI (99.9%): [978103.211, 3151321.395] (assumes normal distribution)
+  2943844.234 ±(99.9%) 3836428.945 ns/op [Average]
+  (min, avg, max) = (2403025.258, 2943844.234, 3771665.831), stdev = 593691.626
+  CI (99.9%): [≈ 0, 6780273.178] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -442,29 +442,29 @@ Result "io.github.benchjava.bench.IOBenchmark.FSW":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.IOBenchmark.MMF
 
-# Run progress: 18.31% complete, ETA 00:08:07
+# Run progress: 18.31% complete, ETA 00:08:13
 # Fork: 1 of 2
-# Warmup Iteration   1: 384481.820 ns/op
-# Warmup Iteration   2: 373033.668 ns/op
-Iteration   1: 416044.732 ns/op
-Iteration   2: 368544.302 ns/op
+# Warmup Iteration   1: 397562.715 ns/op
+# Warmup Iteration   2: 389590.516 ns/op
+Iteration   1: 478015.116 ns/op
+Iteration   2: 381464.638 ns/op
 
-# Run progress: 19.01% complete, ETA 00:08:04
+# Run progress: 19.01% complete, ETA 00:08:09
 # Fork: 2 of 2
-# Warmup Iteration   1: 385790.855 ns/op
-# Warmup Iteration   2: 379158.682 ns/op
-Iteration   1: 410115.185 ns/op
-Iteration   2: 369267.881 ns/op
+# Warmup Iteration   1: 399358.605 ns/op
+# Warmup Iteration   2: 390150.706 ns/op
+Iteration   1: 427598.514 ns/op
+Iteration   2: 414288.831 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.MMF":
-  390993.025 ±(99.9%) 165556.961 ns/op [Average]
-  (min, avg, max) = (368544.302, 390993.025, 416044.732), stdev = 25620.123
-  CI (99.9%): [225436.064, 556549.986] (assumes normal distribution)
+  425341.775 ±(99.9%) 259204.037 ns/op [Average]
+  (min, avg, max) = (381464.638, 425341.775, 478015.116), stdev = 40112.112
+  CI (99.9%): [166137.738, 684545.811] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -475,29 +475,29 @@ Result "io.github.benchjava.bench.IOBenchmark.MMF":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.IOBenchmark.WriteByte
 
-# Run progress: 19.72% complete, ETA 00:08:00
+# Run progress: 19.72% complete, ETA 00:08:06
 # Fork: 1 of 2
-# Warmup Iteration   1: 27739796.865 ns/op
-# Warmup Iteration   2: 27554291.622 ns/op
-Iteration   1: 27518998.351 ns/op
-Iteration   2: 27496620.405 ns/op
+# Warmup Iteration   1: 32627618.935 ns/op
+# Warmup Iteration   2: 32000606.063 ns/op
+Iteration   1: 32163295.344 ns/op
+Iteration   2: 31958261.656 ns/op
 
-# Run progress: 20.42% complete, ETA 00:07:56
+# Run progress: 20.42% complete, ETA 00:08:02
 # Fork: 2 of 2
-# Warmup Iteration   1: 27713279.054 ns/op
-# Warmup Iteration   2: 27546586.027 ns/op
-Iteration   1: 27495022.892 ns/op
-Iteration   2: 27472087.378 ns/op
+# Warmup Iteration   1: 32475187.645 ns/op
+# Warmup Iteration   2: 32161779.781 ns/op
+Iteration   1: 32177559.656 ns/op
+Iteration   2: 32132322.938 ns/op
 
 
 Result "io.github.benchjava.bench.IOBenchmark.WriteByte":
-  27495682.257 ±(99.9%) 123831.761 ns/op [Average]
-  (min, avg, max) = (27472087.378, 27495682.257, 27518998.351), stdev = 19163.102
-  CI (99.9%): [27371850.496, 27619514.017] (assumes normal distribution)
+  32107859.898 ±(99.9%) 655918.115 ns/op [Average]
+  (min, avg, max) = (31958261.656, 32107859.898, 32177559.656), stdev = 101504.054
+  CI (99.9%): [31451941.783, 32763778.014] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -509,29 +509,29 @@ Result "io.github.benchjava.bench.IOBenchmark.WriteByte":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.Serialize
 # Parameters: (itemsCount = 5)
 
-# Run progress: 21.13% complete, ETA 00:07:52
+# Run progress: 21.13% complete, ETA 00:07:58
 # Fork: 1 of 2
-# Warmup Iteration   1: 871.130 ns/op
-# Warmup Iteration   2: 677.194 ns/op
-Iteration   1: 667.147 ns/op
-Iteration   2: 665.622 ns/op
+# Warmup Iteration   1: 1220.580 ns/op
+# Warmup Iteration   2: 909.425 ns/op
+Iteration   1: 910.311 ns/op
+Iteration   2: 900.588 ns/op
 
-# Run progress: 21.83% complete, ETA 00:07:48
+# Run progress: 21.83% complete, ETA 00:07:54
 # Fork: 2 of 2
-# Warmup Iteration   1: 874.716 ns/op
-# Warmup Iteration   2: 682.667 ns/op
-Iteration   1: 678.554 ns/op
-Iteration   2: 700.799 ns/op
+# Warmup Iteration   1: 1226.464 ns/op
+# Warmup Iteration   2: 908.012 ns/op
+Iteration   1: 896.726 ns/op
+Iteration   2: 894.318 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  678.030 ±(99.9%) 104.934 ns/op [Average]
-  (min, avg, max) = (665.622, 678.030, 700.799), stdev = 16.239
-  CI (99.9%): [573.096, 782.964] (assumes normal distribution)
+  900.486 ±(99.9%) 45.498 ns/op [Average]
+  (min, avg, max) = (894.318, 900.486, 910.311), stdev = 7.041
+  CI (99.9%): [854.988, 945.984] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -543,29 +543,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.Serialize
 # Parameters: (itemsCount = 20)
 
-# Run progress: 22.54% complete, ETA 00:07:44
+# Run progress: 22.54% complete, ETA 00:07:50
 # Fork: 1 of 2
-# Warmup Iteration   1: 2691.168 ns/op
-# Warmup Iteration   2: 2273.471 ns/op
-Iteration   1: 2268.959 ns/op
-Iteration   2: 2262.488 ns/op
+# Warmup Iteration   1: 3861.555 ns/op
+# Warmup Iteration   2: 2951.981 ns/op
+Iteration   1: 3033.334 ns/op
+Iteration   2: 2925.325 ns/op
 
-# Run progress: 23.24% complete, ETA 00:07:40
+# Run progress: 23.24% complete, ETA 00:07:47
 # Fork: 2 of 2
-# Warmup Iteration   1: 2854.106 ns/op
-# Warmup Iteration   2: 2266.108 ns/op
-Iteration   1: 2257.323 ns/op
-Iteration   2: 2245.717 ns/op
+# Warmup Iteration   1: 4111.781 ns/op
+# Warmup Iteration   2: 3148.356 ns/op
+Iteration   1: 3147.550 ns/op
+Iteration   2: 3163.885 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  2258.622 ±(99.9%) 63.538 ns/op [Average]
-  (min, avg, max) = (2245.717, 2258.622, 2268.959), stdev = 9.833
-  CI (99.9%): [2195.084, 2322.159] (assumes normal distribution)
+  3067.523 ±(99.9%) 718.407 ns/op [Average]
+  (min, avg, max) = (2925.325, 3067.523, 3163.885), stdev = 111.174
+  CI (99.9%): [2349.116, 3785.930] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -577,29 +577,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.Serialize
 # Parameters: (itemsCount = 100)
 
-# Run progress: 23.94% complete, ETA 00:07:36
+# Run progress: 23.94% complete, ETA 00:07:43
 # Fork: 1 of 2
-# Warmup Iteration   1: 13388.336 ns/op
-# Warmup Iteration   2: 11358.496 ns/op
-Iteration   1: 11259.952 ns/op
-Iteration   2: 11256.151 ns/op
+# Warmup Iteration   1: 18632.209 ns/op
+# Warmup Iteration   2: 14271.151 ns/op
+Iteration   1: 14288.956 ns/op
+Iteration   2: 14238.699 ns/op
 
-# Run progress: 24.65% complete, ETA 00:07:32
+# Run progress: 24.65% complete, ETA 00:07:39
 # Fork: 2 of 2
-# Warmup Iteration   1: 13381.414 ns/op
-# Warmup Iteration   2: 11118.925 ns/op
-Iteration   1: 11157.530 ns/op
-Iteration   2: 11088.466 ns/op
+# Warmup Iteration   1: 18478.480 ns/op
+# Warmup Iteration   2: 14498.410 ns/op
+Iteration   1: 14335.261 ns/op
+Iteration   2: 14287.185 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
-  11190.525 ±(99.9%) 535.884 ns/op [Average]
-  (min, avg, max) = (11088.466, 11190.525, 11259.952), stdev = 82.929
-  CI (99.9%): [10654.641, 11726.409] (assumes normal distribution)
+  14287.525 ±(99.9%) 254.813 ns/op [Average]
+  (min, avg, max) = (14238.699, 14287.525, 14335.261), stdev = 39.433
+  CI (99.9%): [14032.712, 14542.339] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -611,29 +611,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.Serialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.WithDeserialize
 # Parameters: (itemsCount = 5)
 
-# Run progress: 25.35% complete, ETA 00:07:29
+# Run progress: 25.35% complete, ETA 00:07:35
 # Fork: 1 of 2
-# Warmup Iteration   1: 1887.863 ns/op
-# Warmup Iteration   2: 1302.191 ns/op
-Iteration   1: 1290.254 ns/op
-Iteration   2: 1289.709 ns/op
+# Warmup Iteration   1: 3172.559 ns/op
+# Warmup Iteration   2: 1939.656 ns/op
+Iteration   1: 1896.599 ns/op
+Iteration   2: 1898.913 ns/op
 
-# Run progress: 26.06% complete, ETA 00:07:25
+# Run progress: 26.06% complete, ETA 00:07:31
 # Fork: 2 of 2
-# Warmup Iteration   1: 1864.520 ns/op
-# Warmup Iteration   2: 1348.817 ns/op
-Iteration   1: 1287.719 ns/op
-Iteration   2: 1285.332 ns/op
+# Warmup Iteration   1: 3217.457 ns/op
+# Warmup Iteration   2: 1931.273 ns/op
+Iteration   1: 1911.297 ns/op
+Iteration   2: 1916.568 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  1288.253 ±(99.9%) 14.421 ns/op [Average]
-  (min, avg, max) = (1285.332, 1288.253, 1290.254), stdev = 2.232
-  CI (99.9%): [1273.833, 1302.674] (assumes normal distribution)
+  1905.844 ±(99.9%) 62.233 ns/op [Average]
+  (min, avg, max) = (1896.599, 1905.844, 1916.568), stdev = 9.631
+  CI (99.9%): [1843.611, 1968.077] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -645,29 +645,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.WithDeserialize
 # Parameters: (itemsCount = 20)
 
-# Run progress: 26.76% complete, ETA 00:07:21
+# Run progress: 26.76% complete, ETA 00:07:27
 # Fork: 1 of 2
-# Warmup Iteration   1: 5932.398 ns/op
-# Warmup Iteration   2: 4099.463 ns/op
-Iteration   1: 4082.693 ns/op
-Iteration   2: 4078.323 ns/op
+# Warmup Iteration   1: 9282.067 ns/op
+# Warmup Iteration   2: 5898.759 ns/op
+Iteration   1: 5880.743 ns/op
+Iteration   2: 5849.510 ns/op
 
-# Run progress: 27.46% complete, ETA 00:07:17
+# Run progress: 27.46% complete, ETA 00:07:23
 # Fork: 2 of 2
-# Warmup Iteration   1: 6036.174 ns/op
-# Warmup Iteration   2: 4292.725 ns/op
-Iteration   1: 4244.289 ns/op
-Iteration   2: 4239.437 ns/op
+# Warmup Iteration   1: 8385.803 ns/op
+# Warmup Iteration   2: 5984.653 ns/op
+Iteration   1: 5978.329 ns/op
+Iteration   2: 5933.467 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  4161.186 ±(99.9%) 602.236 ns/op [Average]
-  (min, avg, max) = (4078.323, 4161.186, 4244.289), stdev = 93.197
-  CI (99.9%): [3558.950, 4763.421] (assumes normal distribution)
+  5910.512 ±(99.9%) 368.081 ns/op [Average]
+  (min, avg, max) = (5849.510, 5910.512, 5978.329), stdev = 56.961
+  CI (99.9%): [5542.431, 6278.593] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -679,29 +679,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
 # Benchmark: io.github.benchjava.bench.JsonBenchmark.WithDeserialize
 # Parameters: (itemsCount = 100)
 
-# Run progress: 28.17% complete, ETA 00:07:13
+# Run progress: 28.17% complete, ETA 00:07:19
 # Fork: 1 of 2
-# Warmup Iteration   1: 27911.854 ns/op
-# Warmup Iteration   2: 19298.701 ns/op
-Iteration   1: 19303.554 ns/op
-Iteration   2: 19258.228 ns/op
+# Warmup Iteration   1: 48341.547 ns/op
+# Warmup Iteration   2: 28406.957 ns/op
+Iteration   1: 27614.453 ns/op
+Iteration   2: 27556.168 ns/op
 
-# Run progress: 28.87% complete, ETA 00:07:09
+# Run progress: 28.87% complete, ETA 00:07:15
 # Fork: 2 of 2
-# Warmup Iteration   1: 26429.597 ns/op
-# Warmup Iteration   2: 19881.678 ns/op
-Iteration   1: 19605.326 ns/op
-Iteration   2: 19588.929 ns/op
+# Warmup Iteration   1: 47991.075 ns/op
+# Warmup Iteration   2: 30185.865 ns/op
+Iteration   1: 30055.770 ns/op
+Iteration   2: 30027.343 ns/op
 
 
 Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
-  19439.009 ±(99.9%) 1186.657 ns/op [Average]
-  (min, avg, max) = (19258.228, 19439.009, 19605.326), stdev = 183.636
-  CI (99.9%): [18252.352, 20625.666] (assumes normal distribution)
+  28813.434 ±(99.9%) 9165.435 ns/op [Average]
+  (min, avg, max) = (27556.168, 28813.434, 30055.770), stdev = 1418.361
+  CI (99.9%): [19647.999, 37978.869] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -713,29 +713,29 @@ Result "io.github.benchjava.bench.JsonBenchmark.WithDeserialize":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.Add
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 29.58% complete, ETA 00:07:05
+# Run progress: 29.58% complete, ETA 00:07:11
 # Fork: 1 of 2
-# Warmup Iteration   1: 401.968 ns/op
-# Warmup Iteration   2: 323.724 ns/op
-Iteration   1: 335.353 ns/op
-Iteration   2: 316.975 ns/op
+# Warmup Iteration   1: 645.432 ns/op
+# Warmup Iteration   2: 514.888 ns/op
+Iteration   1: 492.890 ns/op
+Iteration   2: 493.542 ns/op
 
-# Run progress: 30.28% complete, ETA 00:07:02
+# Run progress: 30.28% complete, ETA 00:07:08
 # Fork: 2 of 2
-# Warmup Iteration   1: 410.615 ns/op
-# Warmup Iteration   2: 324.457 ns/op
-Iteration   1: 336.042 ns/op
-Iteration   2: 334.801 ns/op
+# Warmup Iteration   1: 709.261 ns/op
+# Warmup Iteration   2: 527.815 ns/op
+Iteration   1: 514.086 ns/op
+Iteration   2: 514.576 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.Add":
-  330.793 ±(99.9%) 59.616 ns/op [Average]
-  (min, avg, max) = (316.975, 330.793, 336.042), stdev = 9.226
-  CI (99.9%): [271.177, 390.409] (assumes normal distribution)
+  503.774 ±(99.9%) 78.806 ns/op [Average]
+  (min, avg, max) = (492.890, 503.774, 514.576), stdev = 12.195
+  CI (99.9%): [424.967, 582.580] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -747,29 +747,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.Add":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.Ctor
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 30.99% complete, ETA 00:06:58
+# Run progress: 30.99% complete, ETA 00:07:05
 # Fork: 1 of 2
-# Warmup Iteration   1: 349.199 ns/op
-# Warmup Iteration   2: 305.853 ns/op
-Iteration   1: 308.837 ns/op
-Iteration   2: 307.014 ns/op
+# Warmup Iteration   1: 452.819 ns/op
+# Warmup Iteration   2: 392.234 ns/op
+Iteration   1: 390.486 ns/op
+Iteration   2: 391.892 ns/op
 
-# Run progress: 31.69% complete, ETA 00:06:55
+# Run progress: 31.69% complete, ETA 00:07:01
 # Fork: 2 of 2
-# Warmup Iteration   1: 326.718 ns/op
-# Warmup Iteration   2: 295.526 ns/op
-Iteration   1: 293.670 ns/op
-Iteration   2: 290.444 ns/op
+# Warmup Iteration   1: 475.076 ns/op
+# Warmup Iteration   2: 407.958 ns/op
+Iteration   1: 408.564 ns/op
+Iteration   2: 410.285 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.Ctor":
-  299.991 ±(99.9%) 60.004 ns/op [Average]
-  (min, avg, max) = (290.444, 299.991, 308.837), stdev = 9.286
-  CI (99.9%): [239.987, 359.995] (assumes normal distribution)
+  400.307 ±(99.9%) 68.285 ns/op [Average]
+  (min, avg, max) = (390.486, 400.307, 410.285), stdev = 10.567
+  CI (99.9%): [332.022, 468.592] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -781,29 +781,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.Ctor":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.CtorHost
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 32.39% complete, ETA 00:06:51
+# Run progress: 32.39% complete, ETA 00:06:57
 # Fork: 1 of 2
-# Warmup Iteration   1: 393.071 ns/op
-# Warmup Iteration   2: 338.414 ns/op
-Iteration   1: 339.253 ns/op
-Iteration   2: 339.231 ns/op
+# Warmup Iteration   1: 524.971 ns/op
+# Warmup Iteration   2: 447.712 ns/op
+Iteration   1: 448.502 ns/op
+Iteration   2: 447.820 ns/op
 
-# Run progress: 33.10% complete, ETA 00:06:48
+# Run progress: 33.10% complete, ETA 00:06:54
 # Fork: 2 of 2
-# Warmup Iteration   1: 398.965 ns/op
-# Warmup Iteration   2: 338.330 ns/op
-Iteration   1: 338.889 ns/op
-Iteration   2: 337.469 ns/op
+# Warmup Iteration   1: 556.515 ns/op
+# Warmup Iteration   2: 464.816 ns/op
+Iteration   1: 453.476 ns/op
+Iteration   2: 454.415 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.CtorHost":
-  338.710 ±(99.9%) 5.454 ns/op [Average]
-  (min, avg, max) = (337.469, 338.710, 339.253), stdev = 0.844
-  CI (99.9%): [333.256, 344.165] (assumes normal distribution)
+  451.053 ±(99.9%) 21.798 ns/op [Average]
+  (min, avg, max) = (447.820, 451.053, 454.415), stdev = 3.373
+  CI (99.9%): [429.255, 472.851] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -815,29 +815,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.CtorHost":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.GetValues
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 33.80% complete, ETA 00:06:44
+# Run progress: 33.80% complete, ETA 00:06:50
 # Fork: 1 of 2
-# Warmup Iteration   1: 415.005 ns/op
-# Warmup Iteration   2: 311.353 ns/op
-Iteration   1: 324.962 ns/op
-Iteration   2: 325.462 ns/op
+# Warmup Iteration   1: 725.753 ns/op
+# Warmup Iteration   2: 523.575 ns/op
+Iteration   1: 512.122 ns/op
+Iteration   2: 510.863 ns/op
 
-# Run progress: 34.51% complete, ETA 00:06:40
+# Run progress: 34.51% complete, ETA 00:06:47
 # Fork: 2 of 2
-# Warmup Iteration   1: 423.380 ns/op
-# Warmup Iteration   2: 328.918 ns/op
-Iteration   1: 323.878 ns/op
-Iteration   2: 323.600 ns/op
+# Warmup Iteration   1: 747.979 ns/op
+# Warmup Iteration   2: 558.617 ns/op
+Iteration   1: 549.304 ns/op
+Iteration   2: 552.209 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.GetValues":
-  324.475 ±(99.9%) 5.699 ns/op [Average]
-  (min, avg, max) = (323.600, 324.475, 325.462), stdev = 0.882
-  CI (99.9%): [318.777, 330.174] (assumes normal distribution)
+  531.124 ±(99.9%) 146.726 ns/op [Average]
+  (min, avg, max) = (510.863, 531.124, 552.209), stdev = 22.706
+  CI (99.9%): [384.398, 677.851] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -849,29 +849,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.GetValues":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.HttpGetSmall
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 35.21% complete, ETA 00:06:37
+# Run progress: 35.21% complete, ETA 00:06:43
 # Fork: 1 of 2
-# Warmup Iteration   1: 69423093.333 ns/op
-# Warmup Iteration   2: 50857489.250 ns/op
-Iteration   1: 48913855.143 ns/op
-Iteration   2: 50744202.300 ns/op
+# Warmup Iteration   1: 81274490.077 ns/op
+# Warmup Iteration   2: 50519047.850 ns/op
+Iteration   1: 50323815.150 ns/op
+Iteration   2: 307935644.091 ns/op
 
-# Run progress: 35.92% complete, ETA 00:06:33
+# Run progress: 35.92% complete, ETA 00:06:44
 # Fork: 2 of 2
-# Warmup Iteration   1: 64953394.375 ns/op
-# Warmup Iteration   2: 51384982.300 ns/op
-Iteration   1: 49684361.048 ns/op
-Iteration   2: 51885181.100 ns/op
+# Warmup Iteration   1: 71953364.929 ns/op
+# Warmup Iteration   2: 49353566.619 ns/op
+Iteration   1: 49327270.000 ns/op
+Iteration   2: 48721221.762 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.HttpGetSmall":
-  50306899.898 ±(99.9%) 8351008.294 ns/op [Average]
-  (min, avg, max) = (48913855.143, 50306899.898, 51885181.100), stdev = 1292327.777
-  CI (99.9%): [41955891.604, 58657908.192] (assumes normal distribution)
+  114076987.751 ±(99.9%) 835152624.074 ns/op [Average]
+  (min, avg, max) = (48721221.762, 114076987.751, 307935644.091), stdev = 129240793.033
+  CI (99.9%): [≈ 0, 949229611.825] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -883,29 +883,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.HttpGetSmall":
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 36.62% complete, ETA 00:06:30
+# Run progress: 36.62% complete, ETA 00:06:40
 # Fork: 1 of 2
-# Warmup Iteration   1: 61544010.882 ns/op
-# Warmup Iteration   2: 50759788.050 ns/op
-Iteration   1: 48921909.143 ns/op
-Iteration   2: 48942629.810 ns/op
+# Warmup Iteration   1: 69368875.533 ns/op
+# Warmup Iteration   2: 50224771.250 ns/op
+Iteration   1: 49081543.714 ns/op
+Iteration   2: 49187106.000 ns/op
 
-# Run progress: 37.32% complete, ETA 00:06:26
+# Run progress: 37.32% complete, ETA 00:06:36
 # Fork: 2 of 2
-# Warmup Iteration   1: 64665894.688 ns/op
-# Warmup Iteration   2: 50590845.750 ns/op
-Iteration   1: 49135722.048 ns/op
-Iteration   2: 49238432.857 ns/op
+# Warmup Iteration   1: 71492791.786 ns/op
+# Warmup Iteration   2: 50797333.950 ns/op
+Iteration   1: 49724520.190 ns/op
+Iteration   2: 49206057.857 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync":
-  49059673.464 ±(99.9%) 990017.628 ns/op [Average]
-  (min, avg, max) = (48921909.143, 49059673.464, 49238432.857), stdev = 153206.324
-  CI (99.9%): [48069655.837, 50049691.092] (assumes normal distribution)
+  49299806.940 ±(99.9%) 1863588.773 ns/op [Average]
+  (min, avg, max) = (49081543.714, 49299806.940, 49724520.190), stdev = 288392.425
+  CI (99.9%): [47436218.167, 51163395.713] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -917,29 +917,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseContentRead_ReadAs
 # Benchmark: io.github.benchjava.bench.NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync
 # Parameters: (url = https://www.google.com/)
 
-# Run progress: 38.03% complete, ETA 00:06:22
+# Run progress: 38.03% complete, ETA 00:06:32
 # Fork: 1 of 2
-# Warmup Iteration   1: 65467394.938 ns/op
-# Warmup Iteration   2: 53445549.579 ns/op
-Iteration   1: 50046314.238 ns/op
-Iteration   2: 50140554.200 ns/op
+# Warmup Iteration   1: 72526119.286 ns/op
+# Warmup Iteration   2: 54150685.632 ns/op
+Iteration   1: 49256781.333 ns/op
+Iteration   2: 48891335.810 ns/op
 
-# Run progress: 38.73% complete, ETA 00:06:18
+# Run progress: 38.73% complete, ETA 00:06:28
 # Fork: 2 of 2
-# Warmup Iteration   1: 64513957.438 ns/op
-# Warmup Iteration   2: 50141719.350 ns/op
-Iteration   1: 52974604.526 ns/op
-Iteration   2: 49343245.810 ns/op
+# Warmup Iteration   1: 74684054.286 ns/op
+# Warmup Iteration   2: 59405094.824 ns/op
+Iteration   1: 51073213.000 ns/op
+Iteration   2: 49114083.714 ns/op
 
 
 Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync":
-  50626179.693 ±(99.9%) 10374860.604 ns/op [Average]
-  (min, avg, max) = (49343245.810, 50626179.693, 52974604.526), stdev = 1605521.163
-  CI (99.9%): [40251319.089, 61001040.298] (assumes normal distribution)
+  49583853.464 ±(99.9%) 6489322.082 ns/op [Average]
+  (min, avg, max) = (48891335.810, 49583853.464, 51073213.000), stdev = 1004229.775
+  CI (99.9%): [43094531.382, 56073175.546] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -950,29 +950,29 @@ Result "io.github.benchjava.bench.NetworkingBenchmark.ResponseHeadersRead_ReadAs
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.DecrementManual
 
-# Run progress: 39.44% complete, ETA 00:06:15
+# Run progress: 39.44% complete, ETA 00:06:24
 # Fork: 1 of 2
-# Warmup Iteration   1: 45.786 ns/op
-# Warmup Iteration   2: 45.020 ns/op
-Iteration   1: 45.284 ns/op
-Iteration   2: 45.060 ns/op
+# Warmup Iteration   1: 41.763 ns/op
+# Warmup Iteration   2: 42.032 ns/op
+Iteration   1: 41.269 ns/op
+Iteration   2: 41.338 ns/op
 
-# Run progress: 40.14% complete, ETA 00:06:10
+# Run progress: 40.14% complete, ETA 00:06:20
 # Fork: 2 of 2
-# Warmup Iteration   1: 41.652 ns/op
-# Warmup Iteration   2: 41.310 ns/op
-Iteration   1: 41.203 ns/op
-Iteration   2: 41.197 ns/op
+# Warmup Iteration   1: 43.179 ns/op
+# Warmup Iteration   2: 42.020 ns/op
+Iteration   1: 41.240 ns/op
+Iteration   2: 41.338 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.DecrementManual":
-  43.186 ±(99.9%) 14.831 ns/op [Average]
-  (min, avg, max) = (41.197, 43.186, 45.284), stdev = 2.295
-  CI (99.9%): [28.356, 58.017] (assumes normal distribution)
+  41.296 ±(99.9%) 0.320 ns/op [Average]
+  (min, avg, max) = (41.240, 41.296, 41.338), stdev = 0.050
+  CI (99.9%): [40.976, 41.616] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -983,29 +983,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.DecrementManual":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.DecrementTP
 
-# Run progress: 40.85% complete, ETA 00:06:05
+# Run progress: 40.85% complete, ETA 00:06:15
 # Fork: 1 of 2
-# Warmup Iteration   1: 41.883 ns/op
-# Warmup Iteration   2: 41.375 ns/op
-Iteration   1: 40.831 ns/op
-Iteration   2: 40.912 ns/op
+# Warmup Iteration   1: 42.053 ns/op
+# Warmup Iteration   2: 41.667 ns/op
+Iteration   1: 41.287 ns/op
+Iteration   2: 41.249 ns/op
 
-# Run progress: 41.55% complete, ETA 00:06:01
+# Run progress: 41.55% complete, ETA 00:06:10
 # Fork: 2 of 2
-# Warmup Iteration   1: 41.768 ns/op
-# Warmup Iteration   2: 41.876 ns/op
-Iteration   1: 41.415 ns/op
-Iteration   2: 41.382 ns/op
+# Warmup Iteration   1: 41.958 ns/op
+# Warmup Iteration   2: 41.583 ns/op
+Iteration   1: 41.246 ns/op
+Iteration   2: 41.246 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.DecrementTP":
-  41.135 ±(99.9%) 1.979 ns/op [Average]
-  (min, avg, max) = (40.831, 41.135, 41.415), stdev = 0.306
-  CI (99.9%): [39.156, 43.114] (assumes normal distribution)
+  41.257 ±(99.9%) 0.131 ns/op [Average]
+  (min, avg, max) = (41.246, 41.257, 41.287), stdev = 0.020
+  CI (99.9%): [41.126, 41.388] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1016,29 +1016,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.DecrementTP":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.Divide
 
-# Run progress: 42.25% complete, ETA 00:05:56
+# Run progress: 42.25% complete, ETA 00:06:05
 # Fork: 1 of 2
-# Warmup Iteration   1: 83.995 ns/op
-# Warmup Iteration   2: 70.220 ns/op
-Iteration   1: 69.431 ns/op
-Iteration   2: 69.095 ns/op
+# Warmup Iteration   1: 107.236 ns/op
+# Warmup Iteration   2: 101.310 ns/op
+Iteration   1: 95.459 ns/op
+Iteration   2: 95.645 ns/op
 
-# Run progress: 42.96% complete, ETA 00:05:52
+# Run progress: 42.96% complete, ETA 00:06:01
 # Fork: 2 of 2
-# Warmup Iteration   1: 82.614 ns/op
-# Warmup Iteration   2: 70.442 ns/op
-Iteration   1: 70.874 ns/op
-Iteration   2: 69.723 ns/op
+# Warmup Iteration   1: 123.021 ns/op
+# Warmup Iteration   2: 96.318 ns/op
+Iteration   1: 96.605 ns/op
+Iteration   2: 96.045 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.Divide":
-  69.781 ±(99.9%) 4.993 ns/op [Average]
-  (min, avg, max) = (69.095, 69.781, 70.874), stdev = 0.773
-  CI (99.9%): [64.788, 74.773] (assumes normal distribution)
+  95.939 ±(99.9%) 3.277 ns/op [Average]
+  (min, avg, max) = (95.459, 95.939, 96.605), stdev = 0.507
+  CI (99.9%): [92.662, 99.216] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1049,29 +1049,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.Divide":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.GetFutureTime
 
-# Run progress: 43.66% complete, ETA 00:05:47
+# Run progress: 43.66% complete, ETA 00:05:56
 # Fork: 1 of 2
-# Warmup Iteration   1: 34.468 ns/op
-# Warmup Iteration   2: 33.869 ns/op
-Iteration   1: 33.576 ns/op
-Iteration   2: 33.572 ns/op
+# Warmup Iteration   1: 40.855 ns/op
+# Warmup Iteration   2: 40.240 ns/op
+Iteration   1: 40.171 ns/op
+Iteration   2: 40.146 ns/op
 
-# Run progress: 44.37% complete, ETA 00:05:43
+# Run progress: 44.37% complete, ETA 00:05:51
 # Fork: 2 of 2
-# Warmup Iteration   1: 34.420 ns/op
-# Warmup Iteration   2: 33.898 ns/op
-Iteration   1: 33.564 ns/op
-Iteration   2: 33.568 ns/op
+# Warmup Iteration   1: 40.781 ns/op
+# Warmup Iteration   2: 40.207 ns/op
+Iteration   1: 40.208 ns/op
+Iteration   2: 40.181 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.GetFutureTime":
-  33.570 ±(99.9%) 0.034 ns/op [Average]
-  (min, avg, max) = (33.564, 33.570, 33.576), stdev = 0.005
-  CI (99.9%): [33.536, 33.604] (assumes normal distribution)
+  40.177 ±(99.9%) 0.167 ns/op [Average]
+  (min, avg, max) = (40.146, 40.177, 40.208), stdev = 0.026
+  CI (99.9%): [40.010, 40.344] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1082,29 +1082,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.GetFutureTime":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.GuidParse
 
-# Run progress: 45.07% complete, ETA 00:05:38
+# Run progress: 45.07% complete, ETA 00:05:47
 # Fork: 1 of 2
-# Warmup Iteration   1: 24.132 ns/op
-# Warmup Iteration   2: 22.494 ns/op
-Iteration   1: 22.142 ns/op
-Iteration   2: 22.146 ns/op
+# Warmup Iteration   1: 28.378 ns/op
+# Warmup Iteration   2: 26.372 ns/op
+Iteration   1: 25.792 ns/op
+Iteration   2: 25.908 ns/op
 
-# Run progress: 45.77% complete, ETA 00:05:34
+# Run progress: 45.77% complete, ETA 00:05:42
 # Fork: 2 of 2
-# Warmup Iteration   1: 24.058 ns/op
-# Warmup Iteration   2: 22.424 ns/op
-Iteration   1: 22.103 ns/op
-Iteration   2: 22.107 ns/op
+# Warmup Iteration   1: 29.882 ns/op
+# Warmup Iteration   2: 26.222 ns/op
+Iteration   1: 25.745 ns/op
+Iteration   2: 25.873 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.GuidParse":
-  22.124 ±(99.9%) 0.146 ns/op [Average]
-  (min, avg, max) = (22.103, 22.124, 22.146), stdev = 0.023
-  CI (99.9%): [21.978, 22.271] (assumes normal distribution)
+  25.830 ±(99.9%) 0.480 ns/op [Average]
+  (min, avg, max) = (25.745, 25.830, 25.908), stdev = 0.074
+  CI (99.9%): [25.350, 26.310] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1115,29 +1115,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.GuidParse":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min
 
-# Run progress: 46.48% complete, ETA 00:05:29
+# Run progress: 46.48% complete, ETA 00:05:37
 # Fork: 1 of 2
-# Warmup Iteration   1: 91.634 ns/op
-# Warmup Iteration   2: 88.849 ns/op
-Iteration   1: 87.097 ns/op
-Iteration   2: 86.634 ns/op
+# Warmup Iteration   1: 91.379 ns/op
+# Warmup Iteration   2: 76.602 ns/op
+Iteration   1: 76.094 ns/op
+Iteration   2: 75.923 ns/op
 
-# Run progress: 47.18% complete, ETA 00:05:25
+# Run progress: 47.18% complete, ETA 00:05:33
 # Fork: 2 of 2
-# Warmup Iteration   1: 73.950 ns/op
-# Warmup Iteration   2: 65.650 ns/op
-Iteration   1: 65.890 ns/op
-Iteration   2: 65.852 ns/op
+# Warmup Iteration   1: 85.767 ns/op
+# Warmup Iteration   2: 75.204 ns/op
+Iteration   1: 75.566 ns/op
+Iteration   2: 75.949 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min":
-  76.368 ±(99.9%) 78.338 ns/op [Average]
-  (min, avg, max) = (65.852, 76.368, 87.097), stdev = 12.123
-  CI (99.9%): [≈ 0, 154.706] (assumes normal distribution)
+  75.883 ±(99.9%) 1.449 ns/op [Average]
+  (min, avg, max) = (75.566, 75.883, 76.094), stdev = 0.224
+  CI (99.9%): [74.434, 77.332] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1148,29 +1148,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.ParseInt32Min":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.TranscodeParse
 
-# Run progress: 47.89% complete, ETA 00:05:20
+# Run progress: 47.89% complete, ETA 00:05:28
 # Fork: 1 of 2
-# Warmup Iteration   1: 34.304 ns/op
-# Warmup Iteration   2: 29.333 ns/op
-Iteration   1: 28.998 ns/op
-Iteration   2: 29.026 ns/op
+# Warmup Iteration   1: 41.607 ns/op
+# Warmup Iteration   2: 35.951 ns/op
+Iteration   1: 35.631 ns/op
+Iteration   2: 35.716 ns/op
 
-# Run progress: 48.59% complete, ETA 00:05:16
+# Run progress: 48.59% complete, ETA 00:05:24
 # Fork: 2 of 2
-# Warmup Iteration   1: 32.835 ns/op
-# Warmup Iteration   2: 29.345 ns/op
-Iteration   1: 29.064 ns/op
-Iteration   2: 29.063 ns/op
+# Warmup Iteration   1: 41.623 ns/op
+# Warmup Iteration   2: 35.945 ns/op
+Iteration   1: 35.596 ns/op
+Iteration   2: 35.474 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse":
-  29.038 ±(99.9%) 0.206 ns/op [Average]
-  (min, avg, max) = (28.998, 29.038, 29.064), stdev = 0.032
-  CI (99.9%): [28.832, 29.243] (assumes normal distribution)
+  35.604 ±(99.9%) 0.650 ns/op [Average]
+  (min, avg, max) = (35.474, 35.604, 35.716), stdev = 0.101
+  CI (99.9%): [34.954, 36.254] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1181,29 +1181,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.TranscodeParse_Version
 
-# Run progress: 49.30% complete, ETA 00:05:11
+# Run progress: 49.30% complete, ETA 00:05:19
 # Fork: 1 of 2
-# Warmup Iteration   1: 272.506 ns/op
-# Warmup Iteration   2: 204.002 ns/op
-Iteration   1: 201.752 ns/op
-Iteration   2: 201.705 ns/op
+# Warmup Iteration   1: 519.715 ns/op
+# Warmup Iteration   2: 348.167 ns/op
+Iteration   1: 343.803 ns/op
+Iteration   2: 343.479 ns/op
 
-# Run progress: 50.00% complete, ETA 00:05:07
+# Run progress: 50.00% complete, ETA 00:05:14
 # Fork: 2 of 2
-# Warmup Iteration   1: 290.778 ns/op
-# Warmup Iteration   2: 211.128 ns/op
-Iteration   1: 209.891 ns/op
-Iteration   2: 221.184 ns/op
+# Warmup Iteration   1: 520.274 ns/op
+# Warmup Iteration   2: 348.050 ns/op
+Iteration   1: 349.253 ns/op
+Iteration   2: 351.301 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse_Version":
-  208.633 ±(99.9%) 59.513 ns/op [Average]
-  (min, avg, max) = (201.705, 208.633, 221.184), stdev = 9.210
-  CI (99.9%): [149.120, 268.146] (assumes normal distribution)
+  346.959 ±(99.9%) 25.356 ns/op [Average]
+  (min, avg, max) = (343.479, 346.959, 351.301), stdev = 3.924
+  CI (99.9%): [321.603, 372.315] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1214,29 +1214,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.TranscodeParse_Version":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.TryWriteBytes
 
-# Run progress: 50.70% complete, ETA 00:05:03
+# Run progress: 50.70% complete, ETA 00:05:10
 # Fork: 1 of 2
-# Warmup Iteration   1: 21.351 ns/op
-# Warmup Iteration   2: 20.539 ns/op
-Iteration   1: 18.875 ns/op
-Iteration   2: 18.918 ns/op
+# Warmup Iteration   1: 27.730 ns/op
+# Warmup Iteration   2: 26.300 ns/op
+Iteration   1: 25.634 ns/op
+Iteration   2: 25.756 ns/op
 
-# Run progress: 51.41% complete, ETA 00:04:58
+# Run progress: 51.41% complete, ETA 00:05:05
 # Fork: 2 of 2
-# Warmup Iteration   1: 21.633 ns/op
-# Warmup Iteration   2: 21.138 ns/op
-Iteration   1: 19.163 ns/op
-Iteration   2: 19.098 ns/op
+# Warmup Iteration   1: 28.640 ns/op
+# Warmup Iteration   2: 26.554 ns/op
+Iteration   1: 26.564 ns/op
+Iteration   2: 26.878 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.TryWriteBytes":
-  19.013 ±(99.9%) 0.898 ns/op [Average]
-  (min, avg, max) = (18.875, 19.013, 19.163), stdev = 0.139
-  CI (99.9%): [18.116, 19.911] (assumes normal distribution)
+  26.208 ±(99.9%) 3.930 ns/op [Average]
+  (min, avg, max) = (25.634, 26.208, 26.878), stdev = 0.608
+  CI (99.9%): [22.278, 30.138] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1247,29 +1247,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.TryWriteBytes":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.Utf8ParserParse
 
-# Run progress: 52.11% complete, ETA 00:04:54
+# Run progress: 52.11% complete, ETA 00:05:01
 # Fork: 1 of 2
-# Warmup Iteration   1: 32.335 ns/op
-# Warmup Iteration   2: 30.922 ns/op
-Iteration   1: 29.122 ns/op
-Iteration   2: 29.111 ns/op
+# Warmup Iteration   1: 41.510 ns/op
+# Warmup Iteration   2: 36.266 ns/op
+Iteration   1: 36.773 ns/op
+Iteration   2: 36.027 ns/op
 
-# Run progress: 52.82% complete, ETA 00:04:49
+# Run progress: 52.82% complete, ETA 00:04:56
 # Fork: 2 of 2
-# Warmup Iteration   1: 33.084 ns/op
-# Warmup Iteration   2: 30.235 ns/op
-Iteration   1: 29.060 ns/op
-Iteration   2: 29.105 ns/op
+# Warmup Iteration   1: 40.793 ns/op
+# Warmup Iteration   2: 36.255 ns/op
+Iteration   1: 35.802 ns/op
+Iteration   2: 35.743 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.Utf8ParserParse":
-  29.099 ±(99.9%) 0.174 ns/op [Average]
-  (min, avg, max) = (29.060, 29.099, 29.122), stdev = 0.027
-  CI (99.9%): [28.925, 29.274] (assumes normal distribution)
+  36.086 ±(99.9%) 3.062 ns/op [Average]
+  (min, avg, max) = (35.743, 36.086, 36.773), stdev = 0.474
+  CI (99.9%): [33.025, 39.148] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1280,29 +1280,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.Utf8ParserParse":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.NumericsBenchmark.VersionParse
 
-# Run progress: 53.52% complete, ETA 00:04:45
+# Run progress: 53.52% complete, ETA 00:04:52
 # Fork: 1 of 2
-# Warmup Iteration   1: 254.986 ns/op
-# Warmup Iteration   2: 204.428 ns/op
-Iteration   1: 196.050 ns/op
-Iteration   2: 195.459 ns/op
+# Warmup Iteration   1: 485.365 ns/op
+# Warmup Iteration   2: 325.990 ns/op
+Iteration   1: 324.997 ns/op
+Iteration   2: 324.668 ns/op
 
-# Run progress: 54.23% complete, ETA 00:04:40
+# Run progress: 54.23% complete, ETA 00:04:47
 # Fork: 2 of 2
-# Warmup Iteration   1: 272.023 ns/op
-# Warmup Iteration   2: 193.223 ns/op
-Iteration   1: 190.950 ns/op
-Iteration   2: 191.363 ns/op
+# Warmup Iteration   1: 491.361 ns/op
+# Warmup Iteration   2: 327.397 ns/op
+Iteration   1: 327.104 ns/op
+Iteration   2: 326.947 ns/op
 
 
 Result "io.github.benchjava.bench.NumericsBenchmark.VersionParse":
-  193.456 ±(99.9%) 17.260 ns/op [Average]
-  (min, avg, max) = (190.950, 193.456, 196.050), stdev = 2.671
-  CI (99.9%): [176.196, 210.715] (assumes normal distribution)
+  325.929 ±(99.9%) 8.239 ns/op [Average]
+  (min, avg, max) = (324.668, 325.929, 327.104), stdev = 1.275
+  CI (99.9%): [317.690, 334.168] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1314,29 +1314,29 @@ Result "io.github.benchjava.bench.NumericsBenchmark.VersionParse":
 # Benchmark: io.github.benchjava.bench.OtherCollectionsBenchmark.Get
 # Parameters: (count = 16)
 
-# Run progress: 54.93% complete, ETA 00:04:36
+# Run progress: 54.93% complete, ETA 00:04:43
 # Fork: 1 of 2
-# Warmup Iteration   1: 292.282 ns/op
-# Warmup Iteration   2: 268.086 ns/op
-Iteration   1: 302.812 ns/op
-Iteration   2: 303.464 ns/op
+# Warmup Iteration   1: 351.746 ns/op
+# Warmup Iteration   2: 321.548 ns/op
+Iteration   1: 351.533 ns/op
+Iteration   2: 350.940 ns/op
 
-# Run progress: 55.63% complete, ETA 00:04:32
+# Run progress: 55.63% complete, ETA 00:04:38
 # Fork: 2 of 2
-# Warmup Iteration   1: 286.866 ns/op
-# Warmup Iteration   2: 264.276 ns/op
-Iteration   1: 297.351 ns/op
-Iteration   2: 296.920 ns/op
+# Warmup Iteration   1: 356.958 ns/op
+# Warmup Iteration   2: 324.298 ns/op
+Iteration   1: 351.045 ns/op
+Iteration   2: 354.067 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  300.136 ±(99.9%) 22.490 ns/op [Average]
-  (min, avg, max) = (296.920, 300.136, 303.464), stdev = 3.480
-  CI (99.9%): [277.646, 322.626] (assumes normal distribution)
+  351.896 ±(99.9%) 9.498 ns/op [Average]
+  (min, avg, max) = (350.940, 351.896, 354.067), stdev = 1.470
+  CI (99.9%): [342.398, 361.395] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1348,29 +1348,29 @@ Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
 # Benchmark: io.github.benchjava.bench.OtherCollectionsBenchmark.Get
 # Parameters: (count = 128)
 
-# Run progress: 56.34% complete, ETA 00:04:27
+# Run progress: 56.34% complete, ETA 00:04:33
 # Fork: 1 of 2
-# Warmup Iteration   1: 2555.352 ns/op
-# Warmup Iteration   2: 2179.142 ns/op
-Iteration   1: 2465.866 ns/op
-Iteration   2: 2459.391 ns/op
+# Warmup Iteration   1: 3207.193 ns/op
+# Warmup Iteration   2: 2697.568 ns/op
+Iteration   1: 2803.733 ns/op
+Iteration   2: 2800.961 ns/op
 
-# Run progress: 57.04% complete, ETA 00:04:23
+# Run progress: 57.04% complete, ETA 00:04:29
 # Fork: 2 of 2
-# Warmup Iteration   1: 2489.935 ns/op
-# Warmup Iteration   2: 2270.489 ns/op
-Iteration   1: 2556.580 ns/op
-Iteration   2: 2557.460 ns/op
+# Warmup Iteration   1: 3137.135 ns/op
+# Warmup Iteration   2: 2659.651 ns/op
+Iteration   1: 2761.117 ns/op
+Iteration   2: 2747.573 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  2509.824 ±(99.9%) 352.580 ns/op [Average]
-  (min, avg, max) = (2459.391, 2509.824, 2557.460), stdev = 54.562
-  CI (99.9%): [2157.245, 2862.404] (assumes normal distribution)
+  2778.346 ±(99.9%) 182.762 ns/op [Average]
+  (min, avg, max) = (2747.573, 2778.346, 2803.733), stdev = 28.283
+  CI (99.9%): [2595.584, 2961.108] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1382,29 +1382,29 @@ Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
 # Benchmark: io.github.benchjava.bench.OtherCollectionsBenchmark.Get
 # Parameters: (count = 1024)
 
-# Run progress: 57.75% complete, ETA 00:04:18
+# Run progress: 57.75% complete, ETA 00:04:24
 # Fork: 1 of 2
-# Warmup Iteration   1: 25165.056 ns/op
-# Warmup Iteration   2: 24188.723 ns/op
-Iteration   1: 23075.588 ns/op
-Iteration   2: 23671.439 ns/op
+# Warmup Iteration   1: 34855.413 ns/op
+# Warmup Iteration   2: 34404.345 ns/op
+Iteration   1: 33171.066 ns/op
+Iteration   2: 32794.749 ns/op
 
-# Run progress: 58.45% complete, ETA 00:04:14
+# Run progress: 58.45% complete, ETA 00:04:20
 # Fork: 2 of 2
-# Warmup Iteration   1: 24707.549 ns/op
-# Warmup Iteration   2: 24300.929 ns/op
-Iteration   1: 23290.813 ns/op
-Iteration   2: 23397.443 ns/op
+# Warmup Iteration   1: 35504.290 ns/op
+# Warmup Iteration   2: 31666.990 ns/op
+Iteration   1: 30421.448 ns/op
+Iteration   2: 30297.686 ns/op
 
 
 Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
-  23358.821 ±(99.9%) 1600.643 ns/op [Average]
-  (min, avg, max) = (23075.588, 23358.821, 23671.439), stdev = 247.701
-  CI (99.9%): [21758.178, 24959.464] (assumes normal distribution)
+  31671.237 ±(99.9%) 9842.878 ns/op [Average]
+  (min, avg, max) = (30297.686, 31671.237, 33171.066), stdev = 1523.196
+  CI (99.9%): [21828.359, 41514.115] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1416,29 +1416,29 @@ Result "io.github.benchjava.bench.OtherCollectionsBenchmark.Get":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8
 # Parameters: (bytesLen = 16)
 
-# Run progress: 59.15% complete, ETA 00:04:10
+# Run progress: 59.15% complete, ETA 00:04:15
 # Fork: 1 of 2
-# Warmup Iteration   1: 21.741 ns/op
-# Warmup Iteration   2: 21.801 ns/op
-Iteration   1: 21.055 ns/op
-Iteration   2: 21.089 ns/op
+# Warmup Iteration   1: 26.512 ns/op
+# Warmup Iteration   2: 26.051 ns/op
+Iteration   1: 25.037 ns/op
+Iteration   2: 25.167 ns/op
 
-# Run progress: 59.86% complete, ETA 00:04:05
+# Run progress: 59.86% complete, ETA 00:04:11
 # Fork: 2 of 2
-# Warmup Iteration   1: 21.668 ns/op
-# Warmup Iteration   2: 21.632 ns/op
-Iteration   1: 21.086 ns/op
-Iteration   2: 21.111 ns/op
+# Warmup Iteration   1: 26.421 ns/op
+# Warmup Iteration   2: 26.123 ns/op
+Iteration   1: 25.114 ns/op
+Iteration   2: 25.200 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  21.085 ±(99.9%) 0.149 ns/op [Average]
-  (min, avg, max) = (21.055, 21.085, 21.111), stdev = 0.023
-  CI (99.9%): [20.936, 21.234] (assumes normal distribution)
+  25.130 ±(99.9%) 0.457 ns/op [Average]
+  (min, avg, max) = (25.037, 25.130, 25.200), stdev = 0.071
+  CI (99.9%): [24.672, 25.587] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1450,29 +1450,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8
 # Parameters: (bytesLen = 32)
 
-# Run progress: 60.56% complete, ETA 00:04:01
+# Run progress: 60.56% complete, ETA 00:04:06
 # Fork: 1 of 2
-# Warmup Iteration   1: 39.773 ns/op
-# Warmup Iteration   2: 40.872 ns/op
-Iteration   1: 38.756 ns/op
-Iteration   2: 38.837 ns/op
+# Warmup Iteration   1: 48.829 ns/op
+# Warmup Iteration   2: 48.578 ns/op
+Iteration   1: 46.750 ns/op
+Iteration   2: 46.853 ns/op
 
-# Run progress: 61.27% complete, ETA 00:03:56
+# Run progress: 61.27% complete, ETA 00:04:02
 # Fork: 2 of 2
-# Warmup Iteration   1: 39.717 ns/op
-# Warmup Iteration   2: 41.009 ns/op
-Iteration   1: 39.011 ns/op
-Iteration   2: 39.053 ns/op
+# Warmup Iteration   1: 48.610 ns/op
+# Warmup Iteration   2: 48.714 ns/op
+Iteration   1: 46.780 ns/op
+Iteration   2: 46.748 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  38.914 ±(99.9%) 0.910 ns/op [Average]
-  (min, avg, max) = (38.756, 38.914, 39.053), stdev = 0.141
-  CI (99.9%): [38.004, 39.824] (assumes normal distribution)
+  46.783 ±(99.9%) 0.316 ns/op [Average]
+  (min, avg, max) = (46.748, 46.783, 46.853), stdev = 0.049
+  CI (99.9%): [46.466, 47.099] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1484,29 +1484,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8
 # Parameters: (bytesLen = 64)
 
-# Run progress: 61.97% complete, ETA 00:03:52
+# Run progress: 61.97% complete, ETA 00:03:57
 # Fork: 1 of 2
-# Warmup Iteration   1: 76.052 ns/op
-# Warmup Iteration   2: 75.550 ns/op
-Iteration   1: 74.917 ns/op
-Iteration   2: 75.005 ns/op
+# Warmup Iteration   1: 94.186 ns/op
+# Warmup Iteration   2: 90.217 ns/op
+Iteration   1: 94.722 ns/op
+Iteration   2: 94.725 ns/op
 
-# Run progress: 62.68% complete, ETA 00:03:48
+# Run progress: 62.68% complete, ETA 00:03:53
 # Fork: 2 of 2
-# Warmup Iteration   1: 79.160 ns/op
-# Warmup Iteration   2: 75.698 ns/op
-Iteration   1: 79.628 ns/op
-Iteration   2: 79.522 ns/op
+# Warmup Iteration   1: 94.605 ns/op
+# Warmup Iteration   2: 92.391 ns/op
+Iteration   1: 94.305 ns/op
+Iteration   2: 94.512 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
-  77.268 ±(99.9%) 17.217 ns/op [Average]
-  (min, avg, max) = (74.917, 77.268, 79.628), stdev = 2.664
-  CI (99.9%): [60.050, 94.485] (assumes normal distribution)
+  94.566 ±(99.9%) 1.298 ns/op [Average]
+  (min, avg, max) = (94.305, 94.566, 94.725), stdev = 0.201
+  CI (99.9%): [93.268, 95.864] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1518,29 +1518,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.FromHexStringUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.New
 # Parameters: (bytesLen = 16)
 
-# Run progress: 63.38% complete, ETA 00:03:43
+# Run progress: 63.38% complete, ETA 00:03:48
 # Fork: 1 of 2
-# Warmup Iteration   1: 302.140 ns/op
-# Warmup Iteration   2: 255.355 ns/op
-Iteration   1: 297.943 ns/op
-Iteration   2: 267.761 ns/op
+# Warmup Iteration   1: 344.422 ns/op
+# Warmup Iteration   2: 317.227 ns/op
+Iteration   1: 334.348 ns/op
+Iteration   2: 331.801 ns/op
 
-# Run progress: 64.08% complete, ETA 00:03:39
+# Run progress: 64.08% complete, ETA 00:03:44
 # Fork: 2 of 2
-# Warmup Iteration   1: 308.982 ns/op
-# Warmup Iteration   2: 267.800 ns/op
-Iteration   1: 302.892 ns/op
-Iteration   2: 334.933 ns/op
+# Warmup Iteration   1: 336.844 ns/op
+# Warmup Iteration   2: 315.514 ns/op
+Iteration   1: 315.215 ns/op
+Iteration   2: 317.466 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  300.882 ±(99.9%) 177.720 ns/op [Average]
-  (min, avg, max) = (267.761, 300.882, 334.933), stdev = 27.502
-  CI (99.9%): [123.162, 478.603] (assumes normal distribution)
+  324.708 ±(99.9%) 63.072 ns/op [Average]
+  (min, avg, max) = (315.215, 324.708, 334.348), stdev = 9.760
+  CI (99.9%): [261.636, 387.779] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1552,29 +1552,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.New
 # Parameters: (bytesLen = 32)
 
-# Run progress: 64.79% complete, ETA 00:03:35
+# Run progress: 64.79% complete, ETA 00:03:40
 # Fork: 1 of 2
-# Warmup Iteration   1: 310.206 ns/op
-# Warmup Iteration   2: 316.051 ns/op
-Iteration   1: 498.880 ns/op
-Iteration   2: 363.117 ns/op
+# Warmup Iteration   1: 341.815 ns/op
+# Warmup Iteration   2: 306.916 ns/op
+Iteration   1: 324.222 ns/op
+Iteration   2: 320.129 ns/op
 
-# Run progress: 65.49% complete, ETA 00:03:31
+# Run progress: 65.49% complete, ETA 00:03:35
 # Fork: 2 of 2
-# Warmup Iteration   1: 298.697 ns/op
-# Warmup Iteration   2: 243.345 ns/op
-Iteration   1: 297.186 ns/op
-Iteration   2: 266.489 ns/op
+# Warmup Iteration   1: 346.394 ns/op
+# Warmup Iteration   2: 310.815 ns/op
+Iteration   1: 319.357 ns/op
+Iteration   2: 296.115 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  356.418 ±(99.9%) 666.724 ns/op [Average]
-  (min, avg, max) = (266.489, 356.418, 498.880), stdev = 103.176
-  CI (99.9%): [≈ 0, 1023.142] (assumes normal distribution)
+  314.956 ±(99.9%) 82.331 ns/op [Average]
+  (min, avg, max) = (296.115, 314.956, 324.222), stdev = 12.741
+  CI (99.9%): [232.625, 397.287] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1586,29 +1586,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.New
 # Parameters: (bytesLen = 64)
 
-# Run progress: 66.20% complete, ETA 00:03:26
+# Run progress: 66.20% complete, ETA 00:03:31
 # Fork: 1 of 2
-# Warmup Iteration   1: 301.610 ns/op
-# Warmup Iteration   2: 275.038 ns/op
-Iteration   1: 275.995 ns/op
-Iteration   2: 245.085 ns/op
+# Warmup Iteration   1: 353.856 ns/op
+# Warmup Iteration   2: 320.236 ns/op
+Iteration   1: 314.517 ns/op
+Iteration   2: 321.315 ns/op
 
-# Run progress: 66.90% complete, ETA 00:03:22
+# Run progress: 66.90% complete, ETA 00:03:27
 # Fork: 2 of 2
-# Warmup Iteration   1: 315.508 ns/op
-# Warmup Iteration   2: 284.449 ns/op
-Iteration   1: 254.578 ns/op
-Iteration   2: 317.389 ns/op
+# Warmup Iteration   1: 349.993 ns/op
+# Warmup Iteration   2: 318.458 ns/op
+Iteration   1: 326.199 ns/op
+Iteration   2: 343.189 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
-  273.262 ±(99.9%) 207.646 ns/op [Average]
-  (min, avg, max) = (245.085, 273.262, 317.389), stdev = 32.133
-  CI (99.9%): [65.616, 480.908] (assumes normal distribution)
+  326.305 ±(99.9%) 79.049 ns/op [Average]
+  (min, avg, max) = (314.517, 326.305, 343.189), stdev = 12.233
+  CI (99.9%): [247.256, 405.354] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1620,29 +1620,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.New":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.Old
 # Parameters: (bytesLen = 16)
 
-# Run progress: 67.61% complete, ETA 00:03:18
+# Run progress: 67.61% complete, ETA 00:03:22
 # Fork: 1 of 2
-# Warmup Iteration   1: 6.431 ns/op
-# Warmup Iteration   2: 5.762 ns/op
-Iteration   1: 2.738 ns/op
-Iteration   2: 2.541 ns/op
+# Warmup Iteration   1: 5.651 ns/op
+# Warmup Iteration   2: 4.708 ns/op
+Iteration   1: 4.047 ns/op
+Iteration   2: 4.054 ns/op
 
-# Run progress: 68.31% complete, ETA 00:03:14
+# Run progress: 68.31% complete, ETA 00:03:18
 # Fork: 2 of 2
-# Warmup Iteration   1: 6.456 ns/op
-# Warmup Iteration   2: 5.721 ns/op
-Iteration   1: 2.747 ns/op
-Iteration   2: 2.691 ns/op
+# Warmup Iteration   1: 5.969 ns/op
+# Warmup Iteration   2: 4.419 ns/op
+Iteration   1: 4.018 ns/op
+Iteration   2: 3.976 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.679 ±(99.9%) 0.615 ns/op [Average]
-  (min, avg, max) = (2.541, 2.679, 2.747), stdev = 0.095
-  CI (99.9%): [2.064, 3.295] (assumes normal distribution)
+  4.024 ±(99.9%) 0.228 ns/op [Average]
+  (min, avg, max) = (3.976, 4.024, 4.054), stdev = 0.035
+  CI (99.9%): [3.796, 4.251] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1654,29 +1654,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.Old
 # Parameters: (bytesLen = 32)
 
-# Run progress: 69.01% complete, ETA 00:03:09
+# Run progress: 69.01% complete, ETA 00:03:13
 # Fork: 1 of 2
-# Warmup Iteration   1: 6.711 ns/op
-# Warmup Iteration   2: 5.546 ns/op
-Iteration   1: 2.805 ns/op
-Iteration   2: 2.533 ns/op
+# Warmup Iteration   1: 5.974 ns/op
+# Warmup Iteration   2: 4.400 ns/op
+Iteration   1: 4.042 ns/op
+Iteration   2: 4.030 ns/op
 
-# Run progress: 69.72% complete, ETA 00:03:05
+# Run progress: 69.72% complete, ETA 00:03:09
 # Fork: 2 of 2
-# Warmup Iteration   1: 6.905 ns/op
-# Warmup Iteration   2: 5.543 ns/op
-Iteration   1: 2.770 ns/op
-Iteration   2: 2.534 ns/op
+# Warmup Iteration   1: 5.405 ns/op
+# Warmup Iteration   2: 4.844 ns/op
+Iteration   1: 4.010 ns/op
+Iteration   2: 4.151 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.661 ±(99.9%) 0.951 ns/op [Average]
-  (min, avg, max) = (2.533, 2.661, 2.805), stdev = 0.147
-  CI (99.9%): [1.710, 3.611] (assumes normal distribution)
+  4.058 ±(99.9%) 0.410 ns/op [Average]
+  (min, avg, max) = (4.010, 4.058, 4.151), stdev = 0.064
+  CI (99.9%): [3.648, 4.469] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1688,29 +1688,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.Old
 # Parameters: (bytesLen = 64)
 
-# Run progress: 70.42% complete, ETA 00:03:01
+# Run progress: 70.42% complete, ETA 00:03:04
 # Fork: 1 of 2
-# Warmup Iteration   1: 6.851 ns/op
-# Warmup Iteration   2: 5.515 ns/op
-Iteration   1: 2.632 ns/op
-Iteration   2: 2.521 ns/op
+# Warmup Iteration   1: 5.460 ns/op
+# Warmup Iteration   2: 4.608 ns/op
+Iteration   1: 4.013 ns/op
+Iteration   2: 4.230 ns/op
 
-# Run progress: 71.13% complete, ETA 00:02:56
+# Run progress: 71.13% complete, ETA 00:03:00
 # Fork: 2 of 2
-# Warmup Iteration   1: 6.559 ns/op
-# Warmup Iteration   2: 5.754 ns/op
-Iteration   1: 2.637 ns/op
-Iteration   2: 2.543 ns/op
+# Warmup Iteration   1: 6.031 ns/op
+# Warmup Iteration   2: 4.554 ns/op
+Iteration   1: 4.098 ns/op
+Iteration   2: 4.067 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
-  2.583 ±(99.9%) 0.387 ns/op [Average]
-  (min, avg, max) = (2.521, 2.583, 2.637), stdev = 0.060
-  CI (99.9%): [2.197, 2.970] (assumes normal distribution)
+  4.102 ±(99.9%) 0.598 ns/op [Average]
+  (min, avg, max) = (4.013, 4.102, 4.230), stdev = 0.092
+  CI (99.9%): [3.504, 4.700] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1722,29 +1722,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.Old":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8
 # Parameters: (bytesLen = 16)
 
-# Run progress: 71.83% complete, ETA 00:02:52
+# Run progress: 71.83% complete, ETA 00:02:56
 # Fork: 1 of 2
-# Warmup Iteration   1: 16.909 ns/op
-# Warmup Iteration   2: 17.241 ns/op
-Iteration   1: 16.256 ns/op
-Iteration   2: 16.242 ns/op
+# Warmup Iteration   1: 19.912 ns/op
+# Warmup Iteration   2: 20.918 ns/op
+Iteration   1: 21.824 ns/op
+Iteration   2: 21.899 ns/op
 
-# Run progress: 72.54% complete, ETA 00:02:47
+# Run progress: 72.54% complete, ETA 00:02:51
 # Fork: 2 of 2
-# Warmup Iteration   1: 16.989 ns/op
-# Warmup Iteration   2: 16.902 ns/op
-Iteration   1: 16.884 ns/op
-Iteration   2: 16.884 ns/op
+# Warmup Iteration   1: 20.055 ns/op
+# Warmup Iteration   2: 20.972 ns/op
+Iteration   1: 21.727 ns/op
+Iteration   2: 21.798 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  16.566 ±(99.9%) 2.368 ns/op [Average]
-  (min, avg, max) = (16.242, 16.566, 16.884), stdev = 0.366
-  CI (99.9%): [14.198, 18.934] (assumes normal distribution)
+  21.812 ±(99.9%) 0.459 ns/op [Average]
+  (min, avg, max) = (21.727, 21.812, 21.899), stdev = 0.071
+  CI (99.9%): [21.353, 22.271] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1756,29 +1756,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8
 # Parameters: (bytesLen = 32)
 
-# Run progress: 73.24% complete, ETA 00:02:43
+# Run progress: 73.24% complete, ETA 00:02:47
 # Fork: 1 of 2
-# Warmup Iteration   1: 29.299 ns/op
-# Warmup Iteration   2: 29.837 ns/op
-Iteration   1: 29.116 ns/op
-Iteration   2: 29.105 ns/op
+# Warmup Iteration   1: 35.291 ns/op
+# Warmup Iteration   2: 35.318 ns/op
+Iteration   1: 35.538 ns/op
+Iteration   2: 35.597 ns/op
 
-# Run progress: 73.94% complete, ETA 00:02:39
+# Run progress: 73.94% complete, ETA 00:02:42
 # Fork: 2 of 2
-# Warmup Iteration   1: 29.147 ns/op
-# Warmup Iteration   2: 29.890 ns/op
-Iteration   1: 29.532 ns/op
-Iteration   2: 29.514 ns/op
+# Warmup Iteration   1: 35.027 ns/op
+# Warmup Iteration   2: 35.220 ns/op
+Iteration   1: 35.517 ns/op
+Iteration   2: 35.548 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  29.317 ±(99.9%) 1.540 ns/op [Average]
-  (min, avg, max) = (29.105, 29.317, 29.532), stdev = 0.238
-  CI (99.9%): [27.777, 30.857] (assumes normal distribution)
+  35.550 ±(99.9%) 0.220 ns/op [Average]
+  (min, avg, max) = (35.517, 35.550, 35.597), stdev = 0.034
+  CI (99.9%): [35.330, 35.770] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1790,29 +1790,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
 # Benchmark: io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8
 # Parameters: (bytesLen = 64)
 
-# Run progress: 74.65% complete, ETA 00:02:34
+# Run progress: 74.65% complete, ETA 00:02:38
 # Fork: 1 of 2
-# Warmup Iteration   1: 55.161 ns/op
-# Warmup Iteration   2: 54.919 ns/op
-Iteration   1: 54.829 ns/op
-Iteration   2: 54.866 ns/op
+# Warmup Iteration   1: 65.588 ns/op
+# Warmup Iteration   2: 65.903 ns/op
+Iteration   1: 65.768 ns/op
+Iteration   2: 65.519 ns/op
 
-# Run progress: 75.35% complete, ETA 00:02:30
+# Run progress: 75.35% complete, ETA 00:02:33
 # Fork: 2 of 2
-# Warmup Iteration   1: 55.174 ns/op
-# Warmup Iteration   2: 54.927 ns/op
-Iteration   1: 54.796 ns/op
-Iteration   2: 56.464 ns/op
+# Warmup Iteration   1: 65.121 ns/op
+# Warmup Iteration   2: 65.552 ns/op
+Iteration   1: 66.887 ns/op
+Iteration   2: 66.829 ns/op
 
 
 Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
-  55.239 ±(99.9%) 5.283 ns/op [Average]
-  (min, avg, max) = (54.796, 55.239, 56.464), stdev = 0.818
-  CI (99.9%): [49.955, 60.522] (assumes normal distribution)
+  66.251 ±(99.9%) 4.583 ns/op [Average]
+  (min, avg, max) = (65.519, 66.251, 66.887), stdev = 0.709
+  CI (99.9%): [61.668, 70.833] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1823,29 +1823,29 @@ Result "io.github.benchjava.bench.PeanutButterBenchmark.ToHexStringLowerUtf8":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.ReflectionBenchmark.ParseAndGetName
 
-# Run progress: 76.06% complete, ETA 00:02:26
+# Run progress: 76.06% complete, ETA 00:02:29
 # Fork: 1 of 2
-# Warmup Iteration   1: 22.469 ns/op
-# Warmup Iteration   2: 20.893 ns/op
-Iteration   1: 19.169 ns/op
-Iteration   2: 19.141 ns/op
+# Warmup Iteration   1: 30.722 ns/op
+# Warmup Iteration   2: 27.527 ns/op
+Iteration   1: 26.024 ns/op
+Iteration   2: 25.992 ns/op
 
-# Run progress: 76.76% complete, ETA 00:02:21
+# Run progress: 76.76% complete, ETA 00:02:24
 # Fork: 2 of 2
-# Warmup Iteration   1: 22.963 ns/op
-# Warmup Iteration   2: 19.805 ns/op
-Iteration   1: 19.142 ns/op
-Iteration   2: 19.144 ns/op
+# Warmup Iteration   1: 37.438 ns/op
+# Warmup Iteration   2: 26.743 ns/op
+Iteration   1: 26.275 ns/op
+Iteration   2: 26.112 ns/op
 
 
 Result "io.github.benchjava.bench.ReflectionBenchmark.ParseAndGetName":
-  19.149 ±(99.9%) 0.087 ns/op [Average]
-  (min, avg, max) = (19.141, 19.149, 19.169), stdev = 0.013
-  CI (99.9%): [19.062, 19.236] (assumes normal distribution)
+  26.101 ±(99.9%) 0.818 ns/op [Average]
+  (min, avg, max) = (25.992, 26.101, 26.275), stdev = 0.127
+  CI (99.9%): [25.282, 26.919] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1857,29 +1857,29 @@ Result "io.github.benchjava.bench.ReflectionBenchmark.ParseAndGetName":
 # Benchmark: io.github.benchjava.bench.RegexAndStringBenchmark.Count
 # Parameters: (len = 128)
 
-# Run progress: 77.46% complete, ETA 00:02:17
+# Run progress: 77.46% complete, ETA 00:02:20
 # Fork: 1 of 2
-# Warmup Iteration   1: 358.016 ns/op
-# Warmup Iteration   2: 327.566 ns/op
-Iteration   1: 334.511 ns/op
-Iteration   2: 326.494 ns/op
+# Warmup Iteration   1: 438.895 ns/op
+# Warmup Iteration   2: 394.467 ns/op
+Iteration   1: 394.254 ns/op
+Iteration   2: 392.326 ns/op
 
-# Run progress: 78.17% complete, ETA 00:02:13
+# Run progress: 78.17% complete, ETA 00:02:16
 # Fork: 2 of 2
-# Warmup Iteration   1: 355.870 ns/op
-# Warmup Iteration   2: 327.945 ns/op
-Iteration   1: 326.503 ns/op
-Iteration   2: 326.332 ns/op
+# Warmup Iteration   1: 438.495 ns/op
+# Warmup Iteration   2: 394.106 ns/op
+Iteration   1: 394.514 ns/op
+Iteration   2: 394.357 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  328.460 ±(99.9%) 26.074 ns/op [Average]
-  (min, avg, max) = (326.332, 328.460, 334.511), stdev = 4.035
-  CI (99.9%): [302.386, 354.534] (assumes normal distribution)
+  393.863 ±(99.9%) 6.655 ns/op [Average]
+  (min, avg, max) = (392.326, 393.863, 394.514), stdev = 1.030
+  CI (99.9%): [387.208, 400.518] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1891,29 +1891,29 @@ Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
 # Benchmark: io.github.benchjava.bench.RegexAndStringBenchmark.Count
 # Parameters: (len = 1024)
 
-# Run progress: 78.87% complete, ETA 00:02:08
+# Run progress: 78.87% complete, ETA 00:02:11
 # Fork: 1 of 2
-# Warmup Iteration   1: 1814.076 ns/op
-# Warmup Iteration   2: 1740.784 ns/op
-Iteration   1: 1695.050 ns/op
-Iteration   2: 1693.244 ns/op
+# Warmup Iteration   1: 1938.759 ns/op
+# Warmup Iteration   2: 1874.612 ns/op
+Iteration   1: 1789.463 ns/op
+Iteration   2: 1812.933 ns/op
 
-# Run progress: 79.58% complete, ETA 00:02:04
+# Run progress: 79.58% complete, ETA 00:02:07
 # Fork: 2 of 2
-# Warmup Iteration   1: 1806.411 ns/op
-# Warmup Iteration   2: 1771.896 ns/op
-Iteration   1: 1700.113 ns/op
-Iteration   2: 1748.477 ns/op
+# Warmup Iteration   1: 1933.767 ns/op
+# Warmup Iteration   2: 1848.243 ns/op
+Iteration   1: 1791.128 ns/op
+Iteration   2: 1795.722 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  1709.221 ±(99.9%) 170.156 ns/op [Average]
-  (min, avg, max) = (1693.244, 1709.221, 1748.477), stdev = 26.332
-  CI (99.9%): [1539.065, 1879.377] (assumes normal distribution)
+  1797.312 ±(99.9%) 69.438 ns/op [Average]
+  (min, avg, max) = (1789.463, 1797.312, 1812.933), stdev = 10.746
+  CI (99.9%): [1727.873, 1866.750] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1925,29 +1925,29 @@ Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
 # Benchmark: io.github.benchjava.bench.RegexAndStringBenchmark.Count
 # Parameters: (len = 8192)
 
-# Run progress: 80.28% complete, ETA 00:02:00
+# Run progress: 80.28% complete, ETA 00:02:02
 # Fork: 1 of 2
-# Warmup Iteration   1: 37059.166 ns/op
-# Warmup Iteration   2: 36046.916 ns/op
-Iteration   1: 36154.928 ns/op
-Iteration   2: 36066.840 ns/op
+# Warmup Iteration   1: 16576.245 ns/op
+# Warmup Iteration   2: 16052.112 ns/op
+Iteration   1: 15806.487 ns/op
+Iteration   2: 15918.487 ns/op
 
-# Run progress: 80.99% complete, ETA 00:01:55
+# Run progress: 80.99% complete, ETA 00:01:58
 # Fork: 2 of 2
-# Warmup Iteration   1: 36911.914 ns/op
-# Warmup Iteration   2: 35933.599 ns/op
-Iteration   1: 36139.254 ns/op
-Iteration   2: 35977.603 ns/op
+# Warmup Iteration   1: 40562.089 ns/op
+# Warmup Iteration   2: 38653.204 ns/op
+Iteration   1: 39316.990 ns/op
+Iteration   2: 39036.068 ns/op
 
 
 Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
-  36084.656 ±(99.9%) 523.606 ns/op [Average]
-  (min, avg, max) = (35977.603, 36084.656, 36154.928), stdev = 81.029
-  CI (99.9%): [35561.051, 36608.262] (assumes normal distribution)
+  27519.508 ±(99.9%) 86984.417 ns/op [Average]
+  (min, avg, max) = (15806.487, 27519.508, 39316.990), stdev = 13460.935
+  CI (99.9%): [≈ 0, 114503.925] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1958,29 +1958,29 @@ Result "io.github.benchjava.bench.RegexAndStringBenchmark.Count":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.SearchValuesBenchmark.ContainsAny
 
-# Run progress: 81.69% complete, ETA 00:01:51
+# Run progress: 81.69% complete, ETA 00:01:53
 # Fork: 1 of 2
-# Warmup Iteration   1: 3.093 ns/op
-# Warmup Iteration   2: 2.962 ns/op
-Iteration   1: 2.833 ns/op
-Iteration   2: 2.838 ns/op
+# Warmup Iteration   1: 3.806 ns/op
+# Warmup Iteration   2: 3.628 ns/op
+Iteration   1: 3.134 ns/op
+Iteration   2: 3.130 ns/op
 
-# Run progress: 82.39% complete, ETA 00:01:47
+# Run progress: 82.39% complete, ETA 00:01:49
 # Fork: 2 of 2
-# Warmup Iteration   1: 3.096 ns/op
-# Warmup Iteration   2: 2.962 ns/op
-Iteration   1: 2.834 ns/op
-Iteration   2: 2.836 ns/op
+# Warmup Iteration   1: 3.797 ns/op
+# Warmup Iteration   2: 3.617 ns/op
+Iteration   1: 3.137 ns/op
+Iteration   2: 3.138 ns/op
 
 
 Result "io.github.benchjava.bench.SearchValuesBenchmark.ContainsAny":
-  2.835 ±(99.9%) 0.015 ns/op [Average]
-  (min, avg, max) = (2.833, 2.835, 2.838), stdev = 0.002
-  CI (99.9%): [2.821, 2.850] (assumes normal distribution)
+  3.135 ±(99.9%) 0.022 ns/op [Average]
+  (min, avg, max) = (3.130, 3.135, 3.138), stdev = 0.003
+  CI (99.9%): [3.113, 3.157] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -1991,29 +1991,29 @@ Result "io.github.benchjava.bench.SearchValuesBenchmark.ContainsAny":
 # Benchmark mode: Average time, time/op
 # Benchmark: io.github.benchjava.bench.SearchValuesBenchmark.IndexOfAny
 
-# Run progress: 83.10% complete, ETA 00:01:43
+# Run progress: 83.10% complete, ETA 00:01:45
 # Fork: 1 of 2
-# Warmup Iteration   1: 3.043 ns/op
-# Warmup Iteration   2: 2.765 ns/op
-Iteration   1: 2.784 ns/op
-Iteration   2: 2.786 ns/op
+# Warmup Iteration   1: 3.798 ns/op
+# Warmup Iteration   2: 3.478 ns/op
+Iteration   1: 3.164 ns/op
+Iteration   2: 3.155 ns/op
 
-# Run progress: 83.80% complete, ETA 00:01:38
+# Run progress: 83.80% complete, ETA 00:01:40
 # Fork: 2 of 2
-# Warmup Iteration   1: 3.032 ns/op
-# Warmup Iteration   2: 2.777 ns/op
-Iteration   1: 2.781 ns/op
-Iteration   2: 2.789 ns/op
+# Warmup Iteration   1: 3.791 ns/op
+# Warmup Iteration   2: 3.469 ns/op
+Iteration   1: 3.152 ns/op
+Iteration   2: 3.151 ns/op
 
 
 Result "io.github.benchjava.bench.SearchValuesBenchmark.IndexOfAny":
-  2.785 ±(99.9%) 0.021 ns/op [Average]
-  (min, avg, max) = (2.781, 2.785, 2.789), stdev = 0.003
-  CI (99.9%): [2.764, 2.806] (assumes normal distribution)
+  3.156 ±(99.9%) 0.039 ns/op [Average]
+  (min, avg, max) = (3.151, 3.156, 3.164), stdev = 0.006
+  CI (99.9%): [3.117, 3.194] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2025,29 +2025,29 @@ Result "io.github.benchjava.bench.SearchValuesBenchmark.IndexOfAny":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq
 # Parameters: (size = 100)
 
-# Run progress: 84.51% complete, ETA 00:01:34
+# Run progress: 84.51% complete, ETA 00:01:36
 # Fork: 1 of 2
-# Warmup Iteration   1: 1432.648 ns/op
-# Warmup Iteration   2: 1298.207 ns/op
-Iteration   1: 1109.699 ns/op
-Iteration   2: 1105.208 ns/op
+# Warmup Iteration   1: 1812.683 ns/op
+# Warmup Iteration   2: 1546.701 ns/op
+Iteration   1: 1345.424 ns/op
+Iteration   2: 1346.790 ns/op
 
-# Run progress: 85.21% complete, ETA 00:01:30
+# Run progress: 85.21% complete, ETA 00:01:31
 # Fork: 2 of 2
-# Warmup Iteration   1: 1427.470 ns/op
-# Warmup Iteration   2: 1330.960 ns/op
-Iteration   1: 1131.337 ns/op
-Iteration   2: 1132.681 ns/op
+# Warmup Iteration   1: 1520.331 ns/op
+# Warmup Iteration   2: 1384.045 ns/op
+Iteration   1: 1382.250 ns/op
+Iteration   2: 1391.876 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  1119.731 ±(99.9%) 92.445 ns/op [Average]
-  (min, avg, max) = (1105.208, 1119.731, 1132.681), stdev = 14.306
-  CI (99.9%): [1027.286, 1212.176] (assumes normal distribution)
+  1366.585 ±(99.9%) 154.937 ns/op [Average]
+  (min, avg, max) = (1345.424, 1366.585, 1391.876), stdev = 23.977
+  CI (99.9%): [1211.647, 1521.522] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2059,29 +2059,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq
 # Parameters: (size = 1000)
 
-# Run progress: 85.92% complete, ETA 00:01:25
+# Run progress: 85.92% complete, ETA 00:01:27
 # Fork: 1 of 2
-# Warmup Iteration   1: 12881.602 ns/op
-# Warmup Iteration   2: 13676.083 ns/op
-Iteration   1: 13035.771 ns/op
-Iteration   2: 13181.805 ns/op
+# Warmup Iteration   1: 15763.499 ns/op
+# Warmup Iteration   2: 14528.107 ns/op
+Iteration   1: 17254.238 ns/op
+Iteration   2: 17234.319 ns/op
 
-# Run progress: 86.62% complete, ETA 00:01:21
+# Run progress: 86.62% complete, ETA 00:01:23
 # Fork: 2 of 2
-# Warmup Iteration   1: 14088.688 ns/op
-# Warmup Iteration   2: 13815.766 ns/op
-Iteration   1: 14638.801 ns/op
-Iteration   2: 14714.513 ns/op
+# Warmup Iteration   1: 15186.306 ns/op
+# Warmup Iteration   2: 14496.914 ns/op
+Iteration   1: 16677.435 ns/op
+Iteration   2: 16589.358 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  13892.723 ±(99.9%) 5865.530 ns/op [Average]
-  (min, avg, max) = (13035.771, 13892.723, 14714.513), stdev = 907.697
-  CI (99.9%): [8027.192, 19758.253] (assumes normal distribution)
+  16938.838 ±(99.9%) 2291.513 ns/op [Average]
+  (min, avg, max) = (16589.358, 16938.838, 17254.238), stdev = 354.614
+  CI (99.9%): [14647.325, 19230.350] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2093,29 +2093,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq
 # Parameters: (size = 10000)
 
-# Run progress: 87.32% complete, ETA 00:01:17
+# Run progress: 87.32% complete, ETA 00:01:18
 # Fork: 1 of 2
-# Warmup Iteration   1: 129818.988 ns/op
-# Warmup Iteration   2: 114468.046 ns/op
-Iteration   1: 114163.330 ns/op
-Iteration   2: 115785.172 ns/op
+# Warmup Iteration   1: 146393.339 ns/op
+# Warmup Iteration   2: 126901.865 ns/op
+Iteration   1: 122288.733 ns/op
+Iteration   2: 122447.218 ns/op
 
-# Run progress: 88.03% complete, ETA 00:01:12
+# Run progress: 88.03% complete, ETA 00:01:14
 # Fork: 2 of 2
-# Warmup Iteration   1: 124960.060 ns/op
-# Warmup Iteration   2: 113824.956 ns/op
-Iteration   1: 110248.516 ns/op
-Iteration   2: 110044.053 ns/op
+# Warmup Iteration   1: 142376.700 ns/op
+# Warmup Iteration   2: 123031.652 ns/op
+Iteration   1: 119259.396 ns/op
+Iteration   2: 119325.859 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
-  112560.267 ±(99.9%) 18521.368 ns/op [Average]
-  (min, avg, max) = (110044.053, 112560.267, 115785.172), stdev = 2866.202
-  CI (99.9%): [94038.899, 131081.636] (assumes normal distribution)
+  120830.302 ±(99.9%) 11482.558 ns/op [Average]
+  (min, avg, max) = (119259.396, 120830.302, 122447.218), stdev = 1776.939
+  CI (99.9%): [109347.744, 132312.859] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2127,29 +2127,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.LeftJoin_Linq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq
 # Parameters: (size = 100)
 
-# Run progress: 88.73% complete, ETA 00:01:08
+# Run progress: 88.73% complete, ETA 00:01:09
 # Fork: 1 of 2
-# Warmup Iteration   1: 716.756 ns/op
-# Warmup Iteration   2: 697.057 ns/op
-Iteration   1: 664.252 ns/op
-Iteration   2: 666.340 ns/op
+# Warmup Iteration   1: 902.510 ns/op
+# Warmup Iteration   2: 1105.163 ns/op
+Iteration   1: 791.448 ns/op
+Iteration   2: 790.984 ns/op
 
-# Run progress: 89.44% complete, ETA 00:01:04
+# Run progress: 89.44% complete, ETA 00:01:05
 # Fork: 2 of 2
-# Warmup Iteration   1: 715.897 ns/op
-# Warmup Iteration   2: 700.178 ns/op
-Iteration   1: 663.275 ns/op
-Iteration   2: 680.167 ns/op
+# Warmup Iteration   1: 925.281 ns/op
+# Warmup Iteration   2: 872.849 ns/op
+Iteration   1: 798.049 ns/op
+Iteration   2: 799.648 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  668.508 ±(99.9%) 50.898 ns/op [Average]
-  (min, avg, max) = (663.275, 668.508, 680.167), stdev = 7.877
-  CI (99.9%): [617.610, 719.407] (assumes normal distribution)
+  795.032 ±(99.9%) 28.813 ns/op [Average]
+  (min, avg, max) = (790.984, 795.032, 799.648), stdev = 4.459
+  CI (99.9%): [766.219, 823.845] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2161,29 +2161,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq
 # Parameters: (size = 1000)
 
-# Run progress: 90.14% complete, ETA 00:00:59
+# Run progress: 90.14% complete, ETA 00:01:01
 # Fork: 1 of 2
-# Warmup Iteration   1: 7366.793 ns/op
-# Warmup Iteration   2: 7049.796 ns/op
-Iteration   1: 6799.655 ns/op
-Iteration   2: 6789.217 ns/op
+# Warmup Iteration   1: 8679.541 ns/op
+# Warmup Iteration   2: 8339.956 ns/op
+Iteration   1: 8159.887 ns/op
+Iteration   2: 8504.601 ns/op
 
-# Run progress: 90.85% complete, ETA 00:00:55
+# Run progress: 90.85% complete, ETA 00:00:56
 # Fork: 2 of 2
-# Warmup Iteration   1: 7342.230 ns/op
-# Warmup Iteration   2: 7029.579 ns/op
-Iteration   1: 6875.294 ns/op
-Iteration   2: 6891.414 ns/op
+# Warmup Iteration   1: 8505.994 ns/op
+# Warmup Iteration   2: 8272.238 ns/op
+Iteration   1: 8083.459 ns/op
+Iteration   2: 8199.404 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  6838.895 ±(99.9%) 335.584 ns/op [Average]
-  (min, avg, max) = (6789.217, 6838.895, 6891.414), stdev = 51.932
-  CI (99.9%): [6503.311, 7174.479] (assumes normal distribution)
+  8236.838 ±(99.9%) 1194.709 ns/op [Average]
+  (min, avg, max) = (8083.459, 8236.838, 8504.601), stdev = 184.883
+  CI (99.9%): [7042.128, 9431.547] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2195,29 +2195,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq
 # Parameters: (size = 10000)
 
-# Run progress: 91.55% complete, ETA 00:00:51
+# Run progress: 91.55% complete, ETA 00:00:52
 # Fork: 1 of 2
-# Warmup Iteration   1: 73071.862 ns/op
-# Warmup Iteration   2: 65798.001 ns/op
-Iteration   1: 65758.607 ns/op
-Iteration   2: 65664.262 ns/op
+# Warmup Iteration   1: 91524.689 ns/op
+# Warmup Iteration   2: 78521.426 ns/op
+Iteration   1: 78795.102 ns/op
+Iteration   2: 78858.259 ns/op
 
-# Run progress: 92.25% complete, ETA 00:00:47
+# Run progress: 92.25% complete, ETA 00:00:48
 # Fork: 2 of 2
-# Warmup Iteration   1: 83054.399 ns/op
-# Warmup Iteration   2: 64862.828 ns/op
-Iteration   1: 64715.844 ns/op
-Iteration   2: 64702.550 ns/op
+# Warmup Iteration   1: 102637.991 ns/op
+# Warmup Iteration   2: 89986.675 ns/op
+Iteration   1: 89500.658 ns/op
+Iteration   2: 90882.360 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
-  65210.316 ±(99.9%) 3747.618 ns/op [Average]
-  (min, avg, max) = (64702.550, 65210.316, 65758.607), stdev = 579.948
-  CI (99.9%): [61462.698, 68957.933] (assumes normal distribution)
+  84509.095 ±(99.9%) 42556.976 ns/op [Average]
+  (min, avg, max) = (78795.102, 84509.095, 90882.360), stdev = 6585.739
+  CI (99.9%): [41952.119, 127066.070] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2229,29 +2229,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeContainsLinq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq
 # Parameters: (size = 100)
 
-# Run progress: 92.96% complete, ETA 00:00:42
+# Run progress: 92.96% complete, ETA 00:00:43
 # Fork: 1 of 2
-# Warmup Iteration   1: 730.519 ns/op
-# Warmup Iteration   2: 730.305 ns/op
-Iteration   1: 672.022 ns/op
-Iteration   2: 674.532 ns/op
+# Warmup Iteration   1: 924.971 ns/op
+# Warmup Iteration   2: 818.186 ns/op
+Iteration   1: 805.803 ns/op
+Iteration   2: 804.948 ns/op
 
-# Run progress: 93.66% complete, ETA 00:00:38
+# Run progress: 93.66% complete, ETA 00:00:39
 # Fork: 2 of 2
-# Warmup Iteration   1: 733.667 ns/op
-# Warmup Iteration   2: 776.516 ns/op
-Iteration   1: 677.532 ns/op
-Iteration   2: 677.422 ns/op
+# Warmup Iteration   1: 925.717 ns/op
+# Warmup Iteration   2: 808.831 ns/op
+Iteration   1: 795.438 ns/op
+Iteration   2: 796.215 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  675.377 ±(99.9%) 17.013 ns/op [Average]
-  (min, avg, max) = (672.022, 675.377, 677.532), stdev = 2.633
-  CI (99.9%): [658.364, 692.390] (assumes normal distribution)
+  800.601 ±(99.9%) 35.756 ns/op [Average]
+  (min, avg, max) = (795.438, 800.601, 805.803), stdev = 5.533
+  CI (99.9%): [764.845, 836.357] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2265,27 +2265,27 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
 
 # Run progress: 94.37% complete, ETA 00:00:34
 # Fork: 1 of 2
-# Warmup Iteration   1: 7734.313 ns/op
-# Warmup Iteration   2: 7400.201 ns/op
-Iteration   1: 6658.124 ns/op
-Iteration   2: 6662.840 ns/op
+# Warmup Iteration   1: 11177.326 ns/op
+# Warmup Iteration   2: 9425.887 ns/op
+Iteration   1: 8075.267 ns/op
+Iteration   2: 8067.249 ns/op
 
-# Run progress: 95.07% complete, ETA 00:00:29
+# Run progress: 95.07% complete, ETA 00:00:30
 # Fork: 2 of 2
-# Warmup Iteration   1: 7733.129 ns/op
-# Warmup Iteration   2: 7273.676 ns/op
-Iteration   1: 6668.018 ns/op
-Iteration   2: 6665.808 ns/op
+# Warmup Iteration   1: 11276.508 ns/op
+# Warmup Iteration   2: 10394.316 ns/op
+Iteration   1: 7899.235 ns/op
+Iteration   2: 7960.777 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  6663.698 ±(99.9%) 27.649 ns/op [Average]
-  (min, avg, max) = (6658.124, 6663.698, 6668.018), stdev = 4.279
-  CI (99.9%): [6636.048, 6691.347] (assumes normal distribution)
+  8000.632 ±(99.9%) 551.836 ns/op [Average]
+  (min, avg, max) = (7899.235, 8000.632, 8075.267), stdev = 85.397
+  CI (99.9%): [7448.796, 8552.468] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2297,29 +2297,29 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
 # Benchmark: io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq
 # Parameters: (size = 10000)
 
-# Run progress: 95.77% complete, ETA 00:00:25
+# Run progress: 95.77% complete, ETA 00:00:26
 # Fork: 1 of 2
-# Warmup Iteration   1: 78476.290 ns/op
-# Warmup Iteration   2: 75283.129 ns/op
-Iteration   1: 75121.404 ns/op
-Iteration   2: 75138.244 ns/op
+# Warmup Iteration   1: 105432.245 ns/op
+# Warmup Iteration   2: 125064.724 ns/op
+Iteration   1: 125473.229 ns/op
+Iteration   2: 127756.624 ns/op
 
 # Run progress: 96.48% complete, ETA 00:00:21
 # Fork: 2 of 2
-# Warmup Iteration   1: 77607.471 ns/op
-# Warmup Iteration   2: 75132.861 ns/op
-Iteration   1: 75063.933 ns/op
-Iteration   2: 75177.821 ns/op
+# Warmup Iteration   1: 108296.609 ns/op
+# Warmup Iteration   2: 126462.355 ns/op
+Iteration   1: 125408.921 ns/op
+Iteration   2: 125519.454 ns/op
 
 
 Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
-  75125.351 ±(99.9%) 305.543 ns/op [Average]
-  (min, avg, max) = (75063.933, 75125.351, 75177.821), stdev = 47.283
-  CI (99.9%): [74819.808, 75430.894] (assumes normal distribution)
+  126039.557 ±(99.9%) 7402.909 ns/op [Average]
+  (min, avg, max) = (125408.921, 126039.557, 127756.624), stdev = 1145.608
+  CI (99.9%): [118636.648, 133442.465] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2332,27 +2332,27 @@ Result "io.github.benchjava.bench.StreamsBenchmark.ShuffleTakeLinq":
 
 # Run progress: 97.18% complete, ETA 00:00:17
 # Fork: 1 of 2
-# Warmup Iteration   1: 26.055 ns/op
-# Warmup Iteration   2: 23.878 ns/op
-Iteration   1: 22.926 ns/op
-Iteration   2: 22.906 ns/op
+# Warmup Iteration   1: 32.757 ns/op
+# Warmup Iteration   2: 28.175 ns/op
+Iteration   1: 27.577 ns/op
+Iteration   2: 27.567 ns/op
 
-# Run progress: 97.89% complete, ETA 00:00:12
+# Run progress: 97.89% complete, ETA 00:00:13
 # Fork: 2 of 2
-# Warmup Iteration   1: 26.283 ns/op
-# Warmup Iteration   2: 24.424 ns/op
-Iteration   1: 22.829 ns/op
-Iteration   2: 22.828 ns/op
+# Warmup Iteration   1: 34.983 ns/op
+# Warmup Iteration   2: 28.100 ns/op
+Iteration   1: 27.491 ns/op
+Iteration   2: 27.507 ns/op
 
 
 Result "io.github.benchjava.bench.ThreadingBenchmark.WhenAllAlloc_One":
-  22.872 ±(99.9%) 0.333 ns/op [Average]
-  (min, avg, max) = (22.828, 22.872, 22.926), stdev = 0.052
-  CI (99.9%): [22.539, 23.205] (assumes normal distribution)
+  27.535 ±(99.9%) 0.277 ns/op [Average]
+  (min, avg, max) = (27.491, 27.535, 27.577), stdev = 0.043
+  CI (99.9%): [27.258, 27.812] (assumes normal distribution)
 
 
 # JMH version: 1.37
-# VM version: JDK 17.0.21, OpenJDK 64-Bit Server VM, 17.0.21+9
+# VM version: JDK 17.0.21.1, OpenJDK 64-Bit Server VM, 17.0.21.1+2
 # VM invoker: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java
 # VM options: <none>
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
@@ -2365,26 +2365,26 @@ Result "io.github.benchjava.bench.ThreadingBenchmark.WhenAllAlloc_One":
 
 # Run progress: 98.59% complete, ETA 00:00:08
 # Fork: 1 of 2
-# Warmup Iteration   1: 31.240 ns/op
-# Warmup Iteration   2: 27.843 ns/op
-Iteration   1: 26.367 ns/op
-Iteration   2: 26.367 ns/op
+# Warmup Iteration   1: 35.869 ns/op
+# Warmup Iteration   2: 30.594 ns/op
+Iteration   1: 29.843 ns/op
+Iteration   2: 29.900 ns/op
 
 # Run progress: 99.30% complete, ETA 00:00:04
 # Fork: 2 of 2
-# Warmup Iteration   1: 30.864 ns/op
-# Warmup Iteration   2: 28.716 ns/op
-Iteration   1: 26.322 ns/op
-Iteration   2: 26.291 ns/op
+# Warmup Iteration   1: 37.697 ns/op
+# Warmup Iteration   2: 33.213 ns/op
+Iteration   1: 30.982 ns/op
+Iteration   2: 30.955 ns/op
 
 
 Result "io.github.benchjava.bench.ThreadingBenchmark.WhenAllAlloc_Two":
-  26.337 ±(99.9%) 0.240 ns/op [Average]
-  (min, avg, max) = (26.291, 26.337, 26.367), stdev = 0.037
-  CI (99.9%): [26.097, 26.576] (assumes normal distribution)
+  30.420 ±(99.9%) 4.097 ns/op [Average]
+  (min, avg, max) = (29.843, 30.420, 30.982), stdev = 0.634
+  CI (99.9%): [26.323, 34.517] (assumes normal distribution)
 
 
-# Run complete. Total time: 00:10:07
+# Run complete. Total time: 00:10:18
 
 REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
 why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
@@ -2398,77 +2398,77 @@ works, and factor in a small probability of new VM bugs. Additionally, while com
 different JVMs are already problematic, the performance difference caused by different Blackhole
 modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
 
-Benchmark                                                     (bytesLen)  (count)  (itemsCount)  (len)  (size)                    (url)  Mode  Cnt         Score          Error  Units
-BitArrayBenchmark.ByteCtor                                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       105.855 ±        1.339  ns/op
-BitArrayBenchmark.HammingDistanceManual                              N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4      1689.514 ±       84.118  ns/op
-BitArrayBenchmark.HammingDistanceTensorPrimitives                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        21.403 ±        0.309  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A       4                      N/A  avgt    4     66033.751 ±    46342.225  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      16                      N/A  avgt    4    485189.796 ±   902646.349  ns/op
-CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      64                      N/A  avgt    4    864959.417 ±   181591.853  ns/op
-CryptoBenchmark.Hash                                                 N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       623.053 ±       22.406  ns/op
-DiagnosticsBenchmark.AssemblyQualifiedName                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         1.367 ±        0.004  ns/op
-DiagnosticsBenchmark.Interpolate                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         3.384 ±        1.167  ns/op
-DiagnosticsBenchmark.Oops                                            N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        50.713 ±        7.654  ns/op
-DiagnosticsBenchmark.WithGetTimestamp                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        48.037 ±        0.108  ns/op
-DiagnosticsBenchmark.WithStartNew                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        48.017 ±        0.054  ns/op
-IOBenchmark.FSW                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4   2064712.303 ±  1086609.092  ns/op
-IOBenchmark.MMF                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4    390993.025 ±   165556.961  ns/op
-IOBenchmark.WriteByte                                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4  27495682.257 ±   123831.761  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A             5    N/A     N/A                      N/A  avgt    4       678.030 ±      104.934  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A            20    N/A     N/A                      N/A  avgt    4      2258.622 ±       63.538  ns/op
-JsonBenchmark.Serialize                                              N/A      N/A           100    N/A     N/A                      N/A  avgt    4     11190.525 ±      535.884  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A             5    N/A     N/A                      N/A  avgt    4      1288.253 ±       14.421  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A            20    N/A     N/A                      N/A  avgt    4      4161.186 ±      602.236  ns/op
-JsonBenchmark.WithDeserialize                                        N/A      N/A           100    N/A     N/A                      N/A  avgt    4     19439.009 ±     1186.657  ns/op
-NetworkingBenchmark.Add                                              N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       330.793 ±       59.616  ns/op
-NetworkingBenchmark.Ctor                                             N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       299.991 ±       60.004  ns/op
-NetworkingBenchmark.CtorHost                                         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       338.710 ±        5.454  ns/op
-NetworkingBenchmark.GetValues                                        N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4       324.475 ±        5.699  ns/op
-NetworkingBenchmark.HttpGetSmall                                     N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  50306899.898 ±  8351008.294  ns/op
-NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  49059673.464 ±   990017.628  ns/op
-NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync            N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  50626179.693 ± 10374860.604  ns/op
-NumericsBenchmark.DecrementManual                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        43.186 ±       14.831  ns/op
-NumericsBenchmark.DecrementTP                                        N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        41.135 ±        1.979  ns/op
-NumericsBenchmark.Divide                                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        69.781 ±        4.993  ns/op
-NumericsBenchmark.GetFutureTime                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        33.570 ±        0.034  ns/op
-NumericsBenchmark.GuidParse                                          N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        22.124 ±        0.146  ns/op
-NumericsBenchmark.ParseInt32Min                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        76.368 ±       78.338  ns/op
-NumericsBenchmark.TranscodeParse                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.038 ±        0.206  ns/op
-NumericsBenchmark.TranscodeParse_Version                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       208.633 ±       59.513  ns/op
-NumericsBenchmark.TryWriteBytes                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        19.013 ±        0.898  ns/op
-NumericsBenchmark.Utf8ParserParse                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.099 ±        0.174  ns/op
-NumericsBenchmark.VersionParse                                       N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       193.456 ±       17.260  ns/op
-OtherCollectionsBenchmark.Get                                        N/A       16           N/A    N/A     N/A                      N/A  avgt    4       300.136 ±       22.490  ns/op
-OtherCollectionsBenchmark.Get                                        N/A      128           N/A    N/A     N/A                      N/A  avgt    4      2509.824 ±      352.580  ns/op
-OtherCollectionsBenchmark.Get                                        N/A     1024           N/A    N/A     N/A                      N/A  avgt    4     23358.821 ±     1600.643  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               16      N/A           N/A    N/A     N/A                      N/A  avgt    4        21.085 ±        0.149  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               32      N/A           N/A    N/A     N/A                      N/A  avgt    4        38.914 ±        0.910  ns/op
-PeanutButterBenchmark.FromHexStringUtf8                               64      N/A           N/A    N/A     N/A                      N/A  avgt    4        77.268 ±       17.217  ns/op
-PeanutButterBenchmark.New                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4       300.882 ±      177.720  ns/op
-PeanutButterBenchmark.New                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4       356.418 ±      666.724  ns/op
-PeanutButterBenchmark.New                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4       273.262 ±      207.646  ns/op
-PeanutButterBenchmark.Old                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.679 ±        0.615  ns/op
-PeanutButterBenchmark.Old                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.661 ±        0.951  ns/op
-PeanutButterBenchmark.Old                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.583 ±        0.387  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            16      N/A           N/A    N/A     N/A                      N/A  avgt    4        16.566 ±        2.368  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            32      N/A           N/A    N/A     N/A                      N/A  avgt    4        29.317 ±        1.540  ns/op
-PeanutButterBenchmark.ToHexStringLowerUtf8                            64      N/A           N/A    N/A     N/A                      N/A  avgt    4        55.239 ±        5.283  ns/op
-ReflectionBenchmark.ParseAndGetName                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        19.149 ±        0.087  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A    128     N/A                      N/A  avgt    4       328.460 ±       26.074  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   1024     N/A                      N/A  avgt    4      1709.221 ±      170.156  ns/op
-RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   8192     N/A                      N/A  avgt    4     36084.656 ±      523.606  ns/op
-SearchValuesBenchmark.ContainsAny                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.835 ±        0.015  ns/op
-SearchValuesBenchmark.IndexOfAny                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         2.785 ±        0.021  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A     100                      N/A  avgt    4      1119.731 ±       92.445  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A    1000                      N/A  avgt    4     13892.723 ±     5865.530  ns/op
-StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A   10000                      N/A  avgt    4    112560.267 ±    18521.368  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A     100                      N/A  avgt    4       668.508 ±       50.898  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      6838.895 ±      335.584  ns/op
-StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     65210.316 ±     3747.618  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A     100                      N/A  avgt    4       675.377 ±       17.013  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      6663.698 ±       27.649  ns/op
-StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     75125.351 ±      305.543  ns/op
-ThreadingBenchmark.WhenAllAlloc_One                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        22.872 ±        0.333  ns/op
-ThreadingBenchmark.WhenAllAlloc_Two                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        26.337 ±        0.240  ns/op
+Benchmark                                                     (bytesLen)  (count)  (itemsCount)  (len)  (size)                    (url)  Mode  Cnt          Score           Error  Units
+BitArrayBenchmark.ByteCtor                                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        140.132 ±         3.013  ns/op
+BitArrayBenchmark.HammingDistanceManual                              N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4       1931.562 ±        86.641  ns/op
+BitArrayBenchmark.HammingDistanceTensorPrimitives                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         28.193 ±         1.376  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A       4                      N/A  avgt    4      58481.941 ±     39065.224  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      16                      N/A  avgt    4     575418.262 ±   2139173.676  ns/op
+CollectionsBenchmark.InsertRange                                     N/A      N/A           N/A    N/A      64                      N/A  avgt    4    1051356.178 ±    234300.241  ns/op
+CryptoBenchmark.Hash                                                 N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        728.124 ±        69.754  ns/op
+DiagnosticsBenchmark.AssemblyQualifiedName                           N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4          1.869 ±         0.018  ns/op
+DiagnosticsBenchmark.Interpolate                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4          3.896 ±         0.462  ns/op
+DiagnosticsBenchmark.Oops                                            N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         59.968 ±         0.672  ns/op
+DiagnosticsBenchmark.WithGetTimestamp                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         57.845 ±         0.240  ns/op
+DiagnosticsBenchmark.WithStartNew                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         57.844 ±         0.136  ns/op
+IOBenchmark.FSW                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4    2943844.234 ±   3836428.945  ns/op
+IOBenchmark.MMF                                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4     425341.775 ±    259204.037  ns/op
+IOBenchmark.WriteByte                                                N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4   32107859.898 ±    655918.115  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A             5    N/A     N/A                      N/A  avgt    4        900.486 ±        45.498  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A            20    N/A     N/A                      N/A  avgt    4       3067.523 ±       718.407  ns/op
+JsonBenchmark.Serialize                                              N/A      N/A           100    N/A     N/A                      N/A  avgt    4      14287.525 ±       254.813  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A             5    N/A     N/A                      N/A  avgt    4       1905.844 ±        62.233  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A            20    N/A     N/A                      N/A  avgt    4       5910.512 ±       368.081  ns/op
+JsonBenchmark.WithDeserialize                                        N/A      N/A           100    N/A     N/A                      N/A  avgt    4      28813.434 ±      9165.435  ns/op
+NetworkingBenchmark.Add                                              N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4        503.774 ±        78.806  ns/op
+NetworkingBenchmark.Ctor                                             N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4        400.307 ±        68.285  ns/op
+NetworkingBenchmark.CtorHost                                         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4        451.053 ±        21.798  ns/op
+NetworkingBenchmark.GetValues                                        N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4        531.124 ±       146.726  ns/op
+NetworkingBenchmark.HttpGetSmall                                     N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4  114076987.751 ± 835152624.074  ns/op
+NetworkingBenchmark.ResponseContentRead_ReadAsByteArrayAsync         N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4   49299806.940 ±   1863588.773  ns/op
+NetworkingBenchmark.ResponseHeadersRead_ReadAsStringAsync            N/A      N/A           N/A    N/A     N/A  https://www.google.com/  avgt    4   49583853.464 ±   6489322.082  ns/op
+NumericsBenchmark.DecrementManual                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         41.296 ±         0.320  ns/op
+NumericsBenchmark.DecrementTP                                        N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         41.257 ±         0.131  ns/op
+NumericsBenchmark.Divide                                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         95.939 ±         3.277  ns/op
+NumericsBenchmark.GetFutureTime                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         40.177 ±         0.167  ns/op
+NumericsBenchmark.GuidParse                                          N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         25.830 ±         0.480  ns/op
+NumericsBenchmark.ParseInt32Min                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         75.883 ±         1.449  ns/op
+NumericsBenchmark.TranscodeParse                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         35.604 ±         0.650  ns/op
+NumericsBenchmark.TranscodeParse_Version                             N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        346.959 ±        25.356  ns/op
+NumericsBenchmark.TryWriteBytes                                      N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         26.208 ±         3.930  ns/op
+NumericsBenchmark.Utf8ParserParse                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         36.086 ±         3.062  ns/op
+NumericsBenchmark.VersionParse                                       N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4        325.929 ±         8.239  ns/op
+OtherCollectionsBenchmark.Get                                        N/A       16           N/A    N/A     N/A                      N/A  avgt    4        351.896 ±         9.498  ns/op
+OtherCollectionsBenchmark.Get                                        N/A      128           N/A    N/A     N/A                      N/A  avgt    4       2778.346 ±       182.762  ns/op
+OtherCollectionsBenchmark.Get                                        N/A     1024           N/A    N/A     N/A                      N/A  avgt    4      31671.237 ±      9842.878  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               16      N/A           N/A    N/A     N/A                      N/A  avgt    4         25.130 ±         0.457  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               32      N/A           N/A    N/A     N/A                      N/A  avgt    4         46.783 ±         0.316  ns/op
+PeanutButterBenchmark.FromHexStringUtf8                               64      N/A           N/A    N/A     N/A                      N/A  avgt    4         94.566 ±         1.298  ns/op
+PeanutButterBenchmark.New                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4        324.708 ±        63.072  ns/op
+PeanutButterBenchmark.New                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4        314.956 ±        82.331  ns/op
+PeanutButterBenchmark.New                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4        326.305 ±        79.049  ns/op
+PeanutButterBenchmark.Old                                             16      N/A           N/A    N/A     N/A                      N/A  avgt    4          4.024 ±         0.228  ns/op
+PeanutButterBenchmark.Old                                             32      N/A           N/A    N/A     N/A                      N/A  avgt    4          4.058 ±         0.410  ns/op
+PeanutButterBenchmark.Old                                             64      N/A           N/A    N/A     N/A                      N/A  avgt    4          4.102 ±         0.598  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            16      N/A           N/A    N/A     N/A                      N/A  avgt    4         21.812 ±         0.459  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            32      N/A           N/A    N/A     N/A                      N/A  avgt    4         35.550 ±         0.220  ns/op
+PeanutButterBenchmark.ToHexStringLowerUtf8                            64      N/A           N/A    N/A     N/A                      N/A  avgt    4         66.251 ±         4.583  ns/op
+ReflectionBenchmark.ParseAndGetName                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         26.101 ±         0.818  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A    128     N/A                      N/A  avgt    4        393.863 ±         6.655  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   1024     N/A                      N/A  avgt    4       1797.312 ±        69.438  ns/op
+RegexAndStringBenchmark.Count                                        N/A      N/A           N/A   8192     N/A                      N/A  avgt    4      27519.508 ±     86984.417  ns/op
+SearchValuesBenchmark.ContainsAny                                    N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4          3.135 ±         0.022  ns/op
+SearchValuesBenchmark.IndexOfAny                                     N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4          3.156 ±         0.039  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A     100                      N/A  avgt    4       1366.585 ±       154.937  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A    1000                      N/A  avgt    4      16938.838 ±      2291.513  ns/op
+StreamsBenchmark.LeftJoin_Linq                                       N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     120830.302 ±     11482.558  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A     100                      N/A  avgt    4        795.032 ±        28.813  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A    1000                      N/A  avgt    4       8236.838 ±      1194.709  ns/op
+StreamsBenchmark.ShuffleTakeContainsLinq                             N/A      N/A           N/A    N/A   10000                      N/A  avgt    4      84509.095 ±     42556.976  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A     100                      N/A  avgt    4        800.601 ±        35.756  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A    1000                      N/A  avgt    4       8000.632 ±       551.836  ns/op
+StreamsBenchmark.ShuffleTakeLinq                                     N/A      N/A           N/A    N/A   10000                      N/A  avgt    4     126039.557 ±      7402.909  ns/op
+ThreadingBenchmark.WhenAllAlloc_One                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         27.535 ±         0.277  ns/op
+ThreadingBenchmark.WhenAllAlloc_Two                                  N/A      N/A           N/A    N/A     N/A                      N/A  avgt    4         30.420 ±         4.097  ns/op
 
 Benchmark result is saved to /home/runner/work/java-benchmarks/java-benchmarks/java-in-time/results/temurin-17.json

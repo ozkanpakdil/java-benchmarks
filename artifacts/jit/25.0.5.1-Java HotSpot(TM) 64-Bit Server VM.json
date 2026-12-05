@@ -1,0 +1,640 @@
+[
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.ecMutableList",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 4113236.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4097538.0,
+                "50.0" : 4113236.5,
+                "90.0" : 4128935.0,
+                "95.0" : 4128935.0,
+                "99.0" : 4128935.0,
+                "99.9" : 4128935.0,
+                "99.99" : 4128935.0,
+                "99.999" : 4128935.0,
+                "99.9999" : 4128935.0,
+                "100.0" : 4128935.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    4128935.0,
+                    4097538.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.ecMutableListParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2243449.0,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1834179.0,
+                "50.0" : 2243449.0,
+                "90.0" : 2652719.0,
+                "95.0" : 2652719.0,
+                "99.0" : 2652719.0,
+                "99.9" : 2652719.0,
+                "99.99" : 2652719.0,
+                "99.999" : 2652719.0,
+                "99.9999" : 2652719.0,
+                "100.0" : 2652719.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    2652719.0,
+                    1834179.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.ecPrimitive",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 3894200.0,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3861070.0,
+                "50.0" : 3894200.0,
+                "90.0" : 3927330.0,
+                "95.0" : 3927330.0,
+                "99.0" : 3927330.0,
+                "99.9" : 3927330.0,
+                "99.99" : 3927330.0,
+                "99.999" : 3927330.0,
+                "99.9999" : 3927330.0,
+                "100.0" : 3927330.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    3927330.0,
+                    3861070.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.ecPrimitiveParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2357502.0,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2198521.0,
+                "50.0" : 2357502.0,
+                "90.0" : 2516483.0,
+                "95.0" : 2516483.0,
+                "99.0" : 2516483.0,
+                "99.9" : 2516483.0,
+                "99.99" : 2516483.0,
+                "99.999" : 2516483.0,
+                "99.9999" : 2516483.0,
+                "100.0" : 2516483.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    2516483.0,
+                    2198521.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.jdkList",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 5133338.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5076683.0,
+                "50.0" : 5133338.5,
+                "90.0" : 5189994.0,
+                "95.0" : 5189994.0,
+                "99.0" : 5189994.0,
+                "99.9" : 5189994.0,
+                "99.99" : 5189994.0,
+                "99.999" : 5189994.0,
+                "99.9999" : 5189994.0,
+                "100.0" : 5189994.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    5189994.0,
+                    5076683.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListFilter.jdkListParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2999337.0,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2653381.0,
+                "50.0" : 2999337.0,
+                "90.0" : 3345293.0,
+                "95.0" : 3345293.0,
+                "99.0" : 3345293.0,
+                "99.9" : 3345293.0,
+                "99.99" : 3345293.0,
+                "99.999" : 3345293.0,
+                "99.9999" : 3345293.0,
+                "100.0" : 3345293.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    3345293.0,
+                    2653381.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.ecMutableList",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 666790.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 625117.0,
+                "50.0" : 666790.5,
+                "90.0" : 708464.0,
+                "95.0" : 708464.0,
+                "99.0" : 708464.0,
+                "99.9" : 708464.0,
+                "99.99" : 708464.0,
+                "99.999" : 708464.0,
+                "99.9999" : 708464.0,
+                "100.0" : 708464.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    708464.0,
+                    625117.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.ecMutableListParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 731473.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 522011.0,
+                "50.0" : 731473.5,
+                "90.0" : 940936.0,
+                "95.0" : 940936.0,
+                "99.0" : 940936.0,
+                "99.9" : 940936.0,
+                "99.99" : 940936.0,
+                "99.999" : 940936.0,
+                "99.9999" : 940936.0,
+                "100.0" : 940936.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    940936.0,
+                    522011.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.ecPrimitive",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 742439.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 140903.0,
+                "50.0" : 742439.5,
+                "90.0" : 1343976.0,
+                "95.0" : 1343976.0,
+                "99.0" : 1343976.0,
+                "99.9" : 1343976.0,
+                "99.99" : 1343976.0,
+                "99.999" : 1343976.0,
+                "99.9999" : 1343976.0,
+                "100.0" : 1343976.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    1343976.0,
+                    140903.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.ecPrimitiveParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 361282.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 318703.0,
+                "50.0" : 361282.5,
+                "90.0" : 403862.0,
+                "95.0" : 403862.0,
+                "99.0" : 403862.0,
+                "99.9" : 403862.0,
+                "99.99" : 403862.0,
+                "99.999" : 403862.0,
+                "99.9999" : 403862.0,
+                "100.0" : 403862.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    318703.0,
+                    403862.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.jdkList",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 706085.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 692059.0,
+                "50.0" : 706085.5,
+                "90.0" : 720112.0,
+                "95.0" : 720112.0,
+                "99.0" : 720112.0,
+                "99.9" : 720112.0,
+                "99.99" : 720112.0,
+                "99.999" : 720112.0,
+                "99.9999" : 720112.0,
+                "100.0" : 720112.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    692059.0,
+                    720112.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.22",
+        "benchmark" : "com.mascix.IntegerListSum.jdkListParallel",
+        "mode" : "ss",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/opt/hostedtoolcache/Java_Oracle_jdk/25/x64/bin/java",
+        "jvmArgs" : [
+            "--enable-native-access=ALL-UNNAMED",
+            "-Dclassworlds.conf=/usr/share/apache-maven-3.9.15/bin/m2.conf",
+            "-Dmaven.home=/usr/share/apache-maven-3.9.15",
+            "-Dlibrary.jansi.path=/usr/share/apache-maven-3.9.15/lib/jansi-native",
+            "-Dmaven.multiModuleProjectDirectory=/home/runner/work/java-benchmarks/java-benchmarks/eclipse-collections"
+        ],
+        "jdkVersion" : "25.0.5.1",
+        "vmName" : "Java HotSpot(TM) 64-Bit Server VM",
+        "vmVersion" : "25.0.5.1+4-LTS-20",
+        "warmupIterations" : 3,
+        "warmupTime" : "4 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "4 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 697155.5,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 624506.0,
+                "50.0" : 697155.5,
+                "90.0" : 769805.0,
+                "95.0" : 769805.0,
+                "99.0" : 769805.0,
+                "99.9" : 769805.0,
+                "99.99" : 769805.0,
+                "99.999" : 769805.0,
+                "99.9999" : 769805.0,
+                "100.0" : 769805.0
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    624506.0,
+                    769805.0
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

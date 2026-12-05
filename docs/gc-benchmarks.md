@@ -3,10 +3,10 @@ Comparison of throughput between G1 and ZGC collectors. Higher scores (ops/s) ar
 
 | Benchmark | G1 Score | ZGC Score | Ratio (ZGC/G1) | Winner | Improvement |
 |---|---|---|---|---|---|
-| allocateLargeObjects (listSize:1000) | 14923.697 ops/s | 19713.415 ops/s | 1.321x | **ZGC** | +32.095% |
-| allocateLargeObjects (listSize:10000) | 14799.812 ops/s | 19352.888 ops/s | 1.308x | **ZGC** | +30.764% |
-| allocateShortLived (listSize:1000) | 99772.020 ops/s | 102929.220 ops/s | 1.032x | **ZGC** | +3.164% |
-| allocateShortLived (listSize:10000) | 9410.353 ops/s | 9769.523 ops/s | 1.038x | **ZGC** | +3.817% |
+| allocateLargeObjects (listSize:1000) | 14913.011 ops/s | 19423.433 ops/s | 1.302x | **ZGC** | +30.245% |
+| allocateLargeObjects (listSize:10000) | 14764.839 ops/s | 19551.861 ops/s | 1.324x | **ZGC** | +32.422% |
+| allocateShortLived (listSize:1000) | 99807.061 ops/s | 102494.415 ops/s | 1.027x | **ZGC** | +2.693% |
+| allocateShortLived (listSize:10000) | 9297.085 ops/s | 9758.385 ops/s | 1.050x | **ZGC** | +4.962% |
 
 ## Summary
 Overall, **ZGC** performed better in this suite, winning 4 out of 4 tests.
