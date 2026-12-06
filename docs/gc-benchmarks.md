@@ -3,13 +3,13 @@ Comparison of throughput between G1 and ZGC collectors. Higher scores (ops/s) ar
 
 | Benchmark | G1 Score | ZGC Score | Ratio (ZGC/G1) | Winner | Improvement |
 |---|---|---|---|---|---|
-| allocateLargeObjects (listSize:1000) | 14913.011 ops/s | 19423.433 ops/s | 1.302x | **ZGC** | +30.245% |
-| allocateLargeObjects (listSize:10000) | 14764.839 ops/s | 19551.861 ops/s | 1.324x | **ZGC** | +32.422% |
-| allocateShortLived (listSize:1000) | 99807.061 ops/s | 102494.415 ops/s | 1.027x | **ZGC** | +2.693% |
-| allocateShortLived (listSize:10000) | 9297.085 ops/s | 9758.385 ops/s | 1.050x | **ZGC** | +4.962% |
+| allocateLargeObjects (listSize:1000) | 31971.396 ops/s | 32282.927 ops/s | 1.010x | **ZGC** | +0.974% |
+| allocateLargeObjects (listSize:10000) | 31764.203 ops/s | 28582.883 ops/s | 0.900x | **G1** | +11.130% |
+| allocateShortLived (listSize:1000) | 166588.877 ops/s | 194761.248 ops/s | 1.169x | **ZGC** | +16.911% |
+| allocateShortLived (listSize:10000) | 17201.165 ops/s | 18571.108 ops/s | 1.080x | **ZGC** | +7.964% |
 
 ## Summary
-Overall, **ZGC** performed better in this suite, winning 4 out of 4 tests.
+Overall, **ZGC** performed better in this suite, winning 3 out of 4 tests.
 
 ### Key Differences
 - **G1 GC**: Traditional generational collector, balanced throughput and latency. Default in most JDKs.
