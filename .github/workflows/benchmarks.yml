@@ -4,7 +4,46 @@ on:
   schedule:
     - cron: '0 10 5 * *'
   workflow_dispatch:
+    inputs:
+      baseline_label:
+        description: 'Baseline artifact label, such as temurin-17'
+        required: false
+        type: string
+        default: ''
+      candidate_label:
+        description: 'Candidate artifact label, such as oracle-17'
+        required: false
+        type: string
+        default: ''
+      bench_include:
+        description: 'Optional benchmark include filter'
+        required: false
+        type: string
+        default: ''
+      jmh_opts:
+        description: 'Optional JMH options'
+        required: false
+        type: string
+        default: ''
+
   workflow_call:
+    inputs:
+      baseline_label:
+        required: false
+        type: string
+        default: ''
+      candidate_label:
+        required: false
+        type: string
+        default: ''
+      bench_include:
+        required: false
+        type: string
+        default: ''
+      jmh_opts:
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write
